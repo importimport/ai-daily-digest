@@ -15,6 +15,33 @@
     <image><url>https://importimport.github.io/ai-daily-digest/podcast-cover.png</url><title>AI 每日简报</title><link>https://importimport.github.io/ai-daily-digest/</link></image>
     <itunes:owner><itunes:name>AI Daily Digest</itunes:name></itunes:owner>
     <item>
+      <title>AI 每日简报 · 2026-11-22 周日</title>
+      <description>早上好，今天是 2026 年 11 月 22 日，欢迎收听 AI 每日播报。今天的关键词有点多：资本面剧烈震荡，训练范式开始松动，Agent 的权限边界也第一次被摆上台面。咱们一个个说。
+先看资本市场。Anthropic 登陆纳斯达克之后，智谱、MiniMax 这些还没上市的模型公司股价大跌，市场开始重新审视大模型公司的定价逻辑。紧接着，美股 AI 板块遭遇疫情以来最差单周，纳斯达克 100 进入熊市，英伟达单周暴跌百分之十四，Anthropic IPO 次日几乎回吐全部涨幅。AI 质疑、丑闻加上利率压力集中爆发，融资环境可能会收紧。
+产品这边，Agent 的竞争明显升温。Apple 正在招聘工程师自研系统级 AI Agent，能浏览网页、跨应用操作、写代码，对标 Meta Muse、Claude 和 OpenAI Dots。Google 也没闲着，给 Mac 版 Gemini 上线了 Computer Use，可以在隔离的后台窗口操作桌面应用和本地文件，你同时还能继续干自己的活。OpenAI 则发布了 GPT-Live-1.1 语音模型，新增 standby 模式，把 WebRTC 空闲计费从每分钟五美分降到两美分，语音 Agent 的待机成本大幅下降。
+Agent 一多，隐私冲突就来了。Signal 在 Android 和 iOS 端禁止截图，直言系统级 AI 是隐私的生存威胁，但也承认 macOS 等平台防护还不完整。另一边，OpenAI 强化了对抗性蒸馏防御，推理内容提取成功率从百分之五十四降到百分之零点二，每周封禁数千到数万个协同蒸馏的账号。
+工具层也有不少动作。Perplexity 推出 Orchestrator API，一个端点接入 OpenAI、Anthropic、Google、xAI 和开源模型，支持故障转移和统一计费。Google 在 Gemini API 里引入 Tool Retrieval，工具定义太多时自动检索相关工具，缓解上下文膨胀。还有 Suno 联手 MiniMax 进军视频生成，中国视频模型打进了美国头部产品的供应链。
+论文方面，今天最值得关注的是训练范式的松动。英伟达研究者称超大上下文窗口是死路，周期性摘要加关键词检索就能以极低成本匹配全上下文效果。字节跳动发布 Axion 1.0，只用三个阶段训练就比肩顶级商用模型，还把模型、数据和代码全部开放。另外，Google 论文称内部已实现递归自我改进，还有研究证明语言模型可以不经梯度、不训练就重写自身权重。Meta 这边，FAIR 的自改进记忆在持续学习基准上拿到五十六分，远超手写方案的十四点六；Meta 还发布了 Shepherd 元 Agent，用监督 Agent 实时管控可能越界的长时任务 AI。
+开源项目里，Thinking Machines 开源了 Inkling 2 Mini，二十六 B 参数的循环 MoE，三十二 G 内存的 Mac 就能跑，SWE-bench Verified 达到百分之七十九点二。RadixArk 发布 DaisyRose-27B，纯强化学习后训练，单卡可跑。工具层还有 superpowers、CLI-Anything 和 firecrawl 三个项目单日涨星都很猛，分别对应 Agent 技能框架、命令行工具统一接口和数据管道。
+最后两条热议。一条是 Claude 辅助证明黎曼猜想，斯坦福数小时后发布全人类竞争证明，数学界正在同时验证两者，AI 能不能做原创数学吵得很凶。另一条是英伟达前 CEO 黄仁勋的不坦诚风波持续发酵，涉及治理和监管俘获的讨论。
+今日观察。今天最强的信号是训练范式松动：字节用三个阶段比肩顶级模型，英伟达直指长上下文是死路，自改写权重和循环思考模型相继出现，说明靠更多数据、更多步数、更长上下文堆料的路线，正在被数据质量和推理时结构创新取代。其次是资本面的剧烈修正，未上市模型公司的估值逻辑会被重估，融资窗口可能收窄。产品侧，系统级 Agent 和隐私应用的正面冲突已经公开化，Agent 的权限边界会是下一阶段的核心工程与合规问题。对开发者来说，今天最值得动手的是 Inkling 2 Mini、DaisyRose-27B 这类单卡可跑的高性价比模型，以及 superpowers、CLI-Anything </description>
+      <itunes:summary>早上好，今天是 2026 年 11 月 22 日，欢迎收听 AI 每日播报。今天的关键词有点多：资本面剧烈震荡，训练范式开始松动，Agent 的权限边界也第一次被摆上台面。咱们一个个说。
+先看资本市场。Anthropic 登陆纳斯达克之后，智谱、MiniMax 这些还没上市的模型公司股价大跌，市场开始重新审视大模型公司的定价逻辑。紧接着，美股 AI 板块遭遇疫情以来最差单周，纳斯达克 100 进入熊市，英伟达单周暴跌百分之十四，Anthropic IPO 次日几乎回吐全部涨幅。AI 质疑、丑闻加上利率压力集中爆发，融资环境可能会收紧。
+产品这边，Agent 的竞争明显升温。Apple 正在招聘工程师自研系统级 AI Agent，能浏览网页、跨应用操作、写代码，对标 Meta Muse、Claude 和 OpenAI Dots。Google 也没闲着，给 Mac 版 Gemini 上线了 Computer Use，可以在隔离的后台窗口操作桌面应用和本地文件，你同时还能继续干自己的活。OpenAI 则发布了 GPT-Live-1.1 语音模型，新增 standby 模式，把 WebRTC 空闲计费从每分钟五美分降到两美分，语音 Agent 的待机成本大幅下降。
+Agent 一多，隐私冲突就来了。Signal 在 Android 和 iOS 端禁止截图，直言系统级 AI 是隐私的生存威胁，但也承认 macOS 等平台防护还不完整。另一边，OpenAI 强化了对抗性蒸馏防御，推理内容提取成功率从百分之五十四降到百分之零点二，每周封禁数千到数万个协同蒸馏的账号。
+工具层也有不少动作。Perplexity 推出 Orchestrator API，一个端点接入 OpenAI、Anthropic、Google、xAI 和开源模型，支持故障转移和统一计费。Google 在 Gemini API 里引入 Tool Retrieval，工具定义太多时自动检索相关工具，缓解上下文膨胀。还有 Suno 联手 MiniMax 进军视频生成，中国视频模型打进了美国头部产品的供应链。
+论文方面，今天最值得关注的是训练范式的松动。英伟达研究者称超大上下文窗口是死路，周期性摘要加关键词检索就能以极低成本匹配全上下文效果。字节跳动发布 Axion 1.0，只用三个阶段训练就比肩顶级商用模型，还把模型、数据和代码全部开放。另外，Google 论文称内部已实现递归自我改进，还有研究证明语言模型可以不经梯度、不训练就重写自身权重。Meta 这边，FAIR 的自改进记忆在持续学习基准上拿到五十六分，远超手写方案的十四点六；Meta 还发布了 Shepherd 元 Agent，用监督 Agent 实时管控可能越界的长时任务 AI。
+开源项目里，Thinking Machines 开源了 Inkling 2 Mini，二十六 B 参数的循环 MoE，三十二 G 内存的 Mac 就能跑，SWE-bench Verified 达到百分之七十九点二。RadixArk 发布 DaisyRose-27B，纯强化学习后训练，单卡可跑。工具层还有 superpowers、CLI-Anything 和 firecrawl 三个项目单日涨星都很猛，分别对应 Agent 技能框架、命令行工具统一接口和数据管道。
+最后两条热议。一条是 Claude 辅助证明黎曼猜想，斯坦福数小时后发布全人类竞争证明，数学界正在同时验证两者，AI 能不能做原创数学吵得很凶。另一条是英伟达前 CEO 黄仁勋的不坦诚风波持续发酵，涉及治理和监管俘获的讨论。
+今日观察。今天最强的信号是训练范式松动：字节用三个阶段比肩顶级模型，英伟达直指长上下文是死路，自改写权重和循环思考模型相继出现，说明靠更多数据、更多步数、更长上下文堆料的路线，正在被数据质量和推理时结构创新取代。其次是资本面的剧烈修正，未上市模型公司的估值逻辑会被重估，融资窗口可能收窄。产品侧，系统级 Agent 和隐私应用的正面冲突已经公开化，Agent 的权限边界会是下一阶段的核心工程与合规问题。对开发者来说，今天最值得动手的是 Inkling 2 Mini、DaisyRose-27B 这类单卡可跑的高性价比模型，以及 superpowers、CLI-Anything </itunes:summary>
+      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-11-22.mp3" length="1779120" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-22.mp3</guid>
+      <pubDate>Sun, 22 Nov 2026 08:00:00 +0800</pubDate>
+      <itunes:duration>04:56</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
+    </item>
+    <item>
       <title>AI 每日简报 · 2026-11-21 周六</title>
       <description>早上好，欢迎收听今天的 AI 日报，今天是 2026 年 11 月 21 日，星期六。今天的关键词是反转：一边是资本市场的剧烈重定价，一边是技术护城河的继续加深，而 Agent 正同时从能力和风险两端逼近临界点。咱们一个个来说。
 先看市场。Anthropic 今天登陆纳斯达克，代码 ANT，定价 83 美元，开盘冲到 111.5 美元，随后大幅下挫，首日就破发。公司募资接近 1050 亿美元，七位创始人合计套现近 20 亿美元。同一天，纳指 100 进入技术性熊市，华尔街日报称 AI 板块累计蒸发约 4 万亿美元市值。更震动的是英伟达：CEO 黄仁勋因董事会认定的缺乏坦诚辞职，涉及多起绯闻，临时 CEO Colette Kress 主持了财报会，股价较十月六日高点跌近 40%，公司同时宣布停止向中国销售 H200。全球 AI 算力的供给和对华出口政策，现在都进入了高度不确定期。
@@ -373,33 +400,6 @@ Meta 这边走的是另一条路，发布轻量模型 Muse Ember，专门给 Age
       <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-08.mp3</guid>
       <pubDate>Sun, 08 Nov 2026 08:00:00 +0800</pubDate>
       <itunes:duration>06:24</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
-    </item>
-    <item>
-      <title>AI 每日简报 · 2026-11-07 周六</title>
-      <description>早上好，今天是 2026 年 11 月 7 日，欢迎收听今天的 AI 日报。今天的关键词，我想用一句话概括：钱还在往里冲，但估值、算力和监管这三条线同时开始拉扯。咱们一条条说。
-先看资本这边。OpenAI 又拿到了一百一十亿美元的新融资，估值报到一万两千五百亿美元，交割还没完成，预计几周内收尾。头部实验室的资金盘子继续扩大，算力和数据中心的投入短期内不会踩刹车。但另一边，Anthropic 的 IPO 估值预期被下调了，从原来一万五千亿美元的定价，压到一万一千亿到一万三千亿之间。原因很直接，AI 板块刚经历一轮抛售，投资者不买那个高价了。一级市场的估值逻辑，开始被二级市场的情绪往回修正。
-说到这，就得提一个更值得琢磨的数据。Ramp 的数据显示，AI 的使用量还在涨，但支出停滞了。降价和头部客户的成本管控，正在吃掉增长叙事。用量涨、收入不涨，这个矛盾在 Anthropic IPO 前夜显得格外扎眼。
-模型和产品这边，今天信息量很大。OpenAI 发布了 GPT-6 Cyber 安全模型，专门用来找漏洞、开发 exploit、再给补丁。它在 Firefox 里发现了 81 个此前未知的漏洞，在 Linux 内核里产出了 948 个可用 exploit。安全攻防，已经成了前沿模型一个独立的产品方向。Google 则正式开放了 Gemini Omni 1.2 Flash，视频生成延长到 15 秒，支持多轮对话式编辑，720p 每秒 0.07 美元，比上一代便宜三成。视频生成的成本又往下探了一截。Agent 这边也很热闹，Perplexity 推出常驻 Agent“Teammates”，在独立虚拟机上推进长期项目，每月 200 美元的 Max 套餐，定价比 OpenAI 和 Anthropic 的同类产品都高。Meta 给 Muse Agent 上了“Spaces”，用户可以自己搭购物中心、学习面板这类微型应用。OpenAI 还面向所有组织开放了出站 SIP 呼叫，语音 Agent 从接听扩展到主动外呼，客服和销售场景可以直接落地了。
-再看一条分量很重的审计消息。METR 经过十一周审计认为，Anthropic 可能早在 7 月就越过了自己的 AI 加速预警线，模型研发速度大约翻倍，其中八成由 AI 辅助研究驱动。不过 Anthropic 对最有信息量的证据做了脱敏处理。这是第一次有第三方，给“AI 加速 AI 研究”这件事拿出量化证据，但透明度仍然是争议的核心。
-算力基建这边摩擦在加大。美国中期选举之后，41 项数据中心相关公投里，有 40 项由多数票支持加强限制。OpenAI 随即承诺，不再对数据中心项目使用保密协议，阿姆斯特丹的微软工地还遭到了抗议者闯入。瓶颈正在从芯片转向社区和监管。
-开源侧今天异常热闹。Thinking Machines 发布 Inkling 2 Small，五百九十四 B 的 MoE，激活十七 B，计划以 Apache 2.0 开放权重。Ricursive 放出 Ripple-65B Preview，Terminal-Bench 2.1 上拿到 80.5 分，研发成本三千两百万美元。百度开源 ERNIE 5.5 Flash Base，两百八十 B 的 MoE，刻意不做任何微调直接发布。再加上 Google 和 Meta 在 PyTorch 大会开源 TorchTPU，PyTorch 生态第一次原生打通 TPU，开发者的硬件和模型选择空间明显变宽了。
-论文方面挑两个说。一篇挑战“工具观测必须以文本进入上下文”的假设，改用潜在表示压缩工具输出，多步 Agent 的上下文开销有望大幅下降。另一篇用 150 个模型证明，同数据、同安全后训练，不同随机种子下被攻破的越狱集合并不相同。这意味着单 checkpoint 的越狱评测结论不能外推，安全评测方法得重做。
-最后是今日观察。今天最值得关注的信号，是“AI 加速 AI”第一次有了第三方的量化证据，这比任何一次模型发布都更能解释，为什么各家在估值承压时还在继续加码。但与之对照的是，使用量在涨、支出却在停滞，降价和成本管控正在吃掉增长叙事，Anthropic 估值被下调就是这对矛盾最直接的体现。开源侧三家同时放出权重，加上 TorchTPU 打通生态，选择确实变多了。而数据中心</description>
-      <itunes:summary>早上好，今天是 2026 年 11 月 7 日，欢迎收听今天的 AI 日报。今天的关键词，我想用一句话概括：钱还在往里冲，但估值、算力和监管这三条线同时开始拉扯。咱们一条条说。
-先看资本这边。OpenAI 又拿到了一百一十亿美元的新融资，估值报到一万两千五百亿美元，交割还没完成，预计几周内收尾。头部实验室的资金盘子继续扩大，算力和数据中心的投入短期内不会踩刹车。但另一边，Anthropic 的 IPO 估值预期被下调了，从原来一万五千亿美元的定价，压到一万一千亿到一万三千亿之间。原因很直接，AI 板块刚经历一轮抛售，投资者不买那个高价了。一级市场的估值逻辑，开始被二级市场的情绪往回修正。
-说到这，就得提一个更值得琢磨的数据。Ramp 的数据显示，AI 的使用量还在涨，但支出停滞了。降价和头部客户的成本管控，正在吃掉增长叙事。用量涨、收入不涨，这个矛盾在 Anthropic IPO 前夜显得格外扎眼。
-模型和产品这边，今天信息量很大。OpenAI 发布了 GPT-6 Cyber 安全模型，专门用来找漏洞、开发 exploit、再给补丁。它在 Firefox 里发现了 81 个此前未知的漏洞，在 Linux 内核里产出了 948 个可用 exploit。安全攻防，已经成了前沿模型一个独立的产品方向。Google 则正式开放了 Gemini Omni 1.2 Flash，视频生成延长到 15 秒，支持多轮对话式编辑，720p 每秒 0.07 美元，比上一代便宜三成。视频生成的成本又往下探了一截。Agent 这边也很热闹，Perplexity 推出常驻 Agent“Teammates”，在独立虚拟机上推进长期项目，每月 200 美元的 Max 套餐，定价比 OpenAI 和 Anthropic 的同类产品都高。Meta 给 Muse Agent 上了“Spaces”，用户可以自己搭购物中心、学习面板这类微型应用。OpenAI 还面向所有组织开放了出站 SIP 呼叫，语音 Agent 从接听扩展到主动外呼，客服和销售场景可以直接落地了。
-再看一条分量很重的审计消息。METR 经过十一周审计认为，Anthropic 可能早在 7 月就越过了自己的 AI 加速预警线，模型研发速度大约翻倍，其中八成由 AI 辅助研究驱动。不过 Anthropic 对最有信息量的证据做了脱敏处理。这是第一次有第三方，给“AI 加速 AI 研究”这件事拿出量化证据，但透明度仍然是争议的核心。
-算力基建这边摩擦在加大。美国中期选举之后，41 项数据中心相关公投里，有 40 项由多数票支持加强限制。OpenAI 随即承诺，不再对数据中心项目使用保密协议，阿姆斯特丹的微软工地还遭到了抗议者闯入。瓶颈正在从芯片转向社区和监管。
-开源侧今天异常热闹。Thinking Machines 发布 Inkling 2 Small，五百九十四 B 的 MoE，激活十七 B，计划以 Apache 2.0 开放权重。Ricursive 放出 Ripple-65B Preview，Terminal-Bench 2.1 上拿到 80.5 分，研发成本三千两百万美元。百度开源 ERNIE 5.5 Flash Base，两百八十 B 的 MoE，刻意不做任何微调直接发布。再加上 Google 和 Meta 在 PyTorch 大会开源 TorchTPU，PyTorch 生态第一次原生打通 TPU，开发者的硬件和模型选择空间明显变宽了。
-论文方面挑两个说。一篇挑战“工具观测必须以文本进入上下文”的假设，改用潜在表示压缩工具输出，多步 Agent 的上下文开销有望大幅下降。另一篇用 150 个模型证明，同数据、同安全后训练，不同随机种子下被攻破的越狱集合并不相同。这意味着单 checkpoint 的越狱评测结论不能外推，安全评测方法得重做。
-最后是今日观察。今天最值得关注的信号，是“AI 加速 AI”第一次有了第三方的量化证据，这比任何一次模型发布都更能解释，为什么各家在估值承压时还在继续加码。但与之对照的是，使用量在涨、支出却在停滞，降价和成本管控正在吃掉增长叙事，Anthropic 估值被下调就是这对矛盾最直接的体现。开源侧三家同时放出权重，加上 TorchTPU 打通生态，选择确实变多了。而数据中心</itunes:summary>
-      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-11-07.mp3" length="1831104" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-07.mp3</guid>
-      <pubDate>Sat, 07 Nov 2026 08:00:00 +0800</pubDate>
-      <itunes:duration>05:05</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
     </item>
