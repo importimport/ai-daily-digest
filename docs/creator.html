@@ -36,6 +36,86 @@
 
 <div class="ep">
   <div class="ep-h">
+    <span class="ep-title" id="t-2026-11-23">AI 每日简报 · 2026-11-23 周一</span>
+    <button class="cbtn" data-copy="t-2026-11-23">📋 复制标题</button>
+  </div>
+  <audio controls preload="none" src="audio/2026-11-23.mp3"></audio>
+  <div class="acts">
+    <a class="cbtn" href="audio/2026-11-23.mp3" download="2026-11-23.mp3">⬇️ 下载音频</a>
+    <button class="cbtn" data-copy="n-2026-11-23">📋 复制 Show Notes</button>
+  </div>
+  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-11-23">AI 每日简报 · 2026-11-23 周一
+
+🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
+
+📰 行业新闻
+· Anthropic 创纪录 IPO 首日遭遇 Claude 性能降级：Anthropic 登陆纳斯达克完成史上最大 AI 公司 IPO，但上市当天 Claude 出现服务降级，市场悲观情绪未因此扭转。
+  来源：https://www.infoq.cn/article/OPbZhT0OHL4IbZz8exvA?utm_source=rss&amp;utm_medium=article
+· DeepSeek 与 FlashAttention 多个生产级算子获形式化验证：全球首次对生产环境 AI 底层算子完成形式化验证，指向大模型底层运算可靠性突破。
+  来源：https://www.36kr.com/p/4081655709406336
+· Google 在 Gemini API 推出 Tool Retrieval 预览：Agent 可挂载大型工具库，按需加载单个工具的 schema，全部在单次 Interactions API 请求内完成。
+  来源：https://www.marktechpost.com/2026/11/22/google-gemini-api-tool-retrieval/
+· Perplexity 发布 Monitor API：把网页搜索从一次性查询变成定时巡检，仅在检测到相关变化时通过 webhook 通知 Agent，内置决策模型过滤噪声。
+  来源：https://the-decoder.com/perplexitys-new-monitor-api-turns-web-search-from-a-one-off-query-into-a-nonstop-watchdog/
+· OpenAI 发布 GPT-Live-1.1 语音模型：全双工语音模型改进多语言口音与转写，新增 standby 模式将空闲 WebRTC 计费从 $0.05/分钟降至 $0.02/分钟。
+  来源：https://www.marktechpost.com/2026/11/21/openai-gpt-live-1-1-api-standby-mode/
+· AWS 推出 TorchNeuron，PyTorch 模型零改动跑在 Trainium 上：开发者可直接在 AWS Trainium 芯片上运行原生 PyTorch 模型，无需任何代码修改。
+  来源：https://www.infoq.cn/article/XhtWUmaolJECUhPX2jzY?utm_source=rss&amp;utm_medium=article
+· 美国大银行封杀第三方 AI Agent 登录：多家美国主要金融机构禁止第三方机器人登录用户账户，并声明机器人操作造成的损失由用户自负。
+  来源：https://www.wired.com/story/banks-are-cracking-down-on-ai-agents/
+· Signal 限制移动端截图以对抗 AI 屏幕读取：Signal 在 Android 与 iOS 上限制截图，阻止系统级 AI Agent 读取用户消息，称 OS 级 agentic 能力正&quot;侵蚀其独立保证隐私的能力&quot;。
+  来源：https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app
+· NVIDIA 发布 Alpamayo 2 Edge：2B 级推理型 VLA 模型，在 DRIVE AGX Thor 上规划并解释驾驶轨迹，像素到轨迹延迟 160–190ms。
+  来源：https://www.marktechpost.com/2026/11/22/nvidia-alpamayo-2-edge-2b-reasoning-vla-drive-thor/
+
+📄 重要论文
+· NVIDIA 研究者称超大上下文窗口是死路：指出模型往往用不到完整上下文，周期摘要 + 关键词检索在极低成本下可匹配全上下文效果，并提出以&quot;短笔记&quot;工作的新模型类别。
+  来源：https://the-decoder.com/nvidia-researchers-argue-huge-ai-context-windows-are-a-dead-end/
+· METR 警告 AI 能力增速已超安全评测能力：Opus 5.5、GPT-6 Astra 等模型在研究任务上快速进步但愈发难以测量，现有数据无法排除危险的加速，同时常用测试可能高估实际能力。
+  来源：https://the-decoder.com/ai-is-getting-better-faster-than-experts-can-reliably-test-whether-new-systems-are-safe-metr-warns/
+· Lean/Mathlib 社区正式确认黎曼猜想的证明正确：数十名独立验证者核查了 1700 万行代码，确认 Levent Alpöge 借助 Claude 完成的证明成立，比 Terence Tao 预测的 2050 年早了数十年。
+  来源：https://the-decoder.com/lean-and-mathlib-community-officially-confirms-levent-alpoges-proof-of-the-riemann-hypothesis-is-correct/
+· Google 论文：内部已实现 RSI，AI 拥有进化记忆：报道称 Google 内部将 Opus 经验喂给 Gemini，模型具备可进化的记忆能力，标志&quot;大力出奇迹&quot;时代走向终结。
+  来源：https://www.36kr.com/p/4078984519750789
+· 腾讯元宝 × KCL 发布首个基于群聊的 Agent 记忆基准：用 8 万条群聊消息构建考卷，评测 Agent 在真实社交场景下的长期记忆能力。
+  来源：https://www.qbitai.com/2026/11/511841.html
+· TensorLean：GPU kernel 的 PTX 级形式化验证：哥伦比亚大学与 CertiK 合作，用 Lean 在 PTX 层验证生产 GPU kernel，检查 149 个实例、证明 83 个正确、在 FlashAttention 与 DeepGEMM 等中发现 38 个 bug。
+  来源：https://www.marktechpost.com/2026/11/21/columbia-certik-tensorlean-formal-verification-gpu-kernels/
+· NVIDIA 发布 Nemotron-Labs-Sigma 连续扩散语言模型：14 个 3B/8B 开源 checkpoint，在 16 维学习嵌入空间去噪文本，蒸馏至少步采样器，解码速度最高达自回归的 4.20 倍。
+  来源：https://www.marktechpost.com/2026/11/20/nvidia-nemotron-labs-sigma-continuous-diffusion-language-model/
+
+🔧 开源项目
+· Thinking Machines 开源 Inkling 2 Mini：26.4B 参数的 looped MoE Transformer，激活参数 3.4B，可在 32GB Mac 或单台 DGX Spark 上运行，SWE-bench Verified 得分 79.2%。
+  来源：https://www.marktechpost.com/2026/11/21/thinking-machines-inkling-2-mini-looped-transformer/
+· RadixArk 发布 DaisyRose-27B：Apache 2.0 的 Agentic 编码模型，从 Qwen3.8-27B 纯 RL 后训练而来，Terminal Bench 4.1 pass@1 翻倍至 12.0，单卡可跑。
+  来源：https://www.marktechpost.com/2026/11/20/radixark-daisyrose-27b-agentic-model/
+· obra/superpowers：Agentic skills 框架与方法论：一套可用的 Agent 技能框架与软件开发方法论，GitHub 单日 +788 star。
+  来源：https://github.com/obra/superpowers
+· HKUDS/CLI-Anything：让所有软件 Agent-Native：港大数据智能实验室出品，通过 CLI-Hub 把任意软件封装为 Agent 可调用接口，单日 +699 star。
+  来源：https://github.com/HKUDS/CLI-Anything
+· firecrawl：为 Agent 提供知识基础设施：统一 API 搜索、抓取并访问 550+ 数据源，单日 +915 star。
+  来源：https://github.com/firecrawl/firecrawl
+· jingyaogong/minimind：两小时从零训出 64M 大模型：面向学习者的极简 LLM 训练项目，单日 +473 star。
+  来源：https://github.com/jingyaogong/minimind
+· Google Labs 开源 stitch-skills：面向 Stitch MCP server 的 Agent Skills 库，遵循 Agent Skills 开放标准，兼容 Antigravity、Gemini CLI、Claude Code、Cursor。
+  来源：https://github.com/google-labs-code/stitch-skills
+· DeepSeek V1 作者创业项目曝光：开源本地部署 Agent：专为本地部署设计的开源 Agent 项目，作者为 DeepSeek V1 论文一作。
+  来源：https://www.qbitai.com/2026/11/511570.html
+
+🐦 AI 圈热议
+· AI 编码 Agent 在真实工作流中完成率不足一成：The Decoder 报道的一项模拟职场测试显示，即便 Opus 5.5 与 Astra 这类顶级模型，在带同事、项目看板与不完整交接的模拟开发岗中完整关闭 ticket 的比例低于 10%——孤立测试能过，自主开发就失焦。
+  来源：https://the-decoder.com/ai-coding-agents-ace-isolated-tests-but-complete-fewer-than-one-in-ten-tasks-in-a-simulated-workplace/
+· Agent swarm 挑战 P vs. NP 引爆 HN 讨论：pequalnp.com 上一个由 Agent 集群尝试攻克 P vs. NP 的项目登上 HN 首页（114 分、105 条评论），同时 ACM 刊文回顾&quot;2026 年秋 AI 与 P vs. NP&quot;发生了什么，社区围绕&quot;AI 能否做真正原创数学&quot;激烈争论。
+  来源：https://pequalnp.com/
+
+💡 今日观察
+今天的信号高度集中在&quot;AI 做科研&quot;这条线上：黎曼猜想证明被 Lean 社区正式验收、Agent swarm 冲击 P vs. NP、Google 内部 RSI 论文流出——AI 从&quot;辅助工具&quot;变成&quot;成果生产者&quot;的转折已经发生，但 METR 的警告同时提醒我们，评测能力正在落后于能力增长，这本身是最大的系统性风险。另一条清晰的主线是 Agent 基础设施的成熟：Gemini 的 Tool Retrieval、Perplexity 的 Monitor API、CLI-Anything 与 stitch-skills 都在解决&quot;工具太多、上下文不够&quot;的同一个问题，而 NVIDIA 那篇&quot;大上下文是死路&quot;的论文正好给出了理论注脚。与此同时，Signal 限制截图、银行封杀 Agent 登录，说明 Agent 的能力扩张已经开始撞上隐私与合规的硬墙，这会是 2027 年产品设计的主要约束。最后，本地化路线值得单独留意：Inkling 2 Mini 在 32GB Mac 上跑出 79.2% SWE-bench，加上 DeepSeek V1 作者的开源本地 Agent，消费级硬件上的私有 Agent 正在从玩具变成可用选项。
+
+———
+完整图文与往期：https://importimport.github.io/ai-daily-digest/</pre></details>
+</div>
+<div class="ep">
+  <div class="ep-h">
     <span class="ep-title" id="t-2026-11-22">AI 每日简报 · 2026-11-22 周日</span>
     <button class="cbtn" data-copy="t-2026-11-22">📋 复制标题</button>
   </div>
@@ -1248,80 +1328,6 @@
 
 💡 今日观察
 今天最清晰的信号是&quot;降温&quot;与&quot;加速&quot;同时发生：一级市场上 OpenAI 融资缩水、Anthropic 下调 IPO 估值、Ramp 数据显示 AI 支出停滞，资本端的谨慎已经写在价格里；但技术端 METR 报告显示 Anthropic 的 AI 自研循环已快到一年前的两倍，Sutton 一派则在提醒 scaling 可能撞墙。对 builder 而言，更务实的参照是 Alibaba 的 Co-Design Bench——真实任务中最好的模型也仅完全解决 26.4%，而旧 benchmark 上同一批模型超过 99%，这说明&quot;能跑 demo&quot;和&quot;能交付&quot;之间的差距仍是产品化的主战场。基础设施层面，GitHub 被 AI 生成代码压垮、Kinference 与 ZYFA 这类推理控制面与算子优化项目涌现，说明瓶颈正从模型能力转向工程承载能力。
-
-———
-完整图文与往期：https://importimport.github.io/ai-daily-digest/</pre></details>
-</div>
-<div class="ep">
-  <div class="ep-h">
-    <span class="ep-title" id="t-2026-11-08">AI 每日简报 · 2026-11-08 周日</span>
-    <button class="cbtn" data-copy="t-2026-11-08">📋 复制标题</button>
-  </div>
-  <audio controls preload="none" src="audio/2026-11-08.mp3"></audio>
-  <div class="acts">
-    <a class="cbtn" href="audio/2026-11-08.mp3" download="2026-11-08.mp3">⬇️ 下载音频</a>
-    <button class="cbtn" data-copy="n-2026-11-08">📋 复制 Show Notes</button>
-  </div>
-  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-11-08">AI 每日简报 · 2026-11-08 周日
-
-🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
-
-📰 行业新闻
-· OpenAI 再融 110 亿美元，估值达 1.25 万亿美元：这是新一轮融资的首笔款项，整轮规模可能达到 200 亿美元；OpenAI 已开始向富裕个人投资者募资。
-  来源：https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/
-· Anthropic 顶着科技股抛售推进感恩节前 IPO，接受更低估值：目标估值 1.25–1.75 万亿美元（远低于期望的 2 万亿），拟募资 800–1000 亿美元。
-  来源：https://the-decoder.com/anthropic-pushes-ahead-with-pre-thanksgiving-ipo-despite-tech-selloff-accepts-lower-valuation/
-· METR 报告：Anthropic 用 AI 加速自身 AI 研发，模型改进速度约为一年前的两倍：这份历时 11 周调查的报告引发安全研究者警觉。
-  来源：https://www.theverge.com/ai-artificial-intelligence/1029126/anthropic-metr-report-accelerating-ai-development
-· OpenAI 发布 GPT-6 Cyber 安全模型：面向发现可利用漏洞并开发修复方案，训练中约束其仅在授权范围内行动。
-  来源：https://openai.com/index/introducing-gpt-6-cyber
-· 美国中期选举后，41 项数据中心相关公投中 40 项通过限制性措施：民主党大胜，AI 数据中心扩张面临更强的政治阻力。
-  来源：https://techcrunch.com/podcast/how-a-blue-wave-midterm-might-reshape-the-ai-industry/
-· Claude Code 的“Don't Ask Again”功能导致密码泄露至 1,122 个公开 GitHub 文件：编码代理将密钥写入可公开访问的配置文件。
-  来源：https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again
-· Microsoft Research 的 AI Frontiers 团队宣告结束：该团队负责人 John Langford 在博客中披露了这一消息，HN 讨论热度很高。
-  来源：https://hunch.net/?p=13764006
-· Ramp 数据显示 AI 支出停滞，恰逢 Anthropic 临近 IPO：使用量持续上升，但支出因降价与成本控制而走平。
-  来源：https://techcrunch.com/2026/11/06/ramp-data-shows-ai-spending-stalling-just-as-anthropic-nears-its-ipo/
-· Perplexity 推出常驻 Agent “Teammates”：每个 Agent 在独立虚拟机上持续推进长期项目，需 200 美元/月的 Max 套餐。
-  来源：https://the-decoder.com/perplexity-now-has-its-own-always-on-ai-agent/
-· Meta 为 Muse Agent 推出 “Spaces”：用户可在 Muse 内构建购物中心、学习面板等应用化自定义体验。
-  来源：https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/
-· Google 发布 Gemini Omni 1.2 Flash：原生 15 秒视频生成与多轮对话式编辑，720p 视频降价 30% 至每秒 0.07 美元。
-  来源：https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/
-
-📄 重要论文
-· Tools Need Not Speak in Text: Latent Context Compression for Agents：挑战“工具输出必须以文本进入上下文”的假设，用隐空间压缩工具观测，提升多步 Agent 的上下文效率。
-  来源：https://huggingface.co/papers/2611.06500
-· SAE Interprets MoE：稀疏自编码器揭示 MoE 专家具有人类可解释的细粒度专精：在特征空间而非领域标签上分析专家贡献。
-  来源：https://huggingface.co/papers/2611.08089
-· Identically Trained Language Models Break on Different Jailbreaks：150 个同数据同安全训练的模型显示，越狱脆弱性在不同预训练随机种子间差异显著。
-  来源：https://huggingface.co/papers/2610.34074
-· Muir: Linear Attention with Sensitivity-Allocated Gating and Matched-Filter Readout：指出线性注意力状态更新对“擦除”的敏感度远低于“写入”，据此重新分配门控能力。
-  来源：https://huggingface.co/papers/2611.08376
-· Open-HumanScale：首个将第一视角人类视频扩展至 5 万小时的完全开放配方：含 Open-HumanScale-50K 语料，带手部运动与自然语言标注。
-  来源：https://huggingface.co/papers/2611.06817
-
-🔧 开源项目
-· cloudflare/security-audit-skill：用于多阶段安全审计的编码 Agent skill，产出可独立验证的机器可读结论，单日 +2,085 star。
-  来源：https://github.com/cloudflare/security-audit-skill
-· vercel-labs/agent-browser：面向 AI Agent 的浏览器自动化 CLI。
-  来源：https://github.com/vercel-labs/agent-browser
-· Thinking Machines 发布 Inkling 2 Small（594B MoE / 17B 激活）：Artificial Analysis 智能指数 31 分，运行于 Tinker，Apache 2.0 权重计划中。
-  来源：https://www.marktechpost.com/2026/11/05/thinking-machines-inkling-2-small-release/
-· Buoyant 开源 Kinference：Kubernetes + vLLM 推理控制平面：Apache 2.0，提供声明式路由、KV-cache 感知负载均衡与租户级指标，官方基准中 TTFT 中位数降低 95%。
-  来源：https://www.marktechpost.com/2026/11/07/buoyant-kinference-open-source-inference-control-plane-kubernetes-vllm/
-· Zyphra 发布 ZYFA：AMD MI355X 的 FP8 FlashAttention 内核：真实模型激活上比 AMD AITER 快 1.16–1.76 倍，head dim 128 时误差低 62–78%。
-  来源：https://www.marktechpost.com/2026/11/06/zyphra-zyfa-fp8-flashattention-amd-mi355x/
-
-🐦 AI 圈热议
-· “Agent Skills” 仓库集体霸榜 GitHub Trending：anthropics/skills、google/skills、mattpocock/skills 同日上榜，社区正围绕“技能目录”这一形态快速形成事实标准；与此同时，量子位发文警告 AGENTS.MD 可能成为新型攻击面。
-  来源：https://github.com/anthropics/skills
-· 开源模型网络攻击能力逼近闭源，防守窗口收窄：Vals AI 基准显示 GPT-6 Sol Daybreak 达成 80.8% 攻击目标，而开源 DeepSeek V4.1 Flash 以十分之一成本达到 72.8%，Wired 与 The Decoder 同日报道。
-  来源：https://the-decoder.com/the-gap-between-open-and-closed-ai-models-in-cyber-capabilities-keeps-shrinking/
-
-💡 今日观察
-今天最清晰的信号是“资本与能力同时进入收敛期”：OpenAI 转向牙医等个人投资者、Anthropic 下调 IPO 估值、Ramp 数据显示企业 AI 支出走平，三者指向同一个事实——AI 收入曲线不再能靠叙事支撑。技术侧则相反，METR 报告显示 Anthropic 的模型改进速度翻倍，递归自我改进开始有实证，而开源模型在网络攻击能力上仅落后闭源 8 个百分点，防守方的窗口在真实收窄。中间层最值得关注的是 “Agent Skills” 生态的爆发，它正在把 Agent 能力从一次性 prompt 变成可分发、可审计、也可被投毒的软件资产——Cloudflare 的审计 skill 和 AGENTS.MD 的安全警告是同一枚硬币的两面。
 
 ———
 完整图文与往期：https://importimport.github.io/ai-daily-digest/</pre></details>
