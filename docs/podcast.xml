@@ -15,6 +15,27 @@
     <image><url>https://importimport.github.io/ai-daily-digest/podcast-cover.png</url><title>AI 每日简报</title><link>https://importimport.github.io/ai-daily-digest/</link></image>
     <itunes:owner><itunes:name>AI Daily Digest</itunes:name></itunes:owner>
     <item>
+      <title>AI 每日简报 · 2026-11-24 周二</title>
+      <description>早上好，欢迎收听今天的 AI 日报，今天是 2026 年 11 月 24 日。今天的信息量相当大，一句话概括看点：架构效率开始取代参数规模成为竞争主轴，Agent 正从能做事走向能担责，而治理层面的不确定性也在同步放大。我们一条条聊。
+先看大厂动作。Anthropic 发布了 Claude Ship，把三个 Agent 打包在一起，能评审、修复并直接批准 pull request，其中代码评审已经正式可用，另外两个新 Agent 还在公测。这意味着 AI 生成代码的评审瓶颈，开始被 Agent 自己接管了。OpenAI 这边把 GPT-6.2 Sol 设为 ChatGPT 的默认模型并全球铺开，内部测试里图像理解从百分之四十七点四提升到百分之七十一点七，复杂指令正确率百分之七十八点一，多模态和指令遵循是双升。另外 GPT-6.2 Astra 独立完成了一个 Lean 机器可验证的数学证明，因为数学库缺少关键基础，它自己发明了证明策略，在一个高难测试集上五十六题解出四十九题登顶。OpenAI 首席科学家 Jakub Pachocki 还首次公开了 GPT 全系的 perplexity 曲线，呼吁行业把 perplexity 作为统一进度指标，并在行为控制力衰退之前设定共享的能力上限。
+国内这边，Z.ai 发布了七百五十 B 的旗舰模型 GLM-5.4，用的是首个 Loop Transformer 架构，二十八层权重共享层跑两遍，官方称可以对标两到三万亿参数的模型，不过目前只有三十 B 的测试模型有基准分数，API 和开放权重还要等安全评估。蚂蚁 OceanBase 发布了湖库一体的 AI 数据平台 OceanLake，核心引擎全球开源。端侧也有实测，一千四百五十亿参数塞进笔记本，跑到每秒八十多个 token，零 token 成本、断网可用的本地编程场景被验证可行。蚂蚁医疗健康还五连发，开源加本地部署，覆盖望闻问切。
+资本和监管层面同样热闹。Amazon 花七十五亿美元收购 Decart 的 AI 优化技术和研究团队，赶在对外销售 Trainium 芯片之前补齐软件栈。Google 的搜索 AI Mode 接入了 Drive 和 Wallet，推出 Personal Intelligence，生态内用户数据成了搜索差异化的核心资产。美国拟将亚洲 AI 公司 Megaspeed 列入黑名单，芯片出口管制正向东南亚中转网络延伸。黄仁勋被 Nvidia 董事会复职，下周要去参议院作证。俄勒冈和弗吉尼亚两州起诉 SpaceX，指控 Grok 的深度伪造防护不足。还有一条很现实，美国大型银行封禁第三方 AI Agent 登录用户账户，Bot 操作失误的损失由用户自己承担。
+论文和开源方面，今天的主题是自我改进和权限隔离。Self-WSP 让语言模型读取自身权重、提出编辑方案，小模型自我改写第一次被系统验证。WeightCode 更进一步，直接向已训练网络写权重程序来安装新能力。Intent Contracts 干脆把工具从规划模型手里拿走，每步只提交合约，由校验代码生成真实调用。开源榜上，CLI-Anything 想让所有软件变成 Agent 原生，firecrawl 做 Agent 的联网取数入口，Claude-BugHunter 把安全攻防经验结构化成八十四项技能，今天涨了两千多星。
+最后是今日观察。今天最清晰的信号，是架构效率正在取代参数规模：GLM-5.4 用二十八层跑两遍对标万亿参数，端侧一千四百五十亿塞进笔记本，同一天多条独立证据指向同一方向。第二个信号是 Agent 开始承担审批和责任，但银行封禁 Agent 登录提醒我们，权限与责任边界才是落地的真正门槛。最值得警惕的是那个模拟职场测试，编程 Agent 的完整任务完成率不足一成，benchmark 饱和和真实工程能力之间的鸿沟，可能比模型发布节奏更值得投入。再加上 OpenAI 公开 perplexity 曲线呼吁共享上限，配合黄仁勋事件和州级诉讼，行业正在同时面对能力可预测和治理不可预测这两种不确定性。好，今天就聊到这儿，我们明天见。</description>
+      <itunes:summary>早上好，欢迎收听今天的 AI 日报，今天是 2026 年 11 月 24 日。今天的信息量相当大，一句话概括看点：架构效率开始取代参数规模成为竞争主轴，Agent 正从能做事走向能担责，而治理层面的不确定性也在同步放大。我们一条条聊。
+先看大厂动作。Anthropic 发布了 Claude Ship，把三个 Agent 打包在一起，能评审、修复并直接批准 pull request，其中代码评审已经正式可用，另外两个新 Agent 还在公测。这意味着 AI 生成代码的评审瓶颈，开始被 Agent 自己接管了。OpenAI 这边把 GPT-6.2 Sol 设为 ChatGPT 的默认模型并全球铺开，内部测试里图像理解从百分之四十七点四提升到百分之七十一点七，复杂指令正确率百分之七十八点一，多模态和指令遵循是双升。另外 GPT-6.2 Astra 独立完成了一个 Lean 机器可验证的数学证明，因为数学库缺少关键基础，它自己发明了证明策略，在一个高难测试集上五十六题解出四十九题登顶。OpenAI 首席科学家 Jakub Pachocki 还首次公开了 GPT 全系的 perplexity 曲线，呼吁行业把 perplexity 作为统一进度指标，并在行为控制力衰退之前设定共享的能力上限。
+国内这边，Z.ai 发布了七百五十 B 的旗舰模型 GLM-5.4，用的是首个 Loop Transformer 架构，二十八层权重共享层跑两遍，官方称可以对标两到三万亿参数的模型，不过目前只有三十 B 的测试模型有基准分数，API 和开放权重还要等安全评估。蚂蚁 OceanBase 发布了湖库一体的 AI 数据平台 OceanLake，核心引擎全球开源。端侧也有实测，一千四百五十亿参数塞进笔记本，跑到每秒八十多个 token，零 token 成本、断网可用的本地编程场景被验证可行。蚂蚁医疗健康还五连发，开源加本地部署，覆盖望闻问切。
+资本和监管层面同样热闹。Amazon 花七十五亿美元收购 Decart 的 AI 优化技术和研究团队，赶在对外销售 Trainium 芯片之前补齐软件栈。Google 的搜索 AI Mode 接入了 Drive 和 Wallet，推出 Personal Intelligence，生态内用户数据成了搜索差异化的核心资产。美国拟将亚洲 AI 公司 Megaspeed 列入黑名单，芯片出口管制正向东南亚中转网络延伸。黄仁勋被 Nvidia 董事会复职，下周要去参议院作证。俄勒冈和弗吉尼亚两州起诉 SpaceX，指控 Grok 的深度伪造防护不足。还有一条很现实，美国大型银行封禁第三方 AI Agent 登录用户账户，Bot 操作失误的损失由用户自己承担。
+论文和开源方面，今天的主题是自我改进和权限隔离。Self-WSP 让语言模型读取自身权重、提出编辑方案，小模型自我改写第一次被系统验证。WeightCode 更进一步，直接向已训练网络写权重程序来安装新能力。Intent Contracts 干脆把工具从规划模型手里拿走，每步只提交合约，由校验代码生成真实调用。开源榜上，CLI-Anything 想让所有软件变成 Agent 原生，firecrawl 做 Agent 的联网取数入口，Claude-BugHunter 把安全攻防经验结构化成八十四项技能，今天涨了两千多星。
+最后是今日观察。今天最清晰的信号，是架构效率正在取代参数规模：GLM-5.4 用二十八层跑两遍对标万亿参数，端侧一千四百五十亿塞进笔记本，同一天多条独立证据指向同一方向。第二个信号是 Agent 开始承担审批和责任，但银行封禁 Agent 登录提醒我们，权限与责任边界才是落地的真正门槛。最值得警惕的是那个模拟职场测试，编程 Agent 的完整任务完成率不足一成，benchmark 饱和和真实工程能力之间的鸿沟，可能比模型发布节奏更值得投入。再加上 OpenAI 公开 perplexity 曲线呼吁共享上限，配合黄仁勋事件和州级诉讼，行业正在同时面对能力可预测和治理不可预测这两种不确定性。好，今天就聊到这儿，我们明天见。</itunes:summary>
+      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-11-24.mp3" length="1687536" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-24.mp3</guid>
+      <pubDate>Tue, 24 Nov 2026 08:00:00 +0800</pubDate>
+      <itunes:duration>04:41</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
+    </item>
+    <item>
       <title>AI 每日简报 · 2026-11-23 周一</title>
       <description>早上好，今天是 2026 年 11 月 23 日，欢迎收听 AI 行业每日播客。今天信息量不小，我帮你梳理出一条主线：AI 正在从辅助工具变成成果生产者，但评测、隐私和合规这几道坎，也同时摆到了台面上。咱们一条条说。
 先看行业动态。Anthropic 今天登陆纳斯达克，完成了史上最大规模的 AI 公司 IPO，但尴尬的是，上市当天 Claude 就出现了服务降级，市场的悲观情绪并没有因为上市而扭转。头部公司的估值和产品稳定性之间的张力，第一次这么公开地暴露出来。另一边，DeepSeek 和 FlashAttention 的多个生产级算子完成了形式化验证，这是全球首次针对生产环境 AI 底层算子做这件事，意味着推理链路里的隐性错误风险可以被压低了。
@@ -371,33 +392,6 @@ Meta 这边走的是另一条路，发布轻量模型 Muse Ember，专门给 Age
       <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-10.mp3</guid>
       <pubDate>Tue, 10 Nov 2026 08:00:00 +0800</pubDate>
       <itunes:duration>05:16</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
-    </item>
-    <item>
-      <title>AI 每日简报 · 2026-11-09 周一</title>
-      <description>早上好，欢迎收听今天的 AI 日报，今天是 2026 年 11 月 9 号，星期一。今天的关键词有点分裂，一边是资本在降温，一边是技术在加速，咱们一个一个说。
-先看钱这边的动静。OpenAI 又融了 110 亿美元，估值 1.25 万亿美元，听着吓人，但注意，这轮融资还没关闭，而且比之前想要的 1.4 万亿缩了水。同一天，Anthropic 也在推进感恩节前的 IPO，估值区间 1.25 到 1.75 万亿美元，同样远低于此前期望的 2 万亿。再加上 Ramp 的数据显示 AI 使用量还在涨、支出却持平，资本端的谨慎已经明明白白写在价格里了。
-公司治理这边有个大新闻。英伟达董事会就黄仁勋和一位疑似中国间谍的关系启动了独立调查。黄仁勋向全员发信承认了婚外情，涉事者是 Megaspeed 的高管 Alice Huang，据报被中国国安部招募，目的是获取美国 AI 芯片情报。芯片出口管制叠加公司治理风险，这件事后续值得盯紧。
-企业落地这边也有阻力。高盛据悉撤下了银行家和交易员用的 Claude Code，金融业对 AI 编码工具的合规和数据安全顾虑是实打实的。另一边，OpenAI 突然大规模封号，靠非官方渠道白嫖 API 的时代算是走到头了，依赖这条路子的开发者得重新算成本了。
-再看技术端，节奏完全不一样。METR 发了一份报告，说 Anthropic 用 AI 自动化 AI 研发，进展比一年前快了大约一倍，而且没有明显放缓的迹象。递归自我改进这件事，正在从假设变成可以测量的现实。不过 Richard Sutton 泼了盆冷水，这位苦涩教训的提出者重申，算力堆叠不是智能的充分条件，需要根本性的新学习方法。scaling 路线之争，又热起来了。
-基础设施层面也在承压。GitHub 快被 AI 生成的代码压垮了，OpenAI 在收购替代品，Anthropic 自研，马斯克也入了局。开源社区这边，Buoyant 的 Kinference 给 Kubernetes 加 vLLM 做了推理控制平面，官方 benchmark 中位首字延迟降了 95%；Zyphra 的 ZYFA 则给 AMD MI355X 做了 FP8 注意力算子，比官方库快一到一点七倍。瓶颈正在从模型能力转向工程承载能力。
-论文方面挑两条说。一条是工具返回结果不用文本、改用隐空间压缩，直接缓解 agent 长上下文膨胀的问题；另一条是 150 个模型的实验发现，同样数据、同样安全训练，只是预训练随机种子不同，被攻破的越狱集合就不一样，也就是说，单个 checkpoint 的越狱评测结论不能外推。
-最后是圈内热议。Karpathy 用 Claude Opus 5.5 一个周末做了个策展视频平台，从 4300 万条 Hacker News 评论里筛出六千多个精选视频，他说效果比 YouTube 自己的推荐还好。周末项目的产能边界，确实在被重写。
-今日观察。今天最清晰的信号，是降温和加速同时发生。资本端，OpenAI 融资缩水、Anthropic 下调估值、AI 支出停滞，谨慎已经写进价格；技术端，AI 自研循环快到一年前的两倍，但 Sutton 一派在提醒 scaling 可能撞墙。对开发者来说，更务实的参照是，真实任务里最好的模型也只完全解决了百分之二十六点四，而旧 benchmark 上同一批模型超过百分之九十九。能跑 demo 和能交付之间的差距，仍然是产品化的主战场。好，今天就聊到这儿，我们明天见。</description>
-      <itunes:summary>早上好，欢迎收听今天的 AI 日报，今天是 2026 年 11 月 9 号，星期一。今天的关键词有点分裂，一边是资本在降温，一边是技术在加速，咱们一个一个说。
-先看钱这边的动静。OpenAI 又融了 110 亿美元，估值 1.25 万亿美元，听着吓人，但注意，这轮融资还没关闭，而且比之前想要的 1.4 万亿缩了水。同一天，Anthropic 也在推进感恩节前的 IPO，估值区间 1.25 到 1.75 万亿美元，同样远低于此前期望的 2 万亿。再加上 Ramp 的数据显示 AI 使用量还在涨、支出却持平，资本端的谨慎已经明明白白写在价格里了。
-公司治理这边有个大新闻。英伟达董事会就黄仁勋和一位疑似中国间谍的关系启动了独立调查。黄仁勋向全员发信承认了婚外情，涉事者是 Megaspeed 的高管 Alice Huang，据报被中国国安部招募，目的是获取美国 AI 芯片情报。芯片出口管制叠加公司治理风险，这件事后续值得盯紧。
-企业落地这边也有阻力。高盛据悉撤下了银行家和交易员用的 Claude Code，金融业对 AI 编码工具的合规和数据安全顾虑是实打实的。另一边，OpenAI 突然大规模封号，靠非官方渠道白嫖 API 的时代算是走到头了，依赖这条路子的开发者得重新算成本了。
-再看技术端，节奏完全不一样。METR 发了一份报告，说 Anthropic 用 AI 自动化 AI 研发，进展比一年前快了大约一倍，而且没有明显放缓的迹象。递归自我改进这件事，正在从假设变成可以测量的现实。不过 Richard Sutton 泼了盆冷水，这位苦涩教训的提出者重申，算力堆叠不是智能的充分条件，需要根本性的新学习方法。scaling 路线之争，又热起来了。
-基础设施层面也在承压。GitHub 快被 AI 生成的代码压垮了，OpenAI 在收购替代品，Anthropic 自研，马斯克也入了局。开源社区这边，Buoyant 的 Kinference 给 Kubernetes 加 vLLM 做了推理控制平面，官方 benchmark 中位首字延迟降了 95%；Zyphra 的 ZYFA 则给 AMD MI355X 做了 FP8 注意力算子，比官方库快一到一点七倍。瓶颈正在从模型能力转向工程承载能力。
-论文方面挑两条说。一条是工具返回结果不用文本、改用隐空间压缩，直接缓解 agent 长上下文膨胀的问题；另一条是 150 个模型的实验发现，同样数据、同样安全训练，只是预训练随机种子不同，被攻破的越狱集合就不一样，也就是说，单个 checkpoint 的越狱评测结论不能外推。
-最后是圈内热议。Karpathy 用 Claude Opus 5.5 一个周末做了个策展视频平台，从 4300 万条 Hacker News 评论里筛出六千多个精选视频，他说效果比 YouTube 自己的推荐还好。周末项目的产能边界，确实在被重写。
-今日观察。今天最清晰的信号，是降温和加速同时发生。资本端，OpenAI 融资缩水、Anthropic 下调估值、AI 支出停滞，谨慎已经写进价格；技术端，AI 自研循环快到一年前的两倍，但 Sutton 一派在提醒 scaling 可能撞墙。对开发者来说，更务实的参照是，真实任务里最好的模型也只完全解决了百分之二十六点四，而旧 benchmark 上同一批模型超过百分之九十九。能跑 demo 和能交付之间的差距，仍然是产品化的主战场。好，今天就聊到这儿，我们明天见。</itunes:summary>
-      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-11-09.mp3" length="1438560" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-09.mp3</guid>
-      <pubDate>Mon, 09 Nov 2026 08:00:00 +0800</pubDate>
-      <itunes:duration>03:59</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
     </item>
