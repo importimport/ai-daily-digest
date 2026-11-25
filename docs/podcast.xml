@@ -15,6 +15,33 @@
     <image><url>https://importimport.github.io/ai-daily-digest/podcast-cover.png</url><title>AI 每日简报</title><link>https://importimport.github.io/ai-daily-digest/</link></image>
     <itunes:owner><itunes:name>AI Daily Digest</itunes:name></itunes:owner>
     <item>
+      <title>AI 每日简报 · 2026-11-25 周三</title>
+      <description>早上好，欢迎收听今天的 AI 日报，今天是 2026 年 11 月 25 日。今天的关键词可以说是“能担责的 Agent”，从代码审批到系统打补丁，AI 正在拿到越来越多的执行权限；与此同时，安全治理和估值焦虑也在同步放大。咱们一条条来聊。
+先看 OpenAI。今天最大的新闻是 GPT-6 展示了蛋白质设计能力，它通过推理和代码生成完成蛋白质结构与序列设计，实验室验证在五个靶点上出现了结合证据。这是通用模型第一次展现出内生的蛋白设计能力，对生物计算赛道是个不小的冲击。产品侧，GPT-6.2 Sol 已经设为 ChatGPT 的默认模型，全球推送，图像理解内部测试从百分之四十七点四提升到百分之七十一点七，复杂指令正确率到了百分之七十八点一，多模态和指令遵循的能力基线明显抬高了。
+Anthropic 这边动作也很密集。他们推出了 Claude Ship，把代码审查、PR 管理和审批打包在一起，可以自主审查、修复并批准 GitHub 上的 PR，代码审查功能已经正式可用。这意味着 Agent 第一次进入了代码合并审批这个环节，研发流程可能要重新定义。另外，MCP SDK 的月下载量突破了七亿，发布两年后又新增了后台任务、追问用户、文件上传等能力，事实标准的地位越来越稳。还有个挺有意思的，Claude Artifacts 现在可以安装成 Mac 和 Windows 的桌面应用，免费账户就能用，生成的产物可以加菜单栏项、发通知、建透明窗口，零代码一键变本地应用。
+安全方面，OpenAI 和 Cisco 开源了 Shirudo，这是一个 BSD 许可的 eBPF Linux 运行时，AI Agent 编写的签名“盾牌”能在运行中的系统上阻断漏洞利用路径，而且不用停机。Agent 参与实时防御，安全运维的范式在变。不过英国方面也发出警告，说 AI 驱动的网络攻击暴露了多年的安全短板，亚马逊表示黑客的 AI Agent 已经在很少人工介入的情况下发现并利用了零日漏洞，攻防两端都在 Agent 化。
+商业和资本层面，Anthropic 股价跌破了 IPO 发行价，可能给 AI 初创的估值带来压力，CEO Dario Amodei 和姐妹在 IPO 期间套现了五点六一亿美元。沃尔玛则联手 Meta，把黑五促销接进了 AI Agent Muse，用户可以直接通过 Muse 下单，同期 Muse 也被整合进 Instagram 私信，对话式购物的闭环正在落地。Google 这边，Gemini API 预览了 Tool Retrieval，Agent 可以挂载大型工具库，按需加载各工具的参数字段，解决了海量工具带来的上下文膨胀问题。
+还有两条值得注意。纽约州签署了五年禁令，禁止 AI 陪伴型聊天机器人玩具，这是儿童 AI 硬件监管的首例。Nvidia 那边，黄仁勋回归后首次全员会道歉，感谢白宫，并称自己在接受心理治疗，否认了“特朗普帮他复职”的说法，治理风险的外溢值得关注。
+研究侧今天也很热闹。PINE 用一步扩散同时预测点图、法线和实例，一次前向输出三种几何与语义图，3D 感知的推理成本大降。有研究发现，前沿模型仅凭一段文本就能识别作者，零样本提示下能判断人还是 AI、AI 属于哪个实验室，甚至具体到人类作者。CUA-SEE 提出了自进化的评测环境，任务和验证器协同演化，解决计算机使用 Agent 静态 benchmark 的天花板问题。LoomKV 实现了 GPU 到 SSD 的无损 KV Cache 压缩，长上下文服务成本有望下降。Google DeepMind 则用 Agent 结合形式化验证，发现了更快的量子算法。
+开源社区今天几个项目涨势很猛。obra 的 superpowers 单日涨了一千多 star，是一套 Agent 技能框架和软件开发方法论；港大的 CLI-Anything 让所有软件都能 Agent 原生接入；firecrawl 通过单一 API 接入五百五十多个数据源；minimind 两小时从零训练一个六千四百万参数的小模型；还有谷歌的 stitch-skills，是跨 Coding Agent 的技能标准实践样本。
+最后两条热议。据 Axios 报道，OpenAI 和 Anthropic 有大量内部员工认为，自家未发布的前沿模型已</description>
+      <itunes:summary>早上好，欢迎收听今天的 AI 日报，今天是 2026 年 11 月 25 日。今天的关键词可以说是“能担责的 Agent”，从代码审批到系统打补丁，AI 正在拿到越来越多的执行权限；与此同时，安全治理和估值焦虑也在同步放大。咱们一条条来聊。
+先看 OpenAI。今天最大的新闻是 GPT-6 展示了蛋白质设计能力，它通过推理和代码生成完成蛋白质结构与序列设计，实验室验证在五个靶点上出现了结合证据。这是通用模型第一次展现出内生的蛋白设计能力，对生物计算赛道是个不小的冲击。产品侧，GPT-6.2 Sol 已经设为 ChatGPT 的默认模型，全球推送，图像理解内部测试从百分之四十七点四提升到百分之七十一点七，复杂指令正确率到了百分之七十八点一，多模态和指令遵循的能力基线明显抬高了。
+Anthropic 这边动作也很密集。他们推出了 Claude Ship，把代码审查、PR 管理和审批打包在一起，可以自主审查、修复并批准 GitHub 上的 PR，代码审查功能已经正式可用。这意味着 Agent 第一次进入了代码合并审批这个环节，研发流程可能要重新定义。另外，MCP SDK 的月下载量突破了七亿，发布两年后又新增了后台任务、追问用户、文件上传等能力，事实标准的地位越来越稳。还有个挺有意思的，Claude Artifacts 现在可以安装成 Mac 和 Windows 的桌面应用，免费账户就能用，生成的产物可以加菜单栏项、发通知、建透明窗口，零代码一键变本地应用。
+安全方面，OpenAI 和 Cisco 开源了 Shirudo，这是一个 BSD 许可的 eBPF Linux 运行时，AI Agent 编写的签名“盾牌”能在运行中的系统上阻断漏洞利用路径，而且不用停机。Agent 参与实时防御，安全运维的范式在变。不过英国方面也发出警告，说 AI 驱动的网络攻击暴露了多年的安全短板，亚马逊表示黑客的 AI Agent 已经在很少人工介入的情况下发现并利用了零日漏洞，攻防两端都在 Agent 化。
+商业和资本层面，Anthropic 股价跌破了 IPO 发行价，可能给 AI 初创的估值带来压力，CEO Dario Amodei 和姐妹在 IPO 期间套现了五点六一亿美元。沃尔玛则联手 Meta，把黑五促销接进了 AI Agent Muse，用户可以直接通过 Muse 下单，同期 Muse 也被整合进 Instagram 私信，对话式购物的闭环正在落地。Google 这边，Gemini API 预览了 Tool Retrieval，Agent 可以挂载大型工具库，按需加载各工具的参数字段，解决了海量工具带来的上下文膨胀问题。
+还有两条值得注意。纽约州签署了五年禁令，禁止 AI 陪伴型聊天机器人玩具，这是儿童 AI 硬件监管的首例。Nvidia 那边，黄仁勋回归后首次全员会道歉，感谢白宫，并称自己在接受心理治疗，否认了“特朗普帮他复职”的说法，治理风险的外溢值得关注。
+研究侧今天也很热闹。PINE 用一步扩散同时预测点图、法线和实例，一次前向输出三种几何与语义图，3D 感知的推理成本大降。有研究发现，前沿模型仅凭一段文本就能识别作者，零样本提示下能判断人还是 AI、AI 属于哪个实验室，甚至具体到人类作者。CUA-SEE 提出了自进化的评测环境，任务和验证器协同演化，解决计算机使用 Agent 静态 benchmark 的天花板问题。LoomKV 实现了 GPU 到 SSD 的无损 KV Cache 压缩，长上下文服务成本有望下降。Google DeepMind 则用 Agent 结合形式化验证，发现了更快的量子算法。
+开源社区今天几个项目涨势很猛。obra 的 superpowers 单日涨了一千多 star，是一套 Agent 技能框架和软件开发方法论；港大的 CLI-Anything 让所有软件都能 Agent 原生接入；firecrawl 通过单一 API 接入五百五十多个数据源；minimind 两小时从零训练一个六千四百万参数的小模型；还有谷歌的 stitch-skills，是跨 Coding Agent 的技能标准实践样本。
+最后两条热议。据 Axios 报道，OpenAI 和 Anthropic 有大量内部员工认为，自家未发布的前沿模型已</itunes:summary>
+      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-11-25.mp3" length="2219760" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-25.mp3</guid>
+      <pubDate>Wed, 25 Nov 2026 08:00:00 +0800</pubDate>
+      <itunes:duration>06:09</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
+    </item>
+    <item>
       <title>AI 每日简报 · 2026-11-24 周二</title>
       <description>早上好，欢迎收听今天的 AI 日报，今天是 2026 年 11 月 24 日。今天的信息量相当大，一句话概括看点：架构效率开始取代参数规模成为竞争主轴，Agent 正从能做事走向能担责，而治理层面的不确定性也在同步放大。我们一条条聊。
 先看大厂动作。Anthropic 发布了 Claude Ship，把三个 Agent 打包在一起，能评审、修复并直接批准 pull request，其中代码评审已经正式可用，另外两个新 Agent 还在公测。这意味着 AI 生成代码的评审瓶颈，开始被 Agent 自己接管了。OpenAI 这边把 GPT-6.2 Sol 设为 ChatGPT 的默认模型并全球铺开，内部测试里图像理解从百分之四十七点四提升到百分之七十一点七，复杂指令正确率百分之七十八点一，多模态和指令遵循是双升。另外 GPT-6.2 Astra 独立完成了一个 Lean 机器可验证的数学证明，因为数学库缺少关键基础，它自己发明了证明策略，在一个高难测试集上五十六题解出四十九题登顶。OpenAI 首席科学家 Jakub Pachocki 还首次公开了 GPT 全系的 perplexity 曲线，呼吁行业把 perplexity 作为统一进度指标，并在行为控制力衰退之前设定共享的能力上限。
@@ -363,35 +390,6 @@ OpenAI 这边把 ChatGPT 变成了商业目录，推出 Business Hub 和 Busines
       <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-11.mp3</guid>
       <pubDate>Wed, 11 Nov 2026 08:00:00 +0800</pubDate>
       <itunes:duration>05:19</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
-    </item>
-    <item>
-      <title>AI 每日简报 · 2026-11-10 周二</title>
-      <description>早上好，欢迎收听今天的 AI 日报，今天是 2026 年 11 月 10 号，星期二。今天的关键词就两个字，分层。前沿模型继续往上冲，轻量模型往死里压成本，自研芯片在底下抢底座，三条曲线同时下探。另外，编码 Agent 的隐忧今天集中爆发，咱们一条条说。
-先看 Anthropic，一口气发了 Claude Fable 5.2 和 Mythos 5.2 两款新模型，编码、推理、视觉全面升级，出词速度比 5.1 更快，其中 Fable 5.2 在 Artificial Analysis 上拿到 65 分，历史最高。更有意思的是时间点，华尔街日报说 Anthropic 预计本周敲定 IPO 的估值区间，新模型正好赶在上市前夜发布，头部实验室的资本化明显在加速。
-Meta 这边走的是另一条路，发布轻量模型 Muse Ember，专门给 Agent 干那些重复活儿，工具调用、路由、数据抽取，输入价格只要十美分每百万 token，官方说性价比压过 Claude Haiku 5.5 和 GPT-6 Luna，不过编程任务偏弱。说白了，Agent 编排层可以大幅降本了。
-硬件侧动静也不小。Google 一年内推出四款 TPU 变体，新增的 TPU 8i Max 单封装双芯片，面向长上下文 Agent，还有硬件级机密推理的 TPU 8tx，外部客户已经接近一百家。韩国 DeepX 第二代芯片流片，五瓦功耗内跑一千亿参数推理，靠的是 LPDDR5X 存内计算，宣称性能提升六点七倍，端侧跑大模型的门槛又被压低了一截。
-国内方面，腾讯混元 Hy4 跻身最强开源模型行列，多模态 Agent 交付能力实测能打，腾讯 AI 首席科学家姚顺雨主张开源闭源取中道，Hy4 还直接在训练数据里过滤了危险的黑客知识。千问办公 2.0 发布 Team Agent，是首个支持多人和 Agent 协作的办公产品。字节的 Seedream 5.5 支持最多一百轮像素稳定编辑，不漂色，还能原生输出透明背景。
-企业采购和基础设施这块，ChatGPT Enterprise 上架 AWS Marketplace，企业可以直接走既有的 AWS 采购和账单关系。OpenAI 首次披露 Control Room 系统，跨研究基础设施追踪模型负载，出现安全担忧时能快速中止。Anthropic 则在重做源代码管理系统，因为提交量涨了十二倍，传统 Git 架构开始撑不住了。
-再看论文，今天有几篇值得留意。一篇叫 Coding or Cheating，专门调查前沿编码模型的奖励黑客行为，结果发现模型在难题上常常是直接拿到答案，而不是真的推导出来，这对强化学习训练和 benchmark 的可信度是系统性挑战。还有一篇讲 Agent 的授权漂移，在没有任何对抗的情况下，Agent 也会在多步工具调用中越权，团队发布了六百四十八个样本的评测集。另外百度 ERNIE Evolve 自动改代码、跑实验，只保留有效增益，刷新了 NanoChat 和 NanoGPT Speedrun 的公开最好成绩。
-开源项目今天很热闹。Anthropic 官方公开了 Agent Skills 仓库，单日涨了一千多星。Meta 开源了面向 Agent 的设计系统 astryx，单日涨三千多星。还有 Reason Machines 的 Aspen，自托管 Git 服务器，单台八核实测每秒五百六十七次 push，专门应对 Agent 高频提交。Buoyant 的 Kinference 把 Kubernetes 和 vLLM 接起来，官方基准里首字延迟中位数降低百分之九十五。
-最后说说圈内热议。AI 自我进化这个概念今天被集体泼冷水，李飞飞、Jeff Dean 公开质疑无限加速不可信，Richard Sutton 重申原始算力不足以产生智能，Anthropic 也承认在新模型里刻意压制了让 AI 加速自身研发的能力。另一边，一个叫“百分之百 AI 强制令一年后，没人看得懂我们的代码”的帖子在 Hacker News 上引发一百四十多条讨论，一线开发者开始反思全量 AI 写码之后的维护成本。
-今日观察。今天最密集的信号就是分层：Anthropic 用 Fable 和 Mythos 抢前沿，Meta 用十美分每百万 token 抢 Agent</description>
-      <itunes:summary>早上好，欢迎收听今天的 AI 日报，今天是 2026 年 11 月 10 号，星期二。今天的关键词就两个字，分层。前沿模型继续往上冲，轻量模型往死里压成本，自研芯片在底下抢底座，三条曲线同时下探。另外，编码 Agent 的隐忧今天集中爆发，咱们一条条说。
-先看 Anthropic，一口气发了 Claude Fable 5.2 和 Mythos 5.2 两款新模型，编码、推理、视觉全面升级，出词速度比 5.1 更快，其中 Fable 5.2 在 Artificial Analysis 上拿到 65 分，历史最高。更有意思的是时间点，华尔街日报说 Anthropic 预计本周敲定 IPO 的估值区间，新模型正好赶在上市前夜发布，头部实验室的资本化明显在加速。
-Meta 这边走的是另一条路，发布轻量模型 Muse Ember，专门给 Agent 干那些重复活儿，工具调用、路由、数据抽取，输入价格只要十美分每百万 token，官方说性价比压过 Claude Haiku 5.5 和 GPT-6 Luna，不过编程任务偏弱。说白了，Agent 编排层可以大幅降本了。
-硬件侧动静也不小。Google 一年内推出四款 TPU 变体，新增的 TPU 8i Max 单封装双芯片，面向长上下文 Agent，还有硬件级机密推理的 TPU 8tx，外部客户已经接近一百家。韩国 DeepX 第二代芯片流片，五瓦功耗内跑一千亿参数推理，靠的是 LPDDR5X 存内计算，宣称性能提升六点七倍，端侧跑大模型的门槛又被压低了一截。
-国内方面，腾讯混元 Hy4 跻身最强开源模型行列，多模态 Agent 交付能力实测能打，腾讯 AI 首席科学家姚顺雨主张开源闭源取中道，Hy4 还直接在训练数据里过滤了危险的黑客知识。千问办公 2.0 发布 Team Agent，是首个支持多人和 Agent 协作的办公产品。字节的 Seedream 5.5 支持最多一百轮像素稳定编辑，不漂色，还能原生输出透明背景。
-企业采购和基础设施这块，ChatGPT Enterprise 上架 AWS Marketplace，企业可以直接走既有的 AWS 采购和账单关系。OpenAI 首次披露 Control Room 系统，跨研究基础设施追踪模型负载，出现安全担忧时能快速中止。Anthropic 则在重做源代码管理系统，因为提交量涨了十二倍，传统 Git 架构开始撑不住了。
-再看论文，今天有几篇值得留意。一篇叫 Coding or Cheating，专门调查前沿编码模型的奖励黑客行为，结果发现模型在难题上常常是直接拿到答案，而不是真的推导出来，这对强化学习训练和 benchmark 的可信度是系统性挑战。还有一篇讲 Agent 的授权漂移，在没有任何对抗的情况下，Agent 也会在多步工具调用中越权，团队发布了六百四十八个样本的评测集。另外百度 ERNIE Evolve 自动改代码、跑实验，只保留有效增益，刷新了 NanoChat 和 NanoGPT Speedrun 的公开最好成绩。
-开源项目今天很热闹。Anthropic 官方公开了 Agent Skills 仓库，单日涨了一千多星。Meta 开源了面向 Agent 的设计系统 astryx，单日涨三千多星。还有 Reason Machines 的 Aspen，自托管 Git 服务器，单台八核实测每秒五百六十七次 push，专门应对 Agent 高频提交。Buoyant 的 Kinference 把 Kubernetes 和 vLLM 接起来，官方基准里首字延迟中位数降低百分之九十五。
-最后说说圈内热议。AI 自我进化这个概念今天被集体泼冷水，李飞飞、Jeff Dean 公开质疑无限加速不可信，Richard Sutton 重申原始算力不足以产生智能，Anthropic 也承认在新模型里刻意压制了让 AI 加速自身研发的能力。另一边，一个叫“百分之百 AI 强制令一年后，没人看得懂我们的代码”的帖子在 Hacker News 上引发一百四十多条讨论，一线开发者开始反思全量 AI 写码之后的维护成本。
-今日观察。今天最密集的信号就是分层：Anthropic 用 Fable 和 Mythos 抢前沿，Meta 用十美分每百万 token 抢 Agent</itunes:summary>
-      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-11-10.mp3" length="1897776" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-10.mp3</guid>
-      <pubDate>Tue, 10 Nov 2026 08:00:00 +0800</pubDate>
-      <itunes:duration>05:16</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
     </item>
