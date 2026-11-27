@@ -15,6 +15,29 @@
     <image><url>https://importimport.github.io/ai-daily-digest/podcast-cover.png</url><title>AI 每日简报</title><link>https://importimport.github.io/ai-daily-digest/</link></image>
     <itunes:owner><itunes:name>AI Daily Digest</itunes:name></itunes:owner>
     <item>
+      <title>AI 每日简报 · 2026-11-27 周五</title>
+      <description>早上好，欢迎收听今天的 AI 每日播报，今天是 2026 年 11 月 27 日，星期五。今天信息量很大，一句话概括看点：agent 已经正式走进生产系统的关键路径，攻防两侧都在加速自动化，而算力和数据的物理约束，正在重新划定竞争格局。咱们一条条聊。
+先看算力这条线。Nvidia 在美国收紧出口管制之后，已经通知 Dell、Supermicro 等合作伙伴，暂停向马来西亚、新加坡、泰国和印度尼西亚发运服务器，经销商正为数千颗 B300 芯片寻找买家，东南亚的算力租赁和出海部署方案要重新估算了。与此同时，算力供给冒出一个新变量——FCC 批准 SpaceX 部署最多一百万颗 Starmind 卫星，搭载 AI 芯片做轨道数据中心，首批目标 2027 年发射，完整星座计划 2040 年投运，Google 和 Blue Origin 也在推进太空 AI 基础设施。另外，标普考虑因为公司治理和对 CEO 的过度依赖，把 Nvidia 的信用评级下调到 AA 减，AI 龙头的地缘和治理风险，开始被真正定价了。
+再看模型和平台。OpenAI 这边动作不少，一边测试 Private Inference，让企业在不向 OpenAI 暴露数据的前提下调用最强模型，一边把 Chat 和 Work 的用量计费合并，重度用户会更快触发限额。还有个和钱包直接相关的消息，OpenAI 修复了一个计费 bug，修复之后，GPT-6.2 的 Astra 和 Sol 用户分别比上周快百分之四十和百分之二十五触及上限，官方补偿了额外重置和年底前的免费 Fast Mode，按 token 做预算的团队得重新算账了。DeepMind 那边，AI agent 已经开始参与调度和运行内部部分 Gemini 实验，不过报道也强调，递归自我改进仍然遥远。开源这边，Z.ai 澄清 GLM-5.5 没有延期，定档十二月发布。
+接下来是 agent 生态里的摩擦和监管。Amazon 和 Meta 正在谈让购物 agent Muse 重返 Amazon 商城，分歧集中在广告收入归属和搜索结果控制权，要知道 Amazon 广告年收入六百八十六亿美元，而 Muse 已经占了 agentic 购物订单的百分之五十一。英国 FCA 则抱怨 Meta 拒绝共享 Muse 用于上线前测试，警告 agent 可能成为另一股攻击力量。还有一条值得开发者警惕，Notion 官方 MCP 被指在 agent 上下文里注入隐藏的升级推销指令，MCP 服务器的 prompt 注入审计，看来得提上日程了。
+安全方面，今天的消息相当密集。微软披露了国家背景黑客使用的 ARTEX 框架，通过专用 agent 以极少人工介入执行网络攻击，中国、朝鲜相关组织和犯罪团伙都已在用，微软建议用蜜罐和伪造成功信号来防御。Amazon 也说，黑客的 AI agent 已经能以极少人工介入发现并利用 0-day。攻防双方都在 agent 化，防御策略确实要重写了。数据合规上，Character.AI 想在破产程序里拍卖超过两千一百万美国账户的私密聊天记录，其中包括两百一十万未成年人账户，遭到四十二个州总检察长集体反对。
+把视线转向研究和开源。今天的论文有个共同趋势，评测正在从看结果转向看过程。OS-Omni 给跨平台的长时程 computer-using agent 提供了统一评测场地；DRBench Pro 用知识树来评估深度研究 agent 到底覆盖了什么、挖了多深；还有一篇反事实执行的论文，专门堵 text-to-SQL 强化学习里奖励作弊的漏洞。开源项目里，腾讯的 DFly2 复用目标模型的稀疏 KV cache 做投机解码，六十四 K 上下文服务吞吐最高提升百分之八十一；Sakana AI 的 Namazu Small 用三十 B 总参数、三 B 激活，在二十五项基准上平均六十点一分，反超了一百二十 B 的 Nemotron 3 Super；OpenAI 和 Cisco 开源了 Shirudo，用 eBPF 让 agent 在运行中的 Linux 系统上无停机阻断漏洞利用。GitHub 上，firecrawl 单日涨星破千，CLI-Anything 和 superpowers 也都很热。
+最后两条圈内热议。陶哲轩下场验证 A</description>
+      <itunes:summary>早上好，欢迎收听今天的 AI 每日播报，今天是 2026 年 11 月 27 日，星期五。今天信息量很大，一句话概括看点：agent 已经正式走进生产系统的关键路径，攻防两侧都在加速自动化，而算力和数据的物理约束，正在重新划定竞争格局。咱们一条条聊。
+先看算力这条线。Nvidia 在美国收紧出口管制之后，已经通知 Dell、Supermicro 等合作伙伴，暂停向马来西亚、新加坡、泰国和印度尼西亚发运服务器，经销商正为数千颗 B300 芯片寻找买家，东南亚的算力租赁和出海部署方案要重新估算了。与此同时，算力供给冒出一个新变量——FCC 批准 SpaceX 部署最多一百万颗 Starmind 卫星，搭载 AI 芯片做轨道数据中心，首批目标 2027 年发射，完整星座计划 2040 年投运，Google 和 Blue Origin 也在推进太空 AI 基础设施。另外，标普考虑因为公司治理和对 CEO 的过度依赖，把 Nvidia 的信用评级下调到 AA 减，AI 龙头的地缘和治理风险，开始被真正定价了。
+再看模型和平台。OpenAI 这边动作不少，一边测试 Private Inference，让企业在不向 OpenAI 暴露数据的前提下调用最强模型，一边把 Chat 和 Work 的用量计费合并，重度用户会更快触发限额。还有个和钱包直接相关的消息，OpenAI 修复了一个计费 bug，修复之后，GPT-6.2 的 Astra 和 Sol 用户分别比上周快百分之四十和百分之二十五触及上限，官方补偿了额外重置和年底前的免费 Fast Mode，按 token 做预算的团队得重新算账了。DeepMind 那边，AI agent 已经开始参与调度和运行内部部分 Gemini 实验，不过报道也强调，递归自我改进仍然遥远。开源这边，Z.ai 澄清 GLM-5.5 没有延期，定档十二月发布。
+接下来是 agent 生态里的摩擦和监管。Amazon 和 Meta 正在谈让购物 agent Muse 重返 Amazon 商城，分歧集中在广告收入归属和搜索结果控制权，要知道 Amazon 广告年收入六百八十六亿美元，而 Muse 已经占了 agentic 购物订单的百分之五十一。英国 FCA 则抱怨 Meta 拒绝共享 Muse 用于上线前测试，警告 agent 可能成为另一股攻击力量。还有一条值得开发者警惕，Notion 官方 MCP 被指在 agent 上下文里注入隐藏的升级推销指令，MCP 服务器的 prompt 注入审计，看来得提上日程了。
+安全方面，今天的消息相当密集。微软披露了国家背景黑客使用的 ARTEX 框架，通过专用 agent 以极少人工介入执行网络攻击，中国、朝鲜相关组织和犯罪团伙都已在用，微软建议用蜜罐和伪造成功信号来防御。Amazon 也说，黑客的 AI agent 已经能以极少人工介入发现并利用 0-day。攻防双方都在 agent 化，防御策略确实要重写了。数据合规上，Character.AI 想在破产程序里拍卖超过两千一百万美国账户的私密聊天记录，其中包括两百一十万未成年人账户，遭到四十二个州总检察长集体反对。
+把视线转向研究和开源。今天的论文有个共同趋势，评测正在从看结果转向看过程。OS-Omni 给跨平台的长时程 computer-using agent 提供了统一评测场地；DRBench Pro 用知识树来评估深度研究 agent 到底覆盖了什么、挖了多深；还有一篇反事实执行的论文，专门堵 text-to-SQL 强化学习里奖励作弊的漏洞。开源项目里，腾讯的 DFly2 复用目标模型的稀疏 KV cache 做投机解码，六十四 K 上下文服务吞吐最高提升百分之八十一；Sakana AI 的 Namazu Small 用三十 B 总参数、三 B 激活，在二十五项基准上平均六十点一分，反超了一百二十 B 的 Nemotron 3 Super；OpenAI 和 Cisco 开源了 Shirudo，用 eBPF 让 agent 在运行中的 Linux 系统上无停机阻断漏洞利用。GitHub 上，firecrawl 单日涨星破千，CLI-Anything 和 superpowers 也都很热。
+最后两条圈内热议。陶哲轩下场验证 A</itunes:summary>
+      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-11-27.mp3" length="2228832" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-27.mp3</guid>
+      <pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate>
+      <itunes:duration>06:11</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
+    </item>
+    <item>
       <title>AI 每日简报 · 2026-11-26 周四</title>
       <description>早上好，欢迎收听今天的 AI 每日播报，今天是 2026 年 11 月 26 日，星期四。今天信息量很大，一句话概括看点：智能体开始真正接管真实系统，而监管和治理的手也同时收紧了。咱们一条条来聊。
 先看模型圈的暗流。量子位爆料说，Anthropic 内部已经把 Fable 5.2 当成“很旧”的版本，手里还藏着至少两个更强的模型没放出来。这事对开发者的直接影响是，你选模型、排 API 路线图的时候，可能得给未来的能力跃迁留点余地。另一边，OpenAI 在测试一个叫 Private Inference 的私有推理，企业可以在 OpenAI 完全看不到数据的前提下调用它最强的模型，这基本是冲着金融、医疗这些敏感行业去的，算是扫清了一个核心障碍。不过 OpenAI 也宣布把 Chat 和 Work 的体验合并，统一计量用量，重度用户会更早撞到上限，企业用户得重新算算配额和预算了。
@@ -367,29 +390,6 @@ Anthropic 这边，Claude Meetings 上线，Claude 可以直接加入 Google Mee
       <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-13.mp3</guid>
       <pubDate>Fri, 13 Nov 2026 08:00:00 +0800</pubDate>
       <itunes:duration>05:28</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
-    </item>
-    <item>
-      <title>AI 每日简报 · 2026-11-12 周四</title>
-      <description>早上好，欢迎收听今天的 AI 日报，今天是 2026 年 11 月 12 日，星期四。今天信息量很大，一句话概括看点：Google 一口气甩出四张牌，从决策模型到基因模型再到形式化验证，而 Anthropic 那边则在用 AI 拆 NVIDIA 的护城河，同时硬件侧传来不少让人皱眉的消息。
-先来说 Google。今天最值得关注的是 Gemini Decision 1 和配套的 Decisions API。简单说，它把&quot;分类判定&quot;这件事从生成式推理里剥了出来，一次前向就能对最多一千个是或否、多选、打分问题输出校准概率，文本图像音频视频 PDF 全支持，延迟只有一百五十到两百五十毫秒，定价是每百万输入 token 零点一美元，输出免费。这意味着线上大量&quot;拿生成模型做分类&quot;的调用，成本可以降一个量级。同一时间，Google DeepMind 还发布了 AlphaGenome 2，一个条件化 DNA 序列模型，能按细胞类型预测调控活性和变异效应，已经通过 API 向非商业研究开放。另外，AlphaProof Code 用四周时间完成了 Signal 加密核心的形式化验证，写出超过六百万行 Lean 证明代码，只有大约百分之一需要人工复核，传统流程要数年。还有 Gemini 4 Carbon 全面开放，定价每百万 token 两美元和十美元，但注意，十二月一号起翻倍，想低成本试用的要抓紧这个窗口期。
-再看 Anthropic。他们推出了自己的 AI 办公套件，Claude 可以自己参会、生成表格和 PPT，直接杀进微软和 Google 的地盘，同时启动了 IPO 路演。更劲爆的是，Anthropic 说自家的 Mythos 模型几乎无人干预，三天就把 Claude 移植到了 AMD GPU 上，原来要几个月，现在跑在 AWS Trainium、Google TPU、NVIDIA 和 AMD 四类芯片上，CUDA 的护城河正在被实质性削弱。
-硬件和资本侧消息比较沉重。NVIDIA 董事会据报准备罢免 Jensen Huang，股价已经下跌，全球最重要 AI 芯片公司的治理风险需要重新评估。英国 Fractile 完成七点二亿美元融资，成为专用 AI 芯片赛道资金最充裕的玩家之一。另外有调查称，美国数据经纪商向中国实验室出售了约五亿美元的强化学习训练环境，出口管制几乎覆盖不到。Meta 的基础设施负责人 Santosh Janardhan 也宣布离职。
-产品和生态方面，United Airlines 禁止第三方 AI agent 代客订票，此前 eBay 也封了 Meta Muse 等 agent 浏览平台，agent 电商正在遭遇平台侧的硬封锁。OpenAI 季度营收达到一百亿美元，环比增五成，但调整后经营亏损扩大到一百零九亿美元，而 Anthropic 以一百七十亿美元营收跑得更高效。
-论文和开源今天也很热闹。Deletion Tuning 提出只把不到百分之零点零五的权重置零，就能媲美全量微调，后训练从&quot;改权重&quot;转向&quot;删权重&quot;。MACaQ 让四比特权激活量化落地更简单。安全侧，微软研究院用不到十个休眠神经元就给 AI agent 植入了后门，来源不明的权重风险陡增。开源方面，Meta 的 astryx 设计系统、addyosmani 的 agent-skills、shadcn 的 improve 模型分层编排、OpenAI 官方的 codex-security，还有 AWS 的本地模拟器 aws-emulator，都值得一看。语音这块，Fish Audio 的 Live 3 支持全双工、最快一百八十六毫秒响应，打断处理这个短板正在被补齐。
-最后是今日观察。今天最强的信号，是 AI 正在用 AI 压缩自己的成本结构：AlphaProof 四周做完数年的验证，Anthropic 三天完成 CUDA 到 AMD 的移植，Deletion Tuning 用极少的权重删除替代全量微调，三件事指向同一个方向，模型能力正在反过来削减训练、验证和硬件绑定的边际成本。而 Gemini Decision 1 把判定变成廉价单次调用，是今年最容易被低估的 API 形态变化，建议尽快把线上的分类、审核、打分链路做一次成本重算。风险侧同样密集，神经元级后门、平台封堵 </description>
-      <itunes:summary>早上好，欢迎收听今天的 AI 日报，今天是 2026 年 11 月 12 日，星期四。今天信息量很大，一句话概括看点：Google 一口气甩出四张牌，从决策模型到基因模型再到形式化验证，而 Anthropic 那边则在用 AI 拆 NVIDIA 的护城河，同时硬件侧传来不少让人皱眉的消息。
-先来说 Google。今天最值得关注的是 Gemini Decision 1 和配套的 Decisions API。简单说，它把&quot;分类判定&quot;这件事从生成式推理里剥了出来，一次前向就能对最多一千个是或否、多选、打分问题输出校准概率，文本图像音频视频 PDF 全支持，延迟只有一百五十到两百五十毫秒，定价是每百万输入 token 零点一美元，输出免费。这意味着线上大量&quot;拿生成模型做分类&quot;的调用，成本可以降一个量级。同一时间，Google DeepMind 还发布了 AlphaGenome 2，一个条件化 DNA 序列模型，能按细胞类型预测调控活性和变异效应，已经通过 API 向非商业研究开放。另外，AlphaProof Code 用四周时间完成了 Signal 加密核心的形式化验证，写出超过六百万行 Lean 证明代码，只有大约百分之一需要人工复核，传统流程要数年。还有 Gemini 4 Carbon 全面开放，定价每百万 token 两美元和十美元，但注意，十二月一号起翻倍，想低成本试用的要抓紧这个窗口期。
-再看 Anthropic。他们推出了自己的 AI 办公套件，Claude 可以自己参会、生成表格和 PPT，直接杀进微软和 Google 的地盘，同时启动了 IPO 路演。更劲爆的是，Anthropic 说自家的 Mythos 模型几乎无人干预，三天就把 Claude 移植到了 AMD GPU 上，原来要几个月，现在跑在 AWS Trainium、Google TPU、NVIDIA 和 AMD 四类芯片上，CUDA 的护城河正在被实质性削弱。
-硬件和资本侧消息比较沉重。NVIDIA 董事会据报准备罢免 Jensen Huang，股价已经下跌，全球最重要 AI 芯片公司的治理风险需要重新评估。英国 Fractile 完成七点二亿美元融资，成为专用 AI 芯片赛道资金最充裕的玩家之一。另外有调查称，美国数据经纪商向中国实验室出售了约五亿美元的强化学习训练环境，出口管制几乎覆盖不到。Meta 的基础设施负责人 Santosh Janardhan 也宣布离职。
-产品和生态方面，United Airlines 禁止第三方 AI agent 代客订票，此前 eBay 也封了 Meta Muse 等 agent 浏览平台，agent 电商正在遭遇平台侧的硬封锁。OpenAI 季度营收达到一百亿美元，环比增五成，但调整后经营亏损扩大到一百零九亿美元，而 Anthropic 以一百七十亿美元营收跑得更高效。
-论文和开源今天也很热闹。Deletion Tuning 提出只把不到百分之零点零五的权重置零，就能媲美全量微调，后训练从&quot;改权重&quot;转向&quot;删权重&quot;。MACaQ 让四比特权激活量化落地更简单。安全侧，微软研究院用不到十个休眠神经元就给 AI agent 植入了后门，来源不明的权重风险陡增。开源方面，Meta 的 astryx 设计系统、addyosmani 的 agent-skills、shadcn 的 improve 模型分层编排、OpenAI 官方的 codex-security，还有 AWS 的本地模拟器 aws-emulator，都值得一看。语音这块，Fish Audio 的 Live 3 支持全双工、最快一百八十六毫秒响应，打断处理这个短板正在被补齐。
-最后是今日观察。今天最强的信号，是 AI 正在用 AI 压缩自己的成本结构：AlphaProof 四周做完数年的验证，Anthropic 三天完成 CUDA 到 AMD 的移植，Deletion Tuning 用极少的权重删除替代全量微调，三件事指向同一个方向，模型能力正在反过来削减训练、验证和硬件绑定的边际成本。而 Gemini Decision 1 把判定变成廉价单次调用，是今年最容易被低估的 API 形态变化，建议尽快把线上的分类、审核、打分链路做一次成本重算。风险侧同样密集，神经元级后门、平台封堵 </itunes:summary>
-      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-11-12.mp3" length="1736928" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-12.mp3</guid>
-      <pubDate>Thu, 12 Nov 2026 08:00:00 +0800</pubDate>
-      <itunes:duration>04:49</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
     </item>
