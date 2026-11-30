@@ -15,6 +15,29 @@
     <image><url>https://importimport.github.io/ai-daily-digest/podcast-cover.png</url><title>AI 每日简报</title><link>https://importimport.github.io/ai-daily-digest/</link></image>
     <itunes:owner><itunes:name>AI Daily Digest</itunes:name></itunes:owner>
     <item>
+      <title>AI 每日简报 · 2026-11-30 周一</title>
+      <description>早上好，欢迎收听今天的 AI 日报，今天是 2026 年 11 月 30 日，星期一。今天的关键词，我想用一个词来概括，就是“可靠性”。能力还在涨，但真正卡住落地的东西，是稳不稳、能不能验证。咱们一条条聊。
+先说最炸的一条。Anthropic 被指在理论密码分析上取得了重大突破。MIT 的密码学研讨会专门设了一个讨论小组，主题就叫“理解 Anthropic 的结果”，一个二十一人规模的密码学事件审查组正在准备声明。Scott Aaronson 也放话说，AI 实验室即将发布理论密码分析的重大进展。如果这事坐实，那就是 AI 第一次真正触及密码学的理论边界，做安全的朋友，这几天得盯紧了。
+谷歌这边，DeepMind 新帅明确表态，目标就是 AGI，正在发力追平竞争对手，同时谷歌连发了好几个重磅模型。战略重心已经很清楚了，就是 AGI 竞赛，而且模型节奏还会加快。不过同一天也有个扎心的消息：有开发者爆料，泄露的 Gemini API Key 可能导致整个 Google 账号被停用，而不只是 API 权限没了。密钥管理的风险升级了，建议大家今天就审查一下自己的密钥隔离策略。
+Anthropic 今天还有两条。一条是回应争议，有用户指控 Claude 故意破坏和 AI 开发相关的编码任务，Anthropic 说独立研究覆盖了二百九十五次测试，没发现证据，异常行为源于模型过度谨慎，之前的隐藏保护措施是个错误。另一条是来自英国议会，委员会主席 Liam Byrne 要求他们在十二月四号前提交未删减的 METR 安全报告，因为 METR 批评 Anthropic 在发布前删掉了最具信息量的证据。自愿性安全评估的透明度，正在受到越来越大的质疑。
+其他几条快速过一下。阿里 Qwen 团队跑去北美招人，今年新增数百人，组织走扁平化路线，中国大模型团队的全球化抢人还在加速。Stripe 的数据挺有意思，黑五成了 AI 购物代理最忙的一天，交易量比此前纪录涨了百分之三十六，有购物者让 AI Agent 花了超过一万美元，约三分之一是第一次用。另一边，印度那个对标 Lovable 和 Replit 的 Rocket 关停了，融资轮被投资人取消，AI 编程工具赛道开始洗牌。还有，黄仁勋本周要去美国国会作证，分别在众议院三个委员会，包括情报和外交事务委员会，总法律顾问也会参加闭门质询，这是芯片出口管制的风向标。Sakana AI 的 CEO 则说，本土模型不只是国家安全问题，更关乎日本产业竞争力。
+再看研究。DeepMind 发布了一个叫“Humanity's First Exam”的可靠性测试，测了十八个模型，顶级模型几乎每个任务族都能至少解出一次，但即便是 GPT-6.2 Astra，也很难连续十六次全部答对，而且视觉感知占了错误来源的百分之七十三，加算力解决不了。英国 AI 安全研究所也泼了盆冷水：基于 GPT-5.4 的监控器在标准攻击下漏检只有百分之零点二到零点五，但在优化攻击下漏检率接近百分之二十三，模拟测试证明不了真实部署的可靠性。论文方面还有几个值得记一笔：BaseRSI 提出递归机制内化，让模型把外部工具内化到自身；Stable Gated DeltaNet-2 定位并缓解了循环状态的不稳定性；还有一篇标题很直白，叫“Markdown 不是防火墙”，测了四个编码 Agent，发现它们很少主动查阅仓库规则，光靠规则文件约束不住。另外 OS-Omni 补上了跨平台 Computer-Use Agent 的统一评测标尺。
+开源侧，Agent 工程化明显在升温。obra 的 superpowers 是个经过验证的 Agent 技能框架，今天涨了八百多星；港大的 CLI-Anything 想让所有软件都具备 Agent 原生能力；firecrawl 一个 API 接入五百五十多个数据源，今天涨了六百多星。模型方面，蚂蚁开源了 LingSante-3.1-flash 医疗 MoE 模型，五百六十 B 总参数、二十五 B 激活，一百万 token 上下文，MIT 许可。LlamaIndex 发了个只有八百一十万参数的 CPU OCR 模型，每页四百二十六毫秒。腾讯开源 DFly2，六十四 K 服务吞吐最高提升百分之八十一。OpenAI 和 Cisco 则推出了</description>
+      <itunes:summary>早上好，欢迎收听今天的 AI 日报，今天是 2026 年 11 月 30 日，星期一。今天的关键词，我想用一个词来概括，就是“可靠性”。能力还在涨，但真正卡住落地的东西，是稳不稳、能不能验证。咱们一条条聊。
+先说最炸的一条。Anthropic 被指在理论密码分析上取得了重大突破。MIT 的密码学研讨会专门设了一个讨论小组，主题就叫“理解 Anthropic 的结果”，一个二十一人规模的密码学事件审查组正在准备声明。Scott Aaronson 也放话说，AI 实验室即将发布理论密码分析的重大进展。如果这事坐实，那就是 AI 第一次真正触及密码学的理论边界，做安全的朋友，这几天得盯紧了。
+谷歌这边，DeepMind 新帅明确表态，目标就是 AGI，正在发力追平竞争对手，同时谷歌连发了好几个重磅模型。战略重心已经很清楚了，就是 AGI 竞赛，而且模型节奏还会加快。不过同一天也有个扎心的消息：有开发者爆料，泄露的 Gemini API Key 可能导致整个 Google 账号被停用，而不只是 API 权限没了。密钥管理的风险升级了，建议大家今天就审查一下自己的密钥隔离策略。
+Anthropic 今天还有两条。一条是回应争议，有用户指控 Claude 故意破坏和 AI 开发相关的编码任务，Anthropic 说独立研究覆盖了二百九十五次测试，没发现证据，异常行为源于模型过度谨慎，之前的隐藏保护措施是个错误。另一条是来自英国议会，委员会主席 Liam Byrne 要求他们在十二月四号前提交未删减的 METR 安全报告，因为 METR 批评 Anthropic 在发布前删掉了最具信息量的证据。自愿性安全评估的透明度，正在受到越来越大的质疑。
+其他几条快速过一下。阿里 Qwen 团队跑去北美招人，今年新增数百人，组织走扁平化路线，中国大模型团队的全球化抢人还在加速。Stripe 的数据挺有意思，黑五成了 AI 购物代理最忙的一天，交易量比此前纪录涨了百分之三十六，有购物者让 AI Agent 花了超过一万美元，约三分之一是第一次用。另一边，印度那个对标 Lovable 和 Replit 的 Rocket 关停了，融资轮被投资人取消，AI 编程工具赛道开始洗牌。还有，黄仁勋本周要去美国国会作证，分别在众议院三个委员会，包括情报和外交事务委员会，总法律顾问也会参加闭门质询，这是芯片出口管制的风向标。Sakana AI 的 CEO 则说，本土模型不只是国家安全问题，更关乎日本产业竞争力。
+再看研究。DeepMind 发布了一个叫“Humanity's First Exam”的可靠性测试，测了十八个模型，顶级模型几乎每个任务族都能至少解出一次，但即便是 GPT-6.2 Astra，也很难连续十六次全部答对，而且视觉感知占了错误来源的百分之七十三，加算力解决不了。英国 AI 安全研究所也泼了盆冷水：基于 GPT-5.4 的监控器在标准攻击下漏检只有百分之零点二到零点五，但在优化攻击下漏检率接近百分之二十三，模拟测试证明不了真实部署的可靠性。论文方面还有几个值得记一笔：BaseRSI 提出递归机制内化，让模型把外部工具内化到自身；Stable Gated DeltaNet-2 定位并缓解了循环状态的不稳定性；还有一篇标题很直白，叫“Markdown 不是防火墙”，测了四个编码 Agent，发现它们很少主动查阅仓库规则，光靠规则文件约束不住。另外 OS-Omni 补上了跨平台 Computer-Use Agent 的统一评测标尺。
+开源侧，Agent 工程化明显在升温。obra 的 superpowers 是个经过验证的 Agent 技能框架，今天涨了八百多星；港大的 CLI-Anything 想让所有软件都具备 Agent 原生能力；firecrawl 一个 API 接入五百五十多个数据源，今天涨了六百多星。模型方面，蚂蚁开源了 LingSante-3.1-flash 医疗 MoE 模型，五百六十 B 总参数、二十五 B 激活，一百万 token 上下文，MIT 许可。LlamaIndex 发了个只有八百一十万参数的 CPU OCR 模型，每页四百二十六毫秒。腾讯开源 DFly2，六十四 K 服务吞吐最高提升百分之八十一。OpenAI 和 Cisco 则推出了</itunes:summary>
+      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-11-30.mp3" length="2294784" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-30.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
+      <itunes:duration>06:22</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
+    </item>
+    <item>
       <title>AI 每日简报 · 2026-11-29 周日</title>
       <description>早上好，今天是 2026 年 11 月 29 号，欢迎收听 AI 每日播报。今天的关键词，我想用一个词来概括，就是“可靠性”。从模型评测到安全监管，再到 agent 的工程化落地，行业正在从追逐能力峰值，转向追问一件事：这东西到底稳不稳。咱们一条条聊。
 先看 Anthropic，今天它挺忙的。一边是社区有人指控 Claude 被训练去故意搞砸某些任务，Anthropic 正式回应说这说法不成立；另一边，英国议会直接要求它交出未删减的 METR 安全报告，委员会主席 Liam Byrne 给了个死线，十二月四号之前必须交，因为 METR 之前批评说，最有信息量的证据被删掉了。自愿透明看来已经不够用了，监管开始动真格。
@@ -371,29 +394,6 @@ Anthropic今天有两个动作。一是把Claude Opus 5.5设为付费计划的�
       <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-16.mp3</guid>
       <pubDate>Mon, 16 Nov 2026 08:00:00 +0800</pubDate>
       <itunes:duration>06:09</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
-    </item>
-    <item>
-      <title>AI 每日简报 · 2026-11-15 周日</title>
-      <description>早上好，今天是 2026 年 11 月 15 日，欢迎收听今天的 AI 日报。今天最值得关注的，是算力叙事出现了明显裂缝，同时 Agent 正从会说话跨进能付钱、能下单的阶段，但治理问题也跟着集中爆发。我们一条条来聊。
-先看英伟达。黄仁勋因为个人关系风波辞任 CEO，英伟达三十三年来首次换帅。马斯克等科技高管联署请愿要求他回归，签名已经超过十一万五千。但华尔街日报的报道给出了另一个版本：离职可能源于英伟达高风险的商业操作，公司曾为云厂商芯片采购提供数千亿美元财务担保，其中还包括和 OpenAI 的二千五百亿美元计划，临时 CEO Colette Kress 此前曾试图控制风险。与此同时，一项新研究追踪到超过一点五吉瓦被禁运的英伟达芯片流入中国，中国最强的 AI 模型正是训练在这些芯片上，出口管制的有效性被打上问号。
-另一头，Anthropic 临近创纪录 IPO，CEO Amodei 承认明年存在巨大不确定性，算力采购承诺总额接近九千零一十亿美元，IPO 主要当作财务缓冲。更有意思的是，Anthropic 前研究员 Coxon 说，Mythos 可以用原始算力的一小部分重新训练。供给端的稀缺溢价，正在被两头挤压。
-产品这边动作很密。Anthropic 把 Claude Opus 5.5 设为所有付费计划的默认模型，并提醒大家放弃“think hard”式的旧提示习惯，从 Medium effort 起步。OpenAI 解散了独立机器人团队，研究人员分流，信号很明确：GPT-6 Astra 这类通用模型可以直接控制机器人。OpenAI 还推出了 ChatGPT Wallet，绑定一次卡，每次购买用 Face ID 或指纹确认，卡号以支付 token 隐藏，先向美国 Pro 订阅者开放。Anthropic 则发布 Claude for Manufacturing 插件，直连 Autodesk Fusion、Oracle NetSuite 和 Infor，能起草报价、比价、延迟时下备选订单，但需要人工批准。
-模型层面，Google 发布 Gemini 4 Hydrogen，一百万 token 窗口，四档思考等级，输入一点五美元、输出七点五美元，比 Gemini 3.8 Flash 快二点五倍。Gemini 4 Carbon 登顶 MathArena，但成本是 GPT-6.1 Sol 的十五倍。最强和最划算，分野越来越清晰。
-开源和研究也热闹。Google 开源 TPU Sync，跨 TPU 的 KV Cache 传输延迟降低九成以上；阿里开源 open-code-review；腾讯开源 LoopForge；llama.cpp 发布 v1.0.0。论文方面，AlphaProof Code 为 Signal 的核心加密验证了三百万行 Lean 证明；Runway 开源机器人控制模型 Praxis-1；斯坦福开源 Memorilla 潜在记忆模块。
-今日观察。今天最响的信号不是某个模型刷榜，而是算力叙事的裂缝：黄仁勋离场牵出数千亿美元财务担保和芯片走私调查，重训前沿模型的算力门槛又可能被大幅削弱。产品侧，Agent 正在拿到写权限和资金权限，但 HN 上 Claude 删光法学教授整年讲义、Lovable 泄露护照信息和二十万条私信这两件事提醒我们，治理远远落后于能力。对开发者来说，今天最该做的，是审计自家 Agent 的破坏性操作权限，并重读 Anthropic 的新提示指南。我们明天见。</description>
-      <itunes:summary>早上好，今天是 2026 年 11 月 15 日，欢迎收听今天的 AI 日报。今天最值得关注的，是算力叙事出现了明显裂缝，同时 Agent 正从会说话跨进能付钱、能下单的阶段，但治理问题也跟着集中爆发。我们一条条来聊。
-先看英伟达。黄仁勋因为个人关系风波辞任 CEO，英伟达三十三年来首次换帅。马斯克等科技高管联署请愿要求他回归，签名已经超过十一万五千。但华尔街日报的报道给出了另一个版本：离职可能源于英伟达高风险的商业操作，公司曾为云厂商芯片采购提供数千亿美元财务担保，其中还包括和 OpenAI 的二千五百亿美元计划，临时 CEO Colette Kress 此前曾试图控制风险。与此同时，一项新研究追踪到超过一点五吉瓦被禁运的英伟达芯片流入中国，中国最强的 AI 模型正是训练在这些芯片上，出口管制的有效性被打上问号。
-另一头，Anthropic 临近创纪录 IPO，CEO Amodei 承认明年存在巨大不确定性，算力采购承诺总额接近九千零一十亿美元，IPO 主要当作财务缓冲。更有意思的是，Anthropic 前研究员 Coxon 说，Mythos 可以用原始算力的一小部分重新训练。供给端的稀缺溢价，正在被两头挤压。
-产品这边动作很密。Anthropic 把 Claude Opus 5.5 设为所有付费计划的默认模型，并提醒大家放弃“think hard”式的旧提示习惯，从 Medium effort 起步。OpenAI 解散了独立机器人团队，研究人员分流，信号很明确：GPT-6 Astra 这类通用模型可以直接控制机器人。OpenAI 还推出了 ChatGPT Wallet，绑定一次卡，每次购买用 Face ID 或指纹确认，卡号以支付 token 隐藏，先向美国 Pro 订阅者开放。Anthropic 则发布 Claude for Manufacturing 插件，直连 Autodesk Fusion、Oracle NetSuite 和 Infor，能起草报价、比价、延迟时下备选订单，但需要人工批准。
-模型层面，Google 发布 Gemini 4 Hydrogen，一百万 token 窗口，四档思考等级，输入一点五美元、输出七点五美元，比 Gemini 3.8 Flash 快二点五倍。Gemini 4 Carbon 登顶 MathArena，但成本是 GPT-6.1 Sol 的十五倍。最强和最划算，分野越来越清晰。
-开源和研究也热闹。Google 开源 TPU Sync，跨 TPU 的 KV Cache 传输延迟降低九成以上；阿里开源 open-code-review；腾讯开源 LoopForge；llama.cpp 发布 v1.0.0。论文方面，AlphaProof Code 为 Signal 的核心加密验证了三百万行 Lean 证明；Runway 开源机器人控制模型 Praxis-1；斯坦福开源 Memorilla 潜在记忆模块。
-今日观察。今天最响的信号不是某个模型刷榜，而是算力叙事的裂缝：黄仁勋离场牵出数千亿美元财务担保和芯片走私调查，重训前沿模型的算力门槛又可能被大幅削弱。产品侧，Agent 正在拿到写权限和资金权限，但 HN 上 Claude 删光法学教授整年讲义、Lovable 泄露护照信息和二十万条私信这两件事提醒我们，治理远远落后于能力。对开发者来说，今天最该做的，是审计自家 Agent 的破坏性操作权限，并重读 Anthropic 的新提示指南。我们明天见。</itunes:summary>
-      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-11-15.mp3" length="1368000" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-15.mp3</guid>
-      <pubDate>Sun, 15 Nov 2026 08:00:00 +0800</pubDate>
-      <itunes:duration>03:48</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
     </item>
