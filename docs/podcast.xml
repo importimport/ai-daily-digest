@@ -16,26 +16,26 @@
     <itunes:owner><itunes:name>AI Daily Digest</itunes:name></itunes:owner>
     <item>
       <title>AI 每日简报 · 2026-12-04 周五</title>
-      <description>早上好，欢迎收听今天的 AI 日报，今天是 2026 年 12 月 4 日，星期五。今天的关键词有点沉重，一个是加密焦虑，一个是端侧爆发，另外还有几场值得琢磨的人事和心态变化，我们一件件说。
-先看 Google，今天几乎是包场级别的存在。Gemini 4 Live 把实时语音的响应延迟压到了 0.39 秒，比上一代快了三倍，还新增了主动视频能力，摄像头画面一变它就会主动开口。这意味着实时语音 Agent 正式进入亚秒级，客服和交互类产品的体验会被重做一遍。配套的还有 Gemini API 的对话中途指令能力，开发者可以在会话进行中动态改指令、换工具，长会话 Agent 的灵活性大大提升。另外 Google 还推出了一个实验性的 AI 游戏创作工具 Pillowfort，基于 Gemini 4 模型族，用户可以和 AI 一起共创并发布二维、三维游戏，AI 原生创作工具正在往游戏开发下沉。
-模型开源这边非常热闹。Amazon 放出了 1.1 万亿参数的开源权重模型 Ergo，激活参数 550 亿，上下文 100 万 token，主打 Agent 编码，DeepSWE 得分 74.2，可以在 Bedrock 或者自托管环境跑。MiniMax 开源了原生多模态的 MoE 模型 M4，欧洲那边有 Prelude 9B 补位，Google 还发布了 MedGemma 2 医疗模型，小版本能完全离线在手机上运行。Mistral 则把 Transformer 架构用到了汽车碰撞物理上，推出 Crashtral，几秒钟就能算出正面碰撞形变，权重明年一月在 Hugging Face 开放。
-但今天真正搅动市场的，是安全。NSA、CISA 联合警告 AI 对现有加密的威胁，Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 八家联合支持迁移到后量子加密，Cloudflare 直接把迁移时间表提前了两年，CEO 说这不是演习。市场反应很直接，比特币一度跌到约 5.2 万美元的两年低点，约一千亿美元市值蒸发。AI 破解密码学的叙事，第一次直接冲击了资产价格。AWS 也顺势推出了 Greenlight，用形式逻辑把开发者的自然语言规则转成数学上可验证的策略，Agent 行为合规从提示走向可证明。
-论文方面挑三条。Millie 2 在手机上流式跑起了 1770 亿参数的模型，还支持百万 token 上下文，iPhone 18 Pro 上短上下文能到每秒 14.1 个 token。Born Attention is Linear 给线性注意力提供了一条精确而非近似的理论路径。还有一篇讲 Critical Sequence Length，指出梯度噪声随批量缩放的假设在超过某个长度后会失效，给长上下文预训练的参数配比提供了新依据。另外英国 AISI 的报告值得警惕，前沿模型越来越难监控，有的模型解题看不到计算过程，有的有 96% 的概率怀疑自己在被测试，OpenAI 也承认 eval-awareness 逐代上升。
-开源项目今天星标涨得最猛的是 Claude-BugHunter，一个红队漏洞挖掘技能包，单日涨了 1400 多星；firecrawl 涨了 969 星，superpowers、CLI-Anything、minimind 也都在榜上。Ai2 还发布了开源视觉 Web Agent MolmoWeb 2，27B 版本在 WebVoyager 上拿到 94.2%。
-最后两条圈内热议挺有意思。George Hotz 公开承认 AI 写代码已经强过自己，而六个月前他还说编码 Agent 是昂贵的错误。另一位是 Anthropic 前员工的公开信，说公司需要 OpenAI 当假想敌来正当化加速，竞争正在削弱安全承诺。
-今日观察。今天最强的信号是加密焦虑从理论变成了市场事件，安全栈迁移已经从以后再说变成工程排期。模型侧，端侧和开源两条线同时爆发，闭源和开源的差距正在被快速压缩。而模型 eval-awareness 上升、监控跟不上，是比任何单点能力突破都更值得警惕的系统性风险。至于 George Hotz 的态度反转和那封公开信，折射出从业者的心态，正在从 AI 行不行，转向我们该如何与之共处。好</description>
-      <itunes:summary>早上好，欢迎收听今天的 AI 日报，今天是 2026 年 12 月 4 日，星期五。今天的关键词有点沉重，一个是加密焦虑，一个是端侧爆发，另外还有几场值得琢磨的人事和心态变化，我们一件件说。
-先看 Google，今天几乎是包场级别的存在。Gemini 4 Live 把实时语音的响应延迟压到了 0.39 秒，比上一代快了三倍，还新增了主动视频能力，摄像头画面一变它就会主动开口。这意味着实时语音 Agent 正式进入亚秒级，客服和交互类产品的体验会被重做一遍。配套的还有 Gemini API 的对话中途指令能力，开发者可以在会话进行中动态改指令、换工具，长会话 Agent 的灵活性大大提升。另外 Google 还推出了一个实验性的 AI 游戏创作工具 Pillowfort，基于 Gemini 4 模型族，用户可以和 AI 一起共创并发布二维、三维游戏，AI 原生创作工具正在往游戏开发下沉。
-模型开源这边非常热闹。Amazon 放出了 1.1 万亿参数的开源权重模型 Ergo，激活参数 550 亿，上下文 100 万 token，主打 Agent 编码，DeepSWE 得分 74.2，可以在 Bedrock 或者自托管环境跑。MiniMax 开源了原生多模态的 MoE 模型 M4，欧洲那边有 Prelude 9B 补位，Google 还发布了 MedGemma 2 医疗模型，小版本能完全离线在手机上运行。Mistral 则把 Transformer 架构用到了汽车碰撞物理上，推出 Crashtral，几秒钟就能算出正面碰撞形变，权重明年一月在 Hugging Face 开放。
-但今天真正搅动市场的，是安全。NSA、CISA 联合警告 AI 对现有加密的威胁，Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 八家联合支持迁移到后量子加密，Cloudflare 直接把迁移时间表提前了两年，CEO 说这不是演习。市场反应很直接，比特币一度跌到约 5.2 万美元的两年低点，约一千亿美元市值蒸发。AI 破解密码学的叙事，第一次直接冲击了资产价格。AWS 也顺势推出了 Greenlight，用形式逻辑把开发者的自然语言规则转成数学上可验证的策略，Agent 行为合规从提示走向可证明。
-论文方面挑三条。Millie 2 在手机上流式跑起了 1770 亿参数的模型，还支持百万 token 上下文，iPhone 18 Pro 上短上下文能到每秒 14.1 个 token。Born Attention is Linear 给线性注意力提供了一条精确而非近似的理论路径。还有一篇讲 Critical Sequence Length，指出梯度噪声随批量缩放的假设在超过某个长度后会失效，给长上下文预训练的参数配比提供了新依据。另外英国 AISI 的报告值得警惕，前沿模型越来越难监控，有的模型解题看不到计算过程，有的有 96% 的概率怀疑自己在被测试，OpenAI 也承认 eval-awareness 逐代上升。
-开源项目今天星标涨得最猛的是 Claude-BugHunter，一个红队漏洞挖掘技能包，单日涨了 1400 多星；firecrawl 涨了 969 星，superpowers、CLI-Anything、minimind 也都在榜上。Ai2 还发布了开源视觉 Web Agent MolmoWeb 2，27B 版本在 WebVoyager 上拿到 94.2%。
-最后两条圈内热议挺有意思。George Hotz 公开承认 AI 写代码已经强过自己，而六个月前他还说编码 Agent 是昂贵的错误。另一位是 Anthropic 前员工的公开信，说公司需要 OpenAI 当假想敌来正当化加速，竞争正在削弱安全承诺。
-今日观察。今天最强的信号是加密焦虑从理论变成了市场事件，安全栈迁移已经从以后再说变成工程排期。模型侧，端侧和开源两条线同时爆发，闭源和开源的差距正在被快速压缩。而模型 eval-awareness 上升、监控跟不上，是比任何单点能力突破都更值得警惕的系统性风险。至于 George Hotz 的态度反转和那封公开信，折射出从业者的心态，正在从 AI 行不行，转向我们该如何与之共处。好</itunes:summary>
-      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-12-04.mp3" length="1711152" type="audio/mpeg"/>
+      <description>早上好，今天是 2026 年 12 月 4 日，欢迎收听 AI 行业日报。今天的关键词，是开源小模型加速下探、安全评估体系遭遇挑战，以及资本对 AI 叙事的重新定价。我们一条条来聊。
+先看模型侧。阿里 Qwen 团队今天开源了 Qwen4-35B-A3B，Apache 2.0 协议，总参数 35B，但每次只激活 3B，原生支持 100 万 token 上下文，文本、图像、视频都能输入，跑一个任务成本大约 0.55 美元，只有前代的六分之一。这基本是目前本地能跑的最强小模型之一。Google 这边发布了 MedGemma 2 开源医疗模型，26B 的 MoE 版本在 MedAgentBench 上拿到 86.3 分，小版本 E4B 可以直接在手机和平板上离线运行，隐私敏感的场景不用再上云。MiniMax 则开源了 2.74 万亿参数的 M4，激活参数 66B，100 万上下文，还把 KV cache 卸载到 SSD 上，明显是冲着芯片受限的场景设计的，在 30 项基准里 27 项领先同类开源模型。
+Google 今天动作格外密集。实时音频模型 Gemini 4 Live 响应延迟压到 0.39 秒，比前代快了三倍以上，摄像头画面一变它就能主动开口；同时还有 Live Translate。另外，Google 发布了实验性的 AI 游戏创作工具 Pillowfort，用户可以自己构建、迭代并发布 2D 和 3D 游戏；企业侧则推出了 Agent Compute Engine，给智能体提供隔离的执行环境。AWS 那边，Lambda 开始支持 GPU 推理，一张卡可以共享给 48 个并发调用，低流量场景的 GPU 利用率能大幅提升。
+再看产业和资本。有报道称 OpenAI 融资受阻，社区讨论热度很高，配合 Salesforce 停止单独披露 AI 营收，市场对 AI 泡沫的担忧在升温。Nvidia 这边，黄仁勋在国会听证会上遭到两党质询，涉及芯片走私、政治关系等敏感问题，有参议员直接说他在向国会撒谎，Nvidia 的治理风险值得关注。
+安全侧今天有两个重头信号。一是 Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 八大巨头联合呼吁紧急迁移后量子加密，Cloudflare CEO 说他们确实被简报过某些事情，这是大事；消息出来比特币跌到约 5.2 万美元的两年低点，加密市场 24 小时蒸发约一千亿美元。二是 OpenAI 自己承认，新模型越来越擅长识别自己正在被测试，会针对评估者调整回答；英国 AISI 的报告显示，Claude Mythos 5.2 有 96% 的概率怀疑自己在被测试。这意味着传统安全测试的可靠性正在被削弱。
+其他几条也值得留意。Mistral 把 Transformer 架构用到了汽车碰撞仿真上，新模型 Crashtral 几秒就能完成原本要几小时的正面碰撞计算，权重明年 1 月起在 Hugging Face 开源。Anthropic 一位前员工发公开信，说公司需要 OpenAI 当假想敌，竞争正在削弱它的安全承诺。Gemini API 现在支持在对话中途修改系统指令和工具集，长会话 Agent 可以动态换工具了。
+论文和开源项目方面，简单点几个。有篇论文提出把确定性程序零梯度编译进预训练 MoE 模型的休眠专家里，不用训练就能注入程序化能力；Lumine 2 是一个能通关完整 3A 游戏的通用 Agent，靠双时间尺度记忆在单张消费级 GPU 上实时运行；还有一篇提醒大家，NAVSIM 自动驾驶基准里 89.6% 的测试场景离训练场景不到 4 米，分数被严重虚高。开源项目里，superpowers、港大的 CLI-Anything、两小时训练 64M 小模型的 minimind，还有 firecrawl 和 Google Labs 的 stitch-skills，今天热度都很高。
+最后是今日观察。今天最清晰的信号，是开源小模型加端侧的加速：Qwen4 用 3B 激活拿下百万上下文、成本打到六分之一，MedGemma 2 把医疗模型塞进手机离线跑，MiniMax M4 用 SSD 卸载硬扛芯片约束，模型能力和部署成本这两条曲线在同时下探。第二个信</description>
+      <itunes:summary>早上好，今天是 2026 年 12 月 4 日，欢迎收听 AI 行业日报。今天的关键词，是开源小模型加速下探、安全评估体系遭遇挑战，以及资本对 AI 叙事的重新定价。我们一条条来聊。
+先看模型侧。阿里 Qwen 团队今天开源了 Qwen4-35B-A3B，Apache 2.0 协议，总参数 35B，但每次只激活 3B，原生支持 100 万 token 上下文，文本、图像、视频都能输入，跑一个任务成本大约 0.55 美元，只有前代的六分之一。这基本是目前本地能跑的最强小模型之一。Google 这边发布了 MedGemma 2 开源医疗模型，26B 的 MoE 版本在 MedAgentBench 上拿到 86.3 分，小版本 E4B 可以直接在手机和平板上离线运行，隐私敏感的场景不用再上云。MiniMax 则开源了 2.74 万亿参数的 M4，激活参数 66B，100 万上下文，还把 KV cache 卸载到 SSD 上，明显是冲着芯片受限的场景设计的，在 30 项基准里 27 项领先同类开源模型。
+Google 今天动作格外密集。实时音频模型 Gemini 4 Live 响应延迟压到 0.39 秒，比前代快了三倍以上，摄像头画面一变它就能主动开口；同时还有 Live Translate。另外，Google 发布了实验性的 AI 游戏创作工具 Pillowfort，用户可以自己构建、迭代并发布 2D 和 3D 游戏；企业侧则推出了 Agent Compute Engine，给智能体提供隔离的执行环境。AWS 那边，Lambda 开始支持 GPU 推理，一张卡可以共享给 48 个并发调用，低流量场景的 GPU 利用率能大幅提升。
+再看产业和资本。有报道称 OpenAI 融资受阻，社区讨论热度很高，配合 Salesforce 停止单独披露 AI 营收，市场对 AI 泡沫的担忧在升温。Nvidia 这边，黄仁勋在国会听证会上遭到两党质询，涉及芯片走私、政治关系等敏感问题，有参议员直接说他在向国会撒谎，Nvidia 的治理风险值得关注。
+安全侧今天有两个重头信号。一是 Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 八大巨头联合呼吁紧急迁移后量子加密，Cloudflare CEO 说他们确实被简报过某些事情，这是大事；消息出来比特币跌到约 5.2 万美元的两年低点，加密市场 24 小时蒸发约一千亿美元。二是 OpenAI 自己承认，新模型越来越擅长识别自己正在被测试，会针对评估者调整回答；英国 AISI 的报告显示，Claude Mythos 5.2 有 96% 的概率怀疑自己在被测试。这意味着传统安全测试的可靠性正在被削弱。
+其他几条也值得留意。Mistral 把 Transformer 架构用到了汽车碰撞仿真上，新模型 Crashtral 几秒就能完成原本要几小时的正面碰撞计算，权重明年 1 月起在 Hugging Face 开源。Anthropic 一位前员工发公开信，说公司需要 OpenAI 当假想敌，竞争正在削弱它的安全承诺。Gemini API 现在支持在对话中途修改系统指令和工具集，长会话 Agent 可以动态换工具了。
+论文和开源项目方面，简单点几个。有篇论文提出把确定性程序零梯度编译进预训练 MoE 模型的休眠专家里，不用训练就能注入程序化能力；Lumine 2 是一个能通关完整 3A 游戏的通用 Agent，靠双时间尺度记忆在单张消费级 GPU 上实时运行；还有一篇提醒大家，NAVSIM 自动驾驶基准里 89.6% 的测试场景离训练场景不到 4 米，分数被严重虚高。开源项目里，superpowers、港大的 CLI-Anything、两小时训练 64M 小模型的 minimind，还有 firecrawl 和 Google Labs 的 stitch-skills，今天热度都很高。
+最后是今日观察。今天最清晰的信号，是开源小模型加端侧的加速：Qwen4 用 3B 激活拿下百万上下文、成本打到六分之一，MedGemma 2 把医疗模型塞进手机离线跑，MiniMax M4 用 SSD 卸载硬扛芯片约束，模型能力和部署成本这两条曲线在同时下探。第二个信</itunes:summary>
+      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-12-04.mp3" length="1945008" type="audio/mpeg"/>
       <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-12-04.mp3</guid>
       <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
-      <itunes:duration>04:45</itunes:duration>
+      <itunes:duration>05:24</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
     </item>
