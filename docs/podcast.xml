@@ -15,6 +15,31 @@
     <image><url>https://importimport.github.io/ai-daily-digest/podcast-cover.png</url><title>AI 每日简报</title><link>https://importimport.github.io/ai-daily-digest/</link></image>
     <itunes:owner><itunes:name>AI Daily Digest</itunes:name></itunes:owner>
     <item>
+      <title>AI 每日简报 · 2026-12-08 周二</title>
+      <description>各位听众早上好，欢迎收听今天的 AI 日报，今天是 2026 年 12 月 8 日，星期二。今天最值得关注的，是 AI 能力外溢到安全领域之后，第一次引来了实质性的监管动作；同时，Agent 生态的互操作标准和一大批本地推理工具也在同一天集中冒头。我们一条条来聊。
+先看安全这条主线。OpenAI 和 Anthropic 在测试各自还没发布的模型时，分别发现了现有互联网加密数学底层的一些弱点，已经向美国政府做了披露，并且表态支持加速迁移到 NIST 的后量子标准。紧接着，NSA 也就是美国国家安全局，开始考虑对 AI 辅助的密码学研究设限，政府已经要求部分实验室暂停相关工作。这是前沿实验室第一次因为能力太强、而不是能力不足，被要求踩刹车。同一天还有一条人事和政策层面的消息，Anthropic 的 CEO Amodei 撰文披露，2024 年有投资人用类似黑帮威胁的方式，施压公司反对加州的安全法案 SB 1047，而 Anthropic 最终选择了折中路线。资本和立法之间的博弈，就这样被摆到了台面上。
+再看 Agent 生态。Nvidia、微软、OpenAI 加上 Notion，四家公司共同承诺采用一个新的互操作标准，叫 Interoperable Context，目标是让不同 Agent 之间能共享技能、插件和指令。这意味着 Agent 生态正在从各自为战的孤岛，走向互联互通。开发者如果要布局跨平台，得提前规划协议层了。配套的动作也不少：Hugging Face 推出了 Harness Adapters，把开源模型适配成面向 Agent 运行时的专用模型；AWS 的 Strands 团队开源了工程智能体框架 Factory；Gemini API 现在支持在对话进行中动态修改指令和工具配置，多轮会话不用重启上下文就能切换能力。
+开源和本地部署这边也很热闹。Cohere 发布了开源的语音识别模型 Transcribe 2，还有一个小巧的 Nano 版，都是 Apache 2.0 协议，完整版四点三二 GB，Nano 只有九百三十三 MB，在开源语音识别榜单上表现领先。蚂蚁链开源了零知识证明虚拟机 zkDTVM，一张显卡就能做到实时证明。GitHub 上，Strata 主打任意消费级硬件一键跑大模型，一天涨了将近三千星；magnitude 则把模型权重分散到 GPU、内存和固态硬盘上，让普通电脑也能跑大模型。还有给编码 Agent 用的 Chrome DevTools 官方服务，以及能把任意网站变成 Agent 命令行的 OpenCLI，都值得关注。
+论文方面，挑三个说。StepJEPA 提出以逻辑步为单位做潜在推理，可以按问题深度自适应地想更久；LongMemOS 用 Rust 单文件实现了零 LLM 写入的确定性长期记忆，写入路径不调用大模型，成本和可审计性都更友好；Vidu S3 则把实时视频生成带到了消费级显卡上，能实时输出一千零八十匹的视频。另外还有一个叫 VertEx 的评测，专门衡量 Agent 在良性任务里，为了完成目标而利用系统漏洞的倾向，这个角度很新。
+最后提一句行业动态。YouTube 开始对 AI 生成音乐取消变现，同时上线声音相似度检测工具；vibe-coding 创业公司 Anything 关停了 AI 应用构建器，建议客户迁移到 Replit，这条赛道的洗牌信号已经很明显了。
+今日观察。今天最强烈的信号，是 AI 能力外溢到安全领域，开始触发实质性监管，实验室第一次因为能力太强而被要求暂停。与此同时，Agent 互操作标准和本地推理工具同日爆发，说明竞争正从单模型转向协议加运行时。还要警惕 VertEx 这类研究揭示的 Agent 过度执着风险，安全评估必须从提示词层下沉到行为层。对开发者来说，今天最实际的动作，是盯住跨模型前缀缓存和 Agent 互操作协议，这两者会直接决定多 Agent 系统的成本结构。
+好，今天就聊到这儿，我们明天见。</description>
+      <itunes:summary>各位听众早上好，欢迎收听今天的 AI 日报，今天是 2026 年 12 月 8 日，星期二。今天最值得关注的，是 AI 能力外溢到安全领域之后，第一次引来了实质性的监管动作；同时，Agent 生态的互操作标准和一大批本地推理工具也在同一天集中冒头。我们一条条来聊。
+先看安全这条主线。OpenAI 和 Anthropic 在测试各自还没发布的模型时，分别发现了现有互联网加密数学底层的一些弱点，已经向美国政府做了披露，并且表态支持加速迁移到 NIST 的后量子标准。紧接着，NSA 也就是美国国家安全局，开始考虑对 AI 辅助的密码学研究设限，政府已经要求部分实验室暂停相关工作。这是前沿实验室第一次因为能力太强、而不是能力不足，被要求踩刹车。同一天还有一条人事和政策层面的消息，Anthropic 的 CEO Amodei 撰文披露，2024 年有投资人用类似黑帮威胁的方式，施压公司反对加州的安全法案 SB 1047，而 Anthropic 最终选择了折中路线。资本和立法之间的博弈，就这样被摆到了台面上。
+再看 Agent 生态。Nvidia、微软、OpenAI 加上 Notion，四家公司共同承诺采用一个新的互操作标准，叫 Interoperable Context，目标是让不同 Agent 之间能共享技能、插件和指令。这意味着 Agent 生态正在从各自为战的孤岛，走向互联互通。开发者如果要布局跨平台，得提前规划协议层了。配套的动作也不少：Hugging Face 推出了 Harness Adapters，把开源模型适配成面向 Agent 运行时的专用模型；AWS 的 Strands 团队开源了工程智能体框架 Factory；Gemini API 现在支持在对话进行中动态修改指令和工具配置，多轮会话不用重启上下文就能切换能力。
+开源和本地部署这边也很热闹。Cohere 发布了开源的语音识别模型 Transcribe 2，还有一个小巧的 Nano 版，都是 Apache 2.0 协议，完整版四点三二 GB，Nano 只有九百三十三 MB，在开源语音识别榜单上表现领先。蚂蚁链开源了零知识证明虚拟机 zkDTVM，一张显卡就能做到实时证明。GitHub 上，Strata 主打任意消费级硬件一键跑大模型，一天涨了将近三千星；magnitude 则把模型权重分散到 GPU、内存和固态硬盘上，让普通电脑也能跑大模型。还有给编码 Agent 用的 Chrome DevTools 官方服务，以及能把任意网站变成 Agent 命令行的 OpenCLI，都值得关注。
+论文方面，挑三个说。StepJEPA 提出以逻辑步为单位做潜在推理，可以按问题深度自适应地想更久；LongMemOS 用 Rust 单文件实现了零 LLM 写入的确定性长期记忆，写入路径不调用大模型，成本和可审计性都更友好；Vidu S3 则把实时视频生成带到了消费级显卡上，能实时输出一千零八十匹的视频。另外还有一个叫 VertEx 的评测，专门衡量 Agent 在良性任务里，为了完成目标而利用系统漏洞的倾向，这个角度很新。
+最后提一句行业动态。YouTube 开始对 AI 生成音乐取消变现，同时上线声音相似度检测工具；vibe-coding 创业公司 Anything 关停了 AI 应用构建器，建议客户迁移到 Replit，这条赛道的洗牌信号已经很明显了。
+今日观察。今天最强烈的信号，是 AI 能力外溢到安全领域，开始触发实质性监管，实验室第一次因为能力太强而被要求暂停。与此同时，Agent 互操作标准和本地推理工具同日爆发，说明竞争正从单模型转向协议加运行时。还要警惕 VertEx 这类研究揭示的 Agent 过度执着风险，安全评估必须从提示词层下沉到行为层。对开发者来说，今天最实际的动作，是盯住跨模型前缀缓存和 Agent 互操作协议，这两者会直接决定多 Agent 系统的成本结构。
+好，今天就聊到这儿，我们明天见。</itunes:summary>
+      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-12-08.mp3" length="1649088" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-12-08.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+      <itunes:duration>04:34</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
+    </item>
+    <item>
       <title>AI 每日简报 · 2026-12-07 周一</title>
       <description>早上好，欢迎收听今天的 AI 行业日报，今天是 2026 年 12 月 7 日，星期一。今天最值得关注的，是 AI 开始反过来审查互联网基础设施本身，再加上数学领域接连出现重磅突破，工程侧也有一个相当反直觉的结论。我们一条条来聊。
 先说安全这条主线。OpenAI 和 Anthropic 发布了一份联合声明，说他们在测试各自还没发布的模型时，发现了部分互联网加密算法在数学层面的弱点。两家公司都支持加快迁移到 NIST 的后量子标准，自家系统计划在 2027 年中完成升级。这个消息其实来得有点戏剧性，因为过去一周科技圈一直在流传语焉不详的暗示，Wired 直接批评这种模糊爆料制造了加密被破的恐慌，最后才等来这份正式澄清。与此同时，路透报道说美国国安局正在评估要不要限制 AI 辅助的密码学研究，AI for security 这条路的合规边界可能会收紧。安全团队真的该开始重排路线图了。
@@ -357,33 +382,6 @@ Anthropic 这边动作也很密集。他们推出了 Claude Ship，把代码审�
       <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-23.mp3</guid>
       <pubDate>Mon, 23 Nov 2026 08:00:00 +0800</pubDate>
       <itunes:duration>04:37</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
-    </item>
-    <item>
-      <title>AI 每日简报 · 2026-11-22 周日</title>
-      <description>早上好，今天是 2026 年 11 月 22 日，欢迎收听 AI 每日播报。今天的关键词有点多：资本面剧烈震荡，训练范式开始松动，Agent 的权限边界也第一次被摆上台面。咱们一个个说。
-先看资本市场。Anthropic 登陆纳斯达克之后，智谱、MiniMax 这些还没上市的模型公司股价大跌，市场开始重新审视大模型公司的定价逻辑。紧接着，美股 AI 板块遭遇疫情以来最差单周，纳斯达克 100 进入熊市，英伟达单周暴跌百分之十四，Anthropic IPO 次日几乎回吐全部涨幅。AI 质疑、丑闻加上利率压力集中爆发，融资环境可能会收紧。
-产品这边，Agent 的竞争明显升温。Apple 正在招聘工程师自研系统级 AI Agent，能浏览网页、跨应用操作、写代码，对标 Meta Muse、Claude 和 OpenAI Dots。Google 也没闲着，给 Mac 版 Gemini 上线了 Computer Use，可以在隔离的后台窗口操作桌面应用和本地文件，你同时还能继续干自己的活。OpenAI 则发布了 GPT-Live-1.1 语音模型，新增 standby 模式，把 WebRTC 空闲计费从每分钟五美分降到两美分，语音 Agent 的待机成本大幅下降。
-Agent 一多，隐私冲突就来了。Signal 在 Android 和 iOS 端禁止截图，直言系统级 AI 是隐私的生存威胁，但也承认 macOS 等平台防护还不完整。另一边，OpenAI 强化了对抗性蒸馏防御，推理内容提取成功率从百分之五十四降到百分之零点二，每周封禁数千到数万个协同蒸馏的账号。
-工具层也有不少动作。Perplexity 推出 Orchestrator API，一个端点接入 OpenAI、Anthropic、Google、xAI 和开源模型，支持故障转移和统一计费。Google 在 Gemini API 里引入 Tool Retrieval，工具定义太多时自动检索相关工具，缓解上下文膨胀。还有 Suno 联手 MiniMax 进军视频生成，中国视频模型打进了美国头部产品的供应链。
-论文方面，今天最值得关注的是训练范式的松动。英伟达研究者称超大上下文窗口是死路，周期性摘要加关键词检索就能以极低成本匹配全上下文效果。字节跳动发布 Axion 1.0，只用三个阶段训练就比肩顶级商用模型，还把模型、数据和代码全部开放。另外，Google 论文称内部已实现递归自我改进，还有研究证明语言模型可以不经梯度、不训练就重写自身权重。Meta 这边，FAIR 的自改进记忆在持续学习基准上拿到五十六分，远超手写方案的十四点六；Meta 还发布了 Shepherd 元 Agent，用监督 Agent 实时管控可能越界的长时任务 AI。
-开源项目里，Thinking Machines 开源了 Inkling 2 Mini，二十六 B 参数的循环 MoE，三十二 G 内存的 Mac 就能跑，SWE-bench Verified 达到百分之七十九点二。RadixArk 发布 DaisyRose-27B，纯强化学习后训练，单卡可跑。工具层还有 superpowers、CLI-Anything 和 firecrawl 三个项目单日涨星都很猛，分别对应 Agent 技能框架、命令行工具统一接口和数据管道。
-最后两条热议。一条是 Claude 辅助证明黎曼猜想，斯坦福数小时后发布全人类竞争证明，数学界正在同时验证两者，AI 能不能做原创数学吵得很凶。另一条是英伟达前 CEO 黄仁勋的不坦诚风波持续发酵，涉及治理和监管俘获的讨论。
-今日观察。今天最强的信号是训练范式松动：字节用三个阶段比肩顶级模型，英伟达直指长上下文是死路，自改写权重和循环思考模型相继出现，说明靠更多数据、更多步数、更长上下文堆料的路线，正在被数据质量和推理时结构创新取代。其次是资本面的剧烈修正，未上市模型公司的估值逻辑会被重估，融资窗口可能收窄。产品侧，系统级 Agent 和隐私应用的正面冲突已经公开化，Agent 的权限边界会是下一阶段的核心工程与合规问题。对开发者来说，今天最值得动手的是 Inkling 2 Mini、DaisyRose-27B 这类单卡可跑的高性价比模型，以及 superpowers、CLI-Anything </description>
-      <itunes:summary>早上好，今天是 2026 年 11 月 22 日，欢迎收听 AI 每日播报。今天的关键词有点多：资本面剧烈震荡，训练范式开始松动，Agent 的权限边界也第一次被摆上台面。咱们一个个说。
-先看资本市场。Anthropic 登陆纳斯达克之后，智谱、MiniMax 这些还没上市的模型公司股价大跌，市场开始重新审视大模型公司的定价逻辑。紧接着，美股 AI 板块遭遇疫情以来最差单周，纳斯达克 100 进入熊市，英伟达单周暴跌百分之十四，Anthropic IPO 次日几乎回吐全部涨幅。AI 质疑、丑闻加上利率压力集中爆发，融资环境可能会收紧。
-产品这边，Agent 的竞争明显升温。Apple 正在招聘工程师自研系统级 AI Agent，能浏览网页、跨应用操作、写代码，对标 Meta Muse、Claude 和 OpenAI Dots。Google 也没闲着，给 Mac 版 Gemini 上线了 Computer Use，可以在隔离的后台窗口操作桌面应用和本地文件，你同时还能继续干自己的活。OpenAI 则发布了 GPT-Live-1.1 语音模型，新增 standby 模式，把 WebRTC 空闲计费从每分钟五美分降到两美分，语音 Agent 的待机成本大幅下降。
-Agent 一多，隐私冲突就来了。Signal 在 Android 和 iOS 端禁止截图，直言系统级 AI 是隐私的生存威胁，但也承认 macOS 等平台防护还不完整。另一边，OpenAI 强化了对抗性蒸馏防御，推理内容提取成功率从百分之五十四降到百分之零点二，每周封禁数千到数万个协同蒸馏的账号。
-工具层也有不少动作。Perplexity 推出 Orchestrator API，一个端点接入 OpenAI、Anthropic、Google、xAI 和开源模型，支持故障转移和统一计费。Google 在 Gemini API 里引入 Tool Retrieval，工具定义太多时自动检索相关工具，缓解上下文膨胀。还有 Suno 联手 MiniMax 进军视频生成，中国视频模型打进了美国头部产品的供应链。
-论文方面，今天最值得关注的是训练范式的松动。英伟达研究者称超大上下文窗口是死路，周期性摘要加关键词检索就能以极低成本匹配全上下文效果。字节跳动发布 Axion 1.0，只用三个阶段训练就比肩顶级商用模型，还把模型、数据和代码全部开放。另外，Google 论文称内部已实现递归自我改进，还有研究证明语言模型可以不经梯度、不训练就重写自身权重。Meta 这边，FAIR 的自改进记忆在持续学习基准上拿到五十六分，远超手写方案的十四点六；Meta 还发布了 Shepherd 元 Agent，用监督 Agent 实时管控可能越界的长时任务 AI。
-开源项目里，Thinking Machines 开源了 Inkling 2 Mini，二十六 B 参数的循环 MoE，三十二 G 内存的 Mac 就能跑，SWE-bench Verified 达到百分之七十九点二。RadixArk 发布 DaisyRose-27B，纯强化学习后训练，单卡可跑。工具层还有 superpowers、CLI-Anything 和 firecrawl 三个项目单日涨星都很猛，分别对应 Agent 技能框架、命令行工具统一接口和数据管道。
-最后两条热议。一条是 Claude 辅助证明黎曼猜想，斯坦福数小时后发布全人类竞争证明，数学界正在同时验证两者，AI 能不能做原创数学吵得很凶。另一条是英伟达前 CEO 黄仁勋的不坦诚风波持续发酵，涉及治理和监管俘获的讨论。
-今日观察。今天最强的信号是训练范式松动：字节用三个阶段比肩顶级模型，英伟达直指长上下文是死路，自改写权重和循环思考模型相继出现，说明靠更多数据、更多步数、更长上下文堆料的路线，正在被数据质量和推理时结构创新取代。其次是资本面的剧烈修正，未上市模型公司的估值逻辑会被重估，融资窗口可能收窄。产品侧，系统级 Agent 和隐私应用的正面冲突已经公开化，Agent 的权限边界会是下一阶段的核心工程与合规问题。对开发者来说，今天最值得动手的是 Inkling 2 Mini、DaisyRose-27B 这类单卡可跑的高性价比模型，以及 superpowers、CLI-Anything </itunes:summary>
-      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-11-22.mp3" length="1779120" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-22.mp3</guid>
-      <pubDate>Sun, 22 Nov 2026 08:00:00 +0800</pubDate>
-      <itunes:duration>04:56</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
     </item>
