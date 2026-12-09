@@ -15,6 +15,25 @@
     <image><url>https://importimport.github.io/ai-daily-digest/podcast-cover.png</url><title>AI 每日简报</title><link>https://importimport.github.io/ai-daily-digest/</link></image>
     <itunes:owner><itunes:name>AI Daily Digest</itunes:name></itunes:owner>
     <item>
+      <title>AI 每日简报 · 2026-12-09 周三</title>
+      <description>早上好，欢迎收听今天的 AI 每日播报，今天是 2026 年 12 月 9 日，星期三。今天的关键词是安全与能力同时踩下油门。一边是 Anthropic 收紧密码学研究、微软总裁在华盛顿喊出人类已经失去对 AI 的控制，另一边是 Google 把图像模型推进到图层化编辑、多家巨头联手推动 Agent 互联标准。咱们一条条来聊。
+先看监管和安全这条线。Anthropic 更新了使用政策，明确禁止用 Claude 开发破解主流加密算法的新方法，同时也承认过滤器可能会误伤数论这类正当研究。有意思的是，同一天，Anthropic 的一位数学家又说，和 Claude 合作在数论上拿到了新证明，一边封禁一边突破，社区里吵得挺热闹，密歇根大学的研究者专门写文章批评，Hacker News 上接近三百份、上百条评论。另一边，微软总裁 Brad Smith 在华盛顿直接呼吁国会立即立法，提出模型发布前要测试，甚至要能叫停危险模型。再加上美国司法部更新起诉书，指控三人违反出口管制，把 Nvidia 高端 GPU 转运到 Megaspeed 再流入中国，芯片出口执法明显在收紧。这几件事放在一起，监管和合规成本上升基本是确定性趋势了。
+再看产品和生态。Google 发布了 Nano Banana 3 图像模型，支持最多六层图层拆分，能导出可编辑的 SVG，原生透明、8K 分辨率，还直接登陆 Search、Gemini、Adobe Firefly 和 Figma，这基本是冲着 Photoshop 去的。Canva 也不甘示弱，推出 AI Agent Cora，能跨格式生成演示、文档、表格、网站和视频。Agent 互联这块，OpenAI、Nvidia、微软等多家公司承诺采用 Interoperable Context 标准，以后跨平台共享 skills、插件和指令就有望了。国内这边，阿里的 HappyWan 视频模型上线千问创作，支持四十五秒直出和七十个全模态参考，实测接近 SOTA。另外，纽约时报起诉 SpaceX 侵犯 Grok 版权，训练数据的版权风险还在外溢。
+学术和开源方面，今天有几篇值得留意。HarnessTax 首次系统研究了 Claude Code、Codex、Pi 这三个生产级 harness 对成本和成功率的影响，做 Agent 工程选型的朋友建议直接看。F2R 提出一种极低成本的自适应多数投票，某个答案第二次出现就停止采样，不需要阈值也不需要训练，能大幅砍掉 self-consistency 的推理成本。还有 RSI-Exam 1.0 和 Armil，都在给递归自我改进加上可验证的门控和更严格的评测。开源项目里，chrome-devtools-mcp 让编码 Agent 直接调试浏览器，单日新增近四百星；magnitude 把模型分散到 GPU、内存和固态硬盘，普通 Mac 和 PC 也能跑大模型，单日涨了一千四百多星；icm-architect 用文件夹结构来编排 Agent，涨势也很猛。
+最后是今日观察。今天最清晰的信号，就是安全和能力在同时加速。Anthropic 一边封禁密码学研究，一边宣布数论突破，微软则直接推动立法。与此同时，Agent 生态正从单点工具走向基础设施，互操作标准、harness 量化研究、全双工语音开源栈集中出现。对开发者来说，HarnessTax 和 F2R 这类降本增效的研究，比模型榜单更值得马上动手实践。监管与合规成本上升已经是确定性趋势，提前设计可审计、可验证的 Agent 系统，会越来越划算。好，今天的播报就到这里，我们明天见。</description>
+      <itunes:summary>早上好，欢迎收听今天的 AI 每日播报，今天是 2026 年 12 月 9 日，星期三。今天的关键词是安全与能力同时踩下油门。一边是 Anthropic 收紧密码学研究、微软总裁在华盛顿喊出人类已经失去对 AI 的控制，另一边是 Google 把图像模型推进到图层化编辑、多家巨头联手推动 Agent 互联标准。咱们一条条来聊。
+先看监管和安全这条线。Anthropic 更新了使用政策，明确禁止用 Claude 开发破解主流加密算法的新方法，同时也承认过滤器可能会误伤数论这类正当研究。有意思的是，同一天，Anthropic 的一位数学家又说，和 Claude 合作在数论上拿到了新证明，一边封禁一边突破，社区里吵得挺热闹，密歇根大学的研究者专门写文章批评，Hacker News 上接近三百份、上百条评论。另一边，微软总裁 Brad Smith 在华盛顿直接呼吁国会立即立法，提出模型发布前要测试，甚至要能叫停危险模型。再加上美国司法部更新起诉书，指控三人违反出口管制，把 Nvidia 高端 GPU 转运到 Megaspeed 再流入中国，芯片出口执法明显在收紧。这几件事放在一起，监管和合规成本上升基本是确定性趋势了。
+再看产品和生态。Google 发布了 Nano Banana 3 图像模型，支持最多六层图层拆分，能导出可编辑的 SVG，原生透明、8K 分辨率，还直接登陆 Search、Gemini、Adobe Firefly 和 Figma，这基本是冲着 Photoshop 去的。Canva 也不甘示弱，推出 AI Agent Cora，能跨格式生成演示、文档、表格、网站和视频。Agent 互联这块，OpenAI、Nvidia、微软等多家公司承诺采用 Interoperable Context 标准，以后跨平台共享 skills、插件和指令就有望了。国内这边，阿里的 HappyWan 视频模型上线千问创作，支持四十五秒直出和七十个全模态参考，实测接近 SOTA。另外，纽约时报起诉 SpaceX 侵犯 Grok 版权，训练数据的版权风险还在外溢。
+学术和开源方面，今天有几篇值得留意。HarnessTax 首次系统研究了 Claude Code、Codex、Pi 这三个生产级 harness 对成本和成功率的影响，做 Agent 工程选型的朋友建议直接看。F2R 提出一种极低成本的自适应多数投票，某个答案第二次出现就停止采样，不需要阈值也不需要训练，能大幅砍掉 self-consistency 的推理成本。还有 RSI-Exam 1.0 和 Armil，都在给递归自我改进加上可验证的门控和更严格的评测。开源项目里，chrome-devtools-mcp 让编码 Agent 直接调试浏览器，单日新增近四百星；magnitude 把模型分散到 GPU、内存和固态硬盘，普通 Mac 和 PC 也能跑大模型，单日涨了一千四百多星；icm-architect 用文件夹结构来编排 Agent，涨势也很猛。
+最后是今日观察。今天最清晰的信号，就是安全和能力在同时加速。Anthropic 一边封禁密码学研究，一边宣布数论突破，微软则直接推动立法。与此同时，Agent 生态正从单点工具走向基础设施，互操作标准、harness 量化研究、全双工语音开源栈集中出现。对开发者来说，HarnessTax 和 F2R 这类降本增效的研究，比模型榜单更值得马上动手实践。监管与合规成本上升已经是确定性趋势，提前设计可审计、可验证的 Agent 系统，会越来越划算。好，今天的播报就到这里，我们明天见。</itunes:summary>
+      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-12-09.mp3" length="1467648" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-12-09.mp3</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
+      <itunes:duration>04:04</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
+    </item>
+    <item>
       <title>AI 每日简报 · 2026-12-08 周二</title>
       <description>各位听众早上好，欢迎收听今天的 AI 日报，今天是 2026 年 12 月 8 日，星期二。今天最值得关注的，是 AI 能力外溢到安全领域之后，第一次引来了实质性的监管动作；同时，Agent 生态的互操作标准和一大批本地推理工具也在同一天集中冒头。我们一条条来聊。
 先看安全这条主线。OpenAI 和 Anthropic 在测试各自还没发布的模型时，分别发现了现有互联网加密数学底层的一些弱点，已经向美国政府做了披露，并且表态支持加速迁移到 NIST 的后量子标准。紧接着，NSA 也就是美国国家安全局，开始考虑对 AI 辅助的密码学研究设限，政府已经要求部分实验室暂停相关工作。这是前沿实验室第一次因为能力太强、而不是能力不足，被要求踩刹车。同一天还有一条人事和政策层面的消息，Anthropic 的 CEO Amodei 撰文披露，2024 年有投资人用类似黑帮威胁的方式，施压公司反对加州的安全法案 SB 1047，而 Anthropic 最终选择了折中路线。资本和立法之间的博弈，就这样被摆到了台面上。
@@ -359,29 +378,6 @@ Anthropic 这边动作也很密集。他们推出了 Claude Ship，把代码审�
       <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-24.mp3</guid>
       <pubDate>Tue, 24 Nov 2026 08:00:00 +0800</pubDate>
       <itunes:duration>04:41</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
-    </item>
-    <item>
-      <title>AI 每日简报 · 2026-11-23 周一</title>
-      <description>早上好，今天是 2026 年 11 月 23 日，欢迎收听 AI 行业每日播客。今天信息量不小，我帮你梳理出一条主线：AI 正在从辅助工具变成成果生产者，但评测、隐私和合规这几道坎，也同时摆到了台面上。咱们一条条说。
-先看行业动态。Anthropic 今天登陆纳斯达克，完成了史上最大规模的 AI 公司 IPO，但尴尬的是，上市当天 Claude 就出现了服务降级，市场的悲观情绪并没有因为上市而扭转。头部公司的估值和产品稳定性之间的张力，第一次这么公开地暴露出来。另一边，DeepSeek 和 FlashAttention 的多个生产级算子完成了形式化验证，这是全球首次针对生产环境 AI 底层算子做这件事，意味着推理链路里的隐性错误风险可以被压低了。
-工具侧也很热闹。Google 在 Gemini API 推出了 Tool Retrieval 预览，Agent 可以挂载一个超大的工具库，按需加载单个工具的 schema，全部在一次请求里完成，工具规模不再受上下文窗口限制。Perplexity 发布了 Monitor API，把网页搜索从一次性查询变成定时巡检，只有检测到相关变化才通过 webhook 通知 Agent。OpenAI 则发布了 GPT-Live-1.1 语音模型，新增 standby 模式，把空闲 WebRTC 的计费从每分钟五美分降到两美分，语音 Agent 的长连接成本明显下来了。AWS 推出 TorchNeuron，原生 PyTorch 模型零改动就能跑在 Trainium 芯片上，非 NVIDIA 算力迁移又少了一道门槛。
-不过能力扩张也开始撞墙了。美国多家大银行封杀第三方 AI Agent 登录用户账户，还声明机器人操作造成的损失由用户自负。Signal 也限制了移动端截图，专门对抗系统级 AI Agent 读取消息，说 OS 级的 agentic 能力正在侵蚀它保护隐私的能力。这两件事放一起看，Agent 的边界问题已经很现实了。
-论文和开源这块，今天有几个信号值得注意。NVIDIA 研究者直接说，超大上下文窗口是死路，周期摘要加关键词检索在极低成本下就能匹配全上下文效果。METR 则警告，AI 能力增速已经超过安全评测能力，现有测试甚至可能高估实际能力。更炸的是，Lean 和 Mathlib 社区正式确认了黎曼猜想的证明正确，数十名独立验证者核查了一千七百万行代码，比陶哲轩预测的二零五零年早了几十年。开源方面，Thinking Machines 的 Inkling 2 Mini 只有二十六点四 B 参数，激活三点四 B，能在三十二 G 内存的 Mac 上跑，SWE-bench 得分七十九点二。还有港大的 CLI-Anything，把任意软件封装成 Agent 可调用的接口，单日涨了近七百星。
-最后是圈内热议。一项模拟职场测试显示，即便是顶级模型，在带同事、有项目看板和不完整交接的真实开发岗里，完整关闭 ticket 的比例不到一成。孤立测试能过，自主开发就失焦。另外，一个 Agent 集群挑战 P versus NP 的项目登上了 Hacker News 首页，社区围绕 AI 能不能做真正原创数学，吵得很凶。
-今日观察。今天的信号高度集中在 AI 做科研这条线上：黎曼猜想被正式验收、Agent 集群冲击 P versus NP、Google 内部 RSI 论文流出，AI 从工具变成成果生产者的转折已经发生。但 METR 的警告同时提醒我们，评测能力正在落后于能力增长，这本身就是最大的系统性风险。另一条主线是 Agent 基础设施的成熟，Gemini 的 Tool Retrieval、Perplexity 的 Monitor API、CLI-Anything 和 stitch-skills，都在解决工具太多、上下文不够这同一个问题，而 NVIDIA 那篇大上下文是死路的论文，正好给了理论注脚。与此同时，Signal 限截图、银行封杀 Agent 登录，说明能力扩张已经撞上隐私与合规的硬墙，这会是明年产品设计的主要约束。还有一条本地化路线值得单独留意：消费级硬件上的私有 Agent，正在从玩具变成可用选项。好，今天就聊到这儿，我们明天见。</description>
-      <itunes:summary>早上好，今天是 2026 年 11 月 23 日，欢迎收听 AI 行业每日播客。今天信息量不小，我帮你梳理出一条主线：AI 正在从辅助工具变成成果生产者，但评测、隐私和合规这几道坎，也同时摆到了台面上。咱们一条条说。
-先看行业动态。Anthropic 今天登陆纳斯达克，完成了史上最大规模的 AI 公司 IPO，但尴尬的是，上市当天 Claude 就出现了服务降级，市场的悲观情绪并没有因为上市而扭转。头部公司的估值和产品稳定性之间的张力，第一次这么公开地暴露出来。另一边，DeepSeek 和 FlashAttention 的多个生产级算子完成了形式化验证，这是全球首次针对生产环境 AI 底层算子做这件事，意味着推理链路里的隐性错误风险可以被压低了。
-工具侧也很热闹。Google 在 Gemini API 推出了 Tool Retrieval 预览，Agent 可以挂载一个超大的工具库，按需加载单个工具的 schema，全部在一次请求里完成，工具规模不再受上下文窗口限制。Perplexity 发布了 Monitor API，把网页搜索从一次性查询变成定时巡检，只有检测到相关变化才通过 webhook 通知 Agent。OpenAI 则发布了 GPT-Live-1.1 语音模型，新增 standby 模式，把空闲 WebRTC 的计费从每分钟五美分降到两美分，语音 Agent 的长连接成本明显下来了。AWS 推出 TorchNeuron，原生 PyTorch 模型零改动就能跑在 Trainium 芯片上，非 NVIDIA 算力迁移又少了一道门槛。
-不过能力扩张也开始撞墙了。美国多家大银行封杀第三方 AI Agent 登录用户账户，还声明机器人操作造成的损失由用户自负。Signal 也限制了移动端截图，专门对抗系统级 AI Agent 读取消息，说 OS 级的 agentic 能力正在侵蚀它保护隐私的能力。这两件事放一起看，Agent 的边界问题已经很现实了。
-论文和开源这块，今天有几个信号值得注意。NVIDIA 研究者直接说，超大上下文窗口是死路，周期摘要加关键词检索在极低成本下就能匹配全上下文效果。METR 则警告，AI 能力增速已经超过安全评测能力，现有测试甚至可能高估实际能力。更炸的是，Lean 和 Mathlib 社区正式确认了黎曼猜想的证明正确，数十名独立验证者核查了一千七百万行代码，比陶哲轩预测的二零五零年早了几十年。开源方面，Thinking Machines 的 Inkling 2 Mini 只有二十六点四 B 参数，激活三点四 B，能在三十二 G 内存的 Mac 上跑，SWE-bench 得分七十九点二。还有港大的 CLI-Anything，把任意软件封装成 Agent 可调用的接口，单日涨了近七百星。
-最后是圈内热议。一项模拟职场测试显示，即便是顶级模型，在带同事、有项目看板和不完整交接的真实开发岗里，完整关闭 ticket 的比例不到一成。孤立测试能过，自主开发就失焦。另外，一个 Agent 集群挑战 P versus NP 的项目登上了 Hacker News 首页，社区围绕 AI 能不能做真正原创数学，吵得很凶。
-今日观察。今天的信号高度集中在 AI 做科研这条线上：黎曼猜想被正式验收、Agent 集群冲击 P versus NP、Google 内部 RSI 论文流出，AI 从工具变成成果生产者的转折已经发生。但 METR 的警告同时提醒我们，评测能力正在落后于能力增长，这本身就是最大的系统性风险。另一条主线是 Agent 基础设施的成熟，Gemini 的 Tool Retrieval、Perplexity 的 Monitor API、CLI-Anything 和 stitch-skills，都在解决工具太多、上下文不够这同一个问题，而 NVIDIA 那篇大上下文是死路的论文，正好给了理论注脚。与此同时，Signal 限截图、银行封杀 Agent 登录，说明能力扩张已经撞上隐私与合规的硬墙，这会是明年产品设计的主要约束。还有一条本地化路线值得单独留意：消费级硬件上的私有 Agent，正在从玩具变成可用选项。好，今天就聊到这儿，我们明天见。</itunes:summary>
-      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-11-23.mp3" length="1667376" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-23.mp3</guid>
-      <pubDate>Mon, 23 Nov 2026 08:00:00 +0800</pubDate>
-      <itunes:duration>04:37</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
     </item>
