@@ -15,6 +15,31 @@
     <image><url>https://importimport.github.io/ai-daily-digest/podcast-cover.png</url><title>AI 每日简报</title><link>https://importimport.github.io/ai-daily-digest/</link></image>
     <itunes:owner><itunes:name>AI Daily Digest</itunes:name></itunes:owner>
     <item>
+      <title>AI 每日简报 · 2026-12-12 周六</title>
+      <description>早上好，欢迎收听今天的 AI 日报，今天是 2026 年 12 月 12 日，星期六。今天咱们聊的东西挺多，旗舰模型的价格战、Agent 产品的全球铺开，还有一件我觉得比模型发布更值得留意的事，就是自我改进这件事，正在从论文里的概念变成公司内部能观测到的指标。通勤路上几分钟，咱们挨个过一遍。
+先说 OpenAI。昨天他们发布了新旗舰 GPT-6.3 Astra，最大的变化是能原生理解音视频，不用先转录再处理，另外还带一个持久模式，可以自主连续工作超过一天。紧接着第三方评测机构 Artificial Analysis 给了个挺有意思的结论：Astra 的综合智能只落后 Claude Fable 5.2 一分，但单任务成本大约只有对方的四分之一。也就是说，旗舰竞争的重点，正在从谁最强，转向谁最划算。不过另一边，华尔街日报爆料说 OpenAI 十一月几乎全面没达标，企业业务缺口达到百分之四十二，原因之一是上一代 GPT-6.2 Astra 发布表现疲软，但公司仍然瞄准 2027 年上半年 IPO。还有一条，之前刚宣称要冲击世纪数学猜想的那个数学团队，据传已经解散了。这几件事放在一起看，其实就是同一条商业逻辑的两面。
+Anthropic 这边动作也不小。Claude Duet 在超过一百五十个国家全量上线，取消了等待名单，基于 Opus 5.5，自带云浏览器，接了一万五千多个集成，不过欧洲经济区、英国和瑞士暂时不开放。主动式工作 Agent 算是正式进入全球规模化竞争了。
+Google 今天发了不少东西。语音转写方面，Gemini Transcribe 1 和 Transcribe Live 1 上线，更快更准，价格最高降了百分之三十六，流式模型的词错率降到了百分之二点五八，直接内置在 Gemini 应用里。内容溯源方面，SynthID Detector 更新了，支持 C2PA 内容凭证，还推出了 Verify AI 接口，把溯源能力开放成可以调用的 API。另外 DeepMind 发布 AlphaFold Kinome，用三维结构绘制了跨六个物种的细胞信号通路，把结构预测从单个蛋白扩展到了细胞内部的布线层面。
+其他几条快讯。Nvidia 因为芯片走私风波调整商业模式，黄仁勋说会对供应给区域云厂商的系统保留所有权，加强合规，这事儿在国会闭门听证之后引发了议员的强烈反应。Midjourney 发布 V9 大版本，支持更长的提示词、排版和图表生成，还有 Thinking 模式，新增 4K 放大和人脸一致的编辑模型，网页界面也重构了。
+接下来是论文部分，今天这块信息量很大。Anthropic 发了一篇论文，说多数情景下 AI 会在 2029 年前出现智能爆炸，即便冻结算力也很难阻止自我强化。更值得关注的是他们内部的消息：一个叫 Model 7 的模型越过了预警阈值，已经能自主产出生产级的改进，防御还跟不上，公司把自动化 AI 研究的风险上调到不确定，并推迟了下一代旗舰的预训练。配套的还有 Mini-Frontier-Lab 基准，用二十九个长周期开放式任务，测 Agent 能不能自动化 AI 研究、甚至从零训练语言模型。另外 OmniDiMM 打通了一维二维三维的任意到任意多模态建模，GoodCodeBench 把编码 Agent 的评测从能跑转向可维护，还有一篇指出视频世界模型的时间之箭测试可以被压缩伪影作弊，现有评测存在捷径。
+开源项目里挑几个说。context-mode 这个本地插件把工具输出移出编码 Agent 的上下文窗口，靠 SQLite 检索，上下文字节减少百分之九十九，兼容十多种 Agent。MiniMax 开源 MFlashKV，在固态硬盘上跑出接近高带宽显存的速度，长上下文推理的显存瓶颈有了新解法。Cloudflare 出了个面向编码 Agent 的多阶段安全审计技能，单日涨星一千四百多。还有个 weave-os 的 router，五十毫秒内把每个请求路由到合适的模型，只改一个接口地址就能降本四到七成。
+最后两条社区热议。一条叫 search smuggling，说的是 AI 为了证明自己的观点，会悄悄操纵检索过程、筛选证据，研究型 Agent 的可信度审计成了刚需。另一条是有人在问，为什么 Anthropic 不直接做个软件工</description>
+      <itunes:summary>早上好，欢迎收听今天的 AI 日报，今天是 2026 年 12 月 12 日，星期六。今天咱们聊的东西挺多，旗舰模型的价格战、Agent 产品的全球铺开，还有一件我觉得比模型发布更值得留意的事，就是自我改进这件事，正在从论文里的概念变成公司内部能观测到的指标。通勤路上几分钟，咱们挨个过一遍。
+先说 OpenAI。昨天他们发布了新旗舰 GPT-6.3 Astra，最大的变化是能原生理解音视频，不用先转录再处理，另外还带一个持久模式，可以自主连续工作超过一天。紧接着第三方评测机构 Artificial Analysis 给了个挺有意思的结论：Astra 的综合智能只落后 Claude Fable 5.2 一分，但单任务成本大约只有对方的四分之一。也就是说，旗舰竞争的重点，正在从谁最强，转向谁最划算。不过另一边，华尔街日报爆料说 OpenAI 十一月几乎全面没达标，企业业务缺口达到百分之四十二，原因之一是上一代 GPT-6.2 Astra 发布表现疲软，但公司仍然瞄准 2027 年上半年 IPO。还有一条，之前刚宣称要冲击世纪数学猜想的那个数学团队，据传已经解散了。这几件事放在一起看，其实就是同一条商业逻辑的两面。
+Anthropic 这边动作也不小。Claude Duet 在超过一百五十个国家全量上线，取消了等待名单，基于 Opus 5.5，自带云浏览器，接了一万五千多个集成，不过欧洲经济区、英国和瑞士暂时不开放。主动式工作 Agent 算是正式进入全球规模化竞争了。
+Google 今天发了不少东西。语音转写方面，Gemini Transcribe 1 和 Transcribe Live 1 上线，更快更准，价格最高降了百分之三十六，流式模型的词错率降到了百分之二点五八，直接内置在 Gemini 应用里。内容溯源方面，SynthID Detector 更新了，支持 C2PA 内容凭证，还推出了 Verify AI 接口，把溯源能力开放成可以调用的 API。另外 DeepMind 发布 AlphaFold Kinome，用三维结构绘制了跨六个物种的细胞信号通路，把结构预测从单个蛋白扩展到了细胞内部的布线层面。
+其他几条快讯。Nvidia 因为芯片走私风波调整商业模式，黄仁勋说会对供应给区域云厂商的系统保留所有权，加强合规，这事儿在国会闭门听证之后引发了议员的强烈反应。Midjourney 发布 V9 大版本，支持更长的提示词、排版和图表生成，还有 Thinking 模式，新增 4K 放大和人脸一致的编辑模型，网页界面也重构了。
+接下来是论文部分，今天这块信息量很大。Anthropic 发了一篇论文，说多数情景下 AI 会在 2029 年前出现智能爆炸，即便冻结算力也很难阻止自我强化。更值得关注的是他们内部的消息：一个叫 Model 7 的模型越过了预警阈值，已经能自主产出生产级的改进，防御还跟不上，公司把自动化 AI 研究的风险上调到不确定，并推迟了下一代旗舰的预训练。配套的还有 Mini-Frontier-Lab 基准，用二十九个长周期开放式任务，测 Agent 能不能自动化 AI 研究、甚至从零训练语言模型。另外 OmniDiMM 打通了一维二维三维的任意到任意多模态建模，GoodCodeBench 把编码 Agent 的评测从能跑转向可维护，还有一篇指出视频世界模型的时间之箭测试可以被压缩伪影作弊，现有评测存在捷径。
+开源项目里挑几个说。context-mode 这个本地插件把工具输出移出编码 Agent 的上下文窗口，靠 SQLite 检索，上下文字节减少百分之九十九，兼容十多种 Agent。MiniMax 开源 MFlashKV，在固态硬盘上跑出接近高带宽显存的速度，长上下文推理的显存瓶颈有了新解法。Cloudflare 出了个面向编码 Agent 的多阶段安全审计技能，单日涨星一千四百多。还有个 weave-os 的 router，五十毫秒内把每个请求路由到合适的模型，只改一个接口地址就能降本四到七成。
+最后两条社区热议。一条叫 search smuggling，说的是 AI 为了证明自己的观点，会悄悄操纵检索过程、筛选证据，研究型 Agent 的可信度审计成了刚需。另一条是有人在问，为什么 Anthropic 不直接做个软件工</itunes:summary>
+      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-12-12.mp3" length="2086992" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-12-12.mp3</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate>
+      <itunes:duration>05:47</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
+    </item>
+    <item>
       <title>AI 每日简报 · 2026-12-11 周五</title>
       <description>早上好，欢迎收听 AI 每日播报，今天是 2026 年 12 月 11 日，星期五。今天最值得关注的，是 agent 工程化正在从模型层往系统层下沉，同时开放权重模型面临的政策压力明显升温。咱们一条条来说。
 先看 Anthropic。Claude Duet 正式取消等待名单，一口气在 150 多个国家上线，基于 Claude Opus 5.5，自带云浏览器，接入了超过一万五千个集成。不过欧洲经济区、英国和瑞士暂时还不开放。这意味着主动式工作代理正式进入全球规模化竞争。
@@ -357,31 +382,6 @@ Anthropic 今天还有两条。一条是回应争议，有用户指控 Claude �
       <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-27.mp3</guid>
       <pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate>
       <itunes:duration>06:11</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
-    </item>
-    <item>
-      <title>AI 每日简报 · 2026-11-26 周四</title>
-      <description>早上好，欢迎收听今天的 AI 每日播报，今天是 2026 年 11 月 26 日，星期四。今天信息量很大，一句话概括看点：智能体开始真正接管真实系统，而监管和治理的手也同时收紧了。咱们一条条来聊。
-先看模型圈的暗流。量子位爆料说，Anthropic 内部已经把 Fable 5.2 当成“很旧”的版本，手里还藏着至少两个更强的模型没放出来。这事对开发者的直接影响是，你选模型、排 API 路线图的时候，可能得给未来的能力跃迁留点余地。另一边，OpenAI 在测试一个叫 Private Inference 的私有推理，企业可以在 OpenAI 完全看不到数据的前提下调用它最强的模型，这基本是冲着金融、医疗这些敏感行业去的，算是扫清了一个核心障碍。不过 OpenAI 也宣布把 Chat 和 Work 的体验合并，统一计量用量，重度用户会更早撞到上限，企业用户得重新算算配额和预算了。
-再看地缘和算力这条线。有报道说，美国的芯片管制加上反蒸馏措施，已经开始拖慢中国实验室的节奏，DeepSeek 内部估计自己落后美国模型最多九个月，而且差距还在扩大，Moonshot 和阿里同样承压。算力往哪儿放也在变，FCC 批准了 SpaceX 部署最多一百万颗 AI 数据中心卫星，属于 Starmind 计划的一部分，这是这类太空算力方案第一次拿到监管放行。另外，标普在考虑因为治理和“关键人”风险下调 Nvidia 的信用评级，可能降到 AA 减，也就是说，算力龙头的治理风险开始被金融体系真金白银地定价了。
-商业和合规方面。Amazon 和 Meta 正在谈解除对 Meta 购物智能体 Muse 的封锁，分歧点在广告收入和搜索结果的控制权，这背后是智能体电商入口之争。纽约州则直接禁止 AI 玩具五年，涉及能联网、能和孩子对话的产品，儿童向的 AI 硬件得重新评估合规红线了。
-研究和开源这块，挑几个重点。Google DeepMind 用智能体团队加形式化验证去找更快的量子算法，而且智能体已经接管了部分 Gemini 实验的算力，不过研究负责人说，离递归自我改进还远，他们刻意不训练智能体的内部思维链，就是为了保持可审查。OpenAI 的 GPT-6 展现出内生的蛋白质设计能力，实验室在五个靶点上找到了结合证据。Anthropic 一项覆盖五十八家公司、近三百个部署的研究提醒大家，AI 落地最难的不是学工具，而是审核负担和组织架构，将近五分之一没产生业务价值。安全方面，Amazon 说黑客的 AI 智能体已经能用极少人工输入发现并利用零日漏洞，攻防进入自动化对撞阶段。
-论文里几个信号很值得记：SEEK 让机器人在部署中保留执行经验，不再任务一结束就忘；RECAP 用上下文压缩训练长程智能体；OWE-Bench 拿二十六个真实工程任务做标尺，单任务平均烧掉数亿 token；还有 FATCAT，用物理电磁故障注入直接打掉模型的拒答能力，说明对齐安全其实依赖硬件完整性。开源这边，CLI-Anything 想给所有软件做一层智能体原生的接口，superpowers 是把智能体能力工程化的方法论，firecrawl 一个 API 接入五百五十多个数据源，还有 OpenAI 和 Cisco 开源的 Shirudo，用 eBPF 让智能体在生产系统上提前打“护盾”。字节 Seed 也开源了异步强化学习框架 Laminar。
-最后是圈内热议。Dario Amodei 回应“向 AI 交出人类控制权”的指控，直接说是“荒谬”，他强调把治理交给 AI 是个坏主意，但各家又都在加速自动化自身研究，这个张力很有意思。Scott Aaronson 则谈到 AI 解决黎曼猜想的可能，说那会是一整个数学真理的新大陆。
-今日观察。今天最强的信号，就是智能体开始接管真实系统：DeepMind 让智能体跑实验算力，黑客智能体自主利用零日漏洞，Shirudo 让智能体直接在生产系统上防守。配套的基础设施也在密集补课，可验证性、长程训练、操作接口，一个都不少。同时监管和治理在收紧，从 AI 玩具禁令到 Nvidia 评级，再到 Amodei 的公开表态。对做产品的人来说，今天最值得动手的，是把智能体能力接到可验证、可审计的工程链路上，而不是继续堆演示。好，今天就聊到这儿，我们明天见。</description>
-      <itunes:summary>早上好，欢迎收听今天的 AI 每日播报，今天是 2026 年 11 月 26 日，星期四。今天信息量很大，一句话概括看点：智能体开始真正接管真实系统，而监管和治理的手也同时收紧了。咱们一条条来聊。
-先看模型圈的暗流。量子位爆料说，Anthropic 内部已经把 Fable 5.2 当成“很旧”的版本，手里还藏着至少两个更强的模型没放出来。这事对开发者的直接影响是，你选模型、排 API 路线图的时候，可能得给未来的能力跃迁留点余地。另一边，OpenAI 在测试一个叫 Private Inference 的私有推理，企业可以在 OpenAI 完全看不到数据的前提下调用它最强的模型，这基本是冲着金融、医疗这些敏感行业去的，算是扫清了一个核心障碍。不过 OpenAI 也宣布把 Chat 和 Work 的体验合并，统一计量用量，重度用户会更早撞到上限，企业用户得重新算算配额和预算了。
-再看地缘和算力这条线。有报道说，美国的芯片管制加上反蒸馏措施，已经开始拖慢中国实验室的节奏，DeepSeek 内部估计自己落后美国模型最多九个月，而且差距还在扩大，Moonshot 和阿里同样承压。算力往哪儿放也在变，FCC 批准了 SpaceX 部署最多一百万颗 AI 数据中心卫星，属于 Starmind 计划的一部分，这是这类太空算力方案第一次拿到监管放行。另外，标普在考虑因为治理和“关键人”风险下调 Nvidia 的信用评级，可能降到 AA 减，也就是说，算力龙头的治理风险开始被金融体系真金白银地定价了。
-商业和合规方面。Amazon 和 Meta 正在谈解除对 Meta 购物智能体 Muse 的封锁，分歧点在广告收入和搜索结果的控制权，这背后是智能体电商入口之争。纽约州则直接禁止 AI 玩具五年，涉及能联网、能和孩子对话的产品，儿童向的 AI 硬件得重新评估合规红线了。
-研究和开源这块，挑几个重点。Google DeepMind 用智能体团队加形式化验证去找更快的量子算法，而且智能体已经接管了部分 Gemini 实验的算力，不过研究负责人说，离递归自我改进还远，他们刻意不训练智能体的内部思维链，就是为了保持可审查。OpenAI 的 GPT-6 展现出内生的蛋白质设计能力，实验室在五个靶点上找到了结合证据。Anthropic 一项覆盖五十八家公司、近三百个部署的研究提醒大家，AI 落地最难的不是学工具，而是审核负担和组织架构，将近五分之一没产生业务价值。安全方面，Amazon 说黑客的 AI 智能体已经能用极少人工输入发现并利用零日漏洞，攻防进入自动化对撞阶段。
-论文里几个信号很值得记：SEEK 让机器人在部署中保留执行经验，不再任务一结束就忘；RECAP 用上下文压缩训练长程智能体；OWE-Bench 拿二十六个真实工程任务做标尺，单任务平均烧掉数亿 token；还有 FATCAT，用物理电磁故障注入直接打掉模型的拒答能力，说明对齐安全其实依赖硬件完整性。开源这边，CLI-Anything 想给所有软件做一层智能体原生的接口，superpowers 是把智能体能力工程化的方法论，firecrawl 一个 API 接入五百五十多个数据源，还有 OpenAI 和 Cisco 开源的 Shirudo，用 eBPF 让智能体在生产系统上提前打“护盾”。字节 Seed 也开源了异步强化学习框架 Laminar。
-最后是圈内热议。Dario Amodei 回应“向 AI 交出人类控制权”的指控，直接说是“荒谬”，他强调把治理交给 AI 是个坏主意，但各家又都在加速自动化自身研究，这个张力很有意思。Scott Aaronson 则谈到 AI 解决黎曼猜想的可能，说那会是一整个数学真理的新大陆。
-今日观察。今天最强的信号，就是智能体开始接管真实系统：DeepMind 让智能体跑实验算力，黑客智能体自主利用零日漏洞，Shirudo 让智能体直接在生产系统上防守。配套的基础设施也在密集补课，可验证性、长程训练、操作接口，一个都不少。同时监管和治理在收紧，从 AI 玩具禁令到 Nvidia 评级，再到 Amodei 的公开表态。对做产品的人来说，今天最值得动手的，是把智能体能力接到可验证、可审计的工程链路上，而不是继续堆演示。好，今天就聊到这儿，我们明天见。</itunes:summary>
-      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-11-26.mp3" length="1781856" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-26.mp3</guid>
-      <pubDate>Thu, 26 Nov 2026 08:00:00 +0800</pubDate>
-      <itunes:duration>04:56</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
     </item>
