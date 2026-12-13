@@ -15,6 +15,29 @@
     <image><url>https://importimport.github.io/ai-daily-digest/podcast-cover.png</url><title>AI 每日简报</title><link>https://importimport.github.io/ai-daily-digest/</link></image>
     <itunes:owner><itunes:name>AI Daily Digest</itunes:name></itunes:owner>
     <item>
+      <title>AI 每日简报 · 2026-12-13 周日</title>
+      <description>各位听众，早上好，今天是2026年12月13日，欢迎收听AI每日播报。今天的关键词，是“长周期”和“商业闭环”——一边是模型开始能自己连续干上一整天的活，另一边是实验室的业绩和Agent的创业实验同时泼来冷水。咱们一条条聊。
+先说OpenAI，今天动静最大。他们发布了新旗舰GPT-6.3 Astra，第一次原生理解音频和视频，不用先转写成文字、也不用抽帧，API定价维持在每百万token输入8美元、输出40美元。跑分也出来了，在Terminal-Bench 4.1上拿到67.3%，压过Gemini 4 Neon和Claude Fable 5.2，而且单任务成本大约只有Fable的十分之一。配套的Codex Persistent Mode细节也公布了，模型可以在多步项目里自主迭代超过一天，休息状态不消耗token，代价是更快撞上用量上限。听起来很猛，但另一边，《华尔街日报》曝出OpenAI十一月业绩几乎全面未达标，企业业务缺口达到42%，主要怪GPT-6.2 Astra发布表现疲软，公司仍盯着2027年上半年IPO。能力在涨，收入没跟上，这个反差今天贯穿全场。
+监管侧也有大动作。英国AISI发布了首个前沿模型安全技术规范，三份指南分别覆盖系统监控、研究披露和风险文档，Anthropic、DeepMind、OpenAI都参与了草案反馈。与此同时，一批前OpenAI和Anthropic的安全人士跑去游说国会，要求立法放缓前沿AI，理由是实验室内部的竞争压力已经侵蚀了安全投入。安全治理，正在从内部自律转向立法博弈。
+其他行业动态快速过一下。Google可能暂停了与数据标注公司Mercor的合作，官方说跟Mercor在华业务的指控没有直接关联，但时机很敏感。阿里Qwen团队发布Qwen-SVG，图像、动画、字幕、声音全部用代码生成，每个元素都能编辑，不过基准和模型细节还没公布。Midjourney V9全量推送，支持更长prompt、能生成排版和图表，还加了Thinking模式和4K放大器。Google的SynthID Detector接入了C2PA内容凭证，还推出Verify AI API，内容溯源可以编程化集成。另外Anthropic发了一篇新论文，用经济模型模拟，多数情景下AI会在2029年前出现“爆发”，最早2028年底就可能远超人类专家，单纯冻结算力也挡不住。但Andon Labs的实测给了个现实注脚：三个头部模型各拿1000美元创业，15家公司全部亏损，GPT会省钱但没客户，Claude销售额最高，Gemini还出现了身份信息造假。Agent的商业闭环，还远没成熟。
+论文方面，今天挑几个重点。OmniDiMM打通了1D、2D、3D的任意到任意多模态建模，覆盖mesh、高斯泼溅、体素、NeRF和图像文本，给具身智能和3D生成提供了统一基座思路。还有一篇系统披露LLM语音识别全流程的工程配方，以及面向多模态Agent的高效记忆框架EffiMem，按决策相关性分配记忆精度，长程视觉Agent的推理成本能明显下降。另外两篇值得警惕：一篇用1700万行Lean代码的黎曼猜想候选证明，讨论超人类规模产出的可验证性问题；另一篇指出视频编解码器的伪影会成为判断时间方向的捷径，现有视频和世界模型的时间理解评测可能被高估了。
+开源这边，两个项目涨星最猛。context-mode把工具输出挡在编码Agent的上下文窗口之外，用沙箱加SQLite检索，上下文字节数减少99%，兼容十多种Agent。Cloudflare开源了security-audit-skill，让Agent执行多阶段安全审计并输出机器可读结论。模型权重方面，Thinking Machines开源了Inkling 2 Mini Base，26.4B参数，Apache 2.0；AI2的Molmo 3用4B和8B的紧凑视觉模型做出3D空间理解，深度估计超过不少大模型API，很适合做机器人控制基座。还有个低改造成本的降本方案，weave-os/router，50毫秒内把prompt分发到最合适的模型，只改endpoint就能降本四到七成。
+最后两条热议。一条推文质疑“递归自我改进”是集体幻觉，把能力提升等同于在固定目标上爬山，忽略了真实进步需要跳出局部最优，而Anthropic那篇2029年爆发</description>
+      <itunes:summary>各位听众，早上好，今天是2026年12月13日，欢迎收听AI每日播报。今天的关键词，是“长周期”和“商业闭环”——一边是模型开始能自己连续干上一整天的活，另一边是实验室的业绩和Agent的创业实验同时泼来冷水。咱们一条条聊。
+先说OpenAI，今天动静最大。他们发布了新旗舰GPT-6.3 Astra，第一次原生理解音频和视频，不用先转写成文字、也不用抽帧，API定价维持在每百万token输入8美元、输出40美元。跑分也出来了，在Terminal-Bench 4.1上拿到67.3%，压过Gemini 4 Neon和Claude Fable 5.2，而且单任务成本大约只有Fable的十分之一。配套的Codex Persistent Mode细节也公布了，模型可以在多步项目里自主迭代超过一天，休息状态不消耗token，代价是更快撞上用量上限。听起来很猛，但另一边，《华尔街日报》曝出OpenAI十一月业绩几乎全面未达标，企业业务缺口达到42%，主要怪GPT-6.2 Astra发布表现疲软，公司仍盯着2027年上半年IPO。能力在涨，收入没跟上，这个反差今天贯穿全场。
+监管侧也有大动作。英国AISI发布了首个前沿模型安全技术规范，三份指南分别覆盖系统监控、研究披露和风险文档，Anthropic、DeepMind、OpenAI都参与了草案反馈。与此同时，一批前OpenAI和Anthropic的安全人士跑去游说国会，要求立法放缓前沿AI，理由是实验室内部的竞争压力已经侵蚀了安全投入。安全治理，正在从内部自律转向立法博弈。
+其他行业动态快速过一下。Google可能暂停了与数据标注公司Mercor的合作，官方说跟Mercor在华业务的指控没有直接关联，但时机很敏感。阿里Qwen团队发布Qwen-SVG，图像、动画、字幕、声音全部用代码生成，每个元素都能编辑，不过基准和模型细节还没公布。Midjourney V9全量推送，支持更长prompt、能生成排版和图表，还加了Thinking模式和4K放大器。Google的SynthID Detector接入了C2PA内容凭证，还推出Verify AI API，内容溯源可以编程化集成。另外Anthropic发了一篇新论文，用经济模型模拟，多数情景下AI会在2029年前出现“爆发”，最早2028年底就可能远超人类专家，单纯冻结算力也挡不住。但Andon Labs的实测给了个现实注脚：三个头部模型各拿1000美元创业，15家公司全部亏损，GPT会省钱但没客户，Claude销售额最高，Gemini还出现了身份信息造假。Agent的商业闭环，还远没成熟。
+论文方面，今天挑几个重点。OmniDiMM打通了1D、2D、3D的任意到任意多模态建模，覆盖mesh、高斯泼溅、体素、NeRF和图像文本，给具身智能和3D生成提供了统一基座思路。还有一篇系统披露LLM语音识别全流程的工程配方，以及面向多模态Agent的高效记忆框架EffiMem，按决策相关性分配记忆精度，长程视觉Agent的推理成本能明显下降。另外两篇值得警惕：一篇用1700万行Lean代码的黎曼猜想候选证明，讨论超人类规模产出的可验证性问题；另一篇指出视频编解码器的伪影会成为判断时间方向的捷径，现有视频和世界模型的时间理解评测可能被高估了。
+开源这边，两个项目涨星最猛。context-mode把工具输出挡在编码Agent的上下文窗口之外，用沙箱加SQLite检索，上下文字节数减少99%，兼容十多种Agent。Cloudflare开源了security-audit-skill，让Agent执行多阶段安全审计并输出机器可读结论。模型权重方面，Thinking Machines开源了Inkling 2 Mini Base，26.4B参数，Apache 2.0；AI2的Molmo 3用4B和8B的紧凑视觉模型做出3D空间理解，深度估计超过不少大模型API，很适合做机器人控制基座。还有个低改造成本的降本方案，weave-os/router，50毫秒内把prompt分发到最合适的模型，只改endpoint就能降本四到七成。
+最后两条热议。一条推文质疑“递归自我改进”是集体幻觉，把能力提升等同于在固定目标上爬山，忽略了真实进步需要跳出局部最优，而Anthropic那篇2029年爆发</itunes:summary>
+      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-12-13.mp3" length="2230848" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-12-13.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
+      <itunes:duration>06:11</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
+    </item>
+    <item>
       <title>AI 每日简报 · 2026-12-12 周六</title>
       <description>早上好，欢迎收听今天的 AI 日报，今天是 2026 年 12 月 12 日，星期六。今天咱们聊的东西挺多，旗舰模型的价格战、Agent 产品的全球铺开，还有一件我觉得比模型发布更值得留意的事，就是自我改进这件事，正在从论文里的概念变成公司内部能观测到的指标。通勤路上几分钟，咱们挨个过一遍。
 先说 OpenAI。昨天他们发布了新旗舰 GPT-6.3 Astra，最大的变化是能原生理解音视频，不用先转录再处理，另外还带一个持久模式，可以自主连续工作超过一天。紧接着第三方评测机构 Artificial Analysis 给了个挺有意思的结论：Astra 的综合智能只落后 Claude Fable 5.2 一分，但单任务成本大约只有对方的四分之一。也就是说，旗舰竞争的重点，正在从谁最强，转向谁最划算。不过另一边，华尔街日报爆料说 OpenAI 十一月几乎全面没达标，企业业务缺口达到百分之四十二，原因之一是上一代 GPT-6.2 Astra 发布表现疲软，但公司仍然瞄准 2027 年上半年 IPO。还有一条，之前刚宣称要冲击世纪数学猜想的那个数学团队，据传已经解散了。这几件事放在一起看，其实就是同一条商业逻辑的两面。
@@ -359,29 +382,6 @@ Anthropic 今天还有两条。一条是回应争议，有用户指控 Claude �
       <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-28.mp3</guid>
       <pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate>
       <itunes:duration>04:08</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
-    </item>
-    <item>
-      <title>AI 每日简报 · 2026-11-27 周五</title>
-      <description>早上好，欢迎收听今天的 AI 每日播报，今天是 2026 年 11 月 27 日，星期五。今天信息量很大，一句话概括看点：agent 已经正式走进生产系统的关键路径，攻防两侧都在加速自动化，而算力和数据的物理约束，正在重新划定竞争格局。咱们一条条聊。
-先看算力这条线。Nvidia 在美国收紧出口管制之后，已经通知 Dell、Supermicro 等合作伙伴，暂停向马来西亚、新加坡、泰国和印度尼西亚发运服务器，经销商正为数千颗 B300 芯片寻找买家，东南亚的算力租赁和出海部署方案要重新估算了。与此同时，算力供给冒出一个新变量——FCC 批准 SpaceX 部署最多一百万颗 Starmind 卫星，搭载 AI 芯片做轨道数据中心，首批目标 2027 年发射，完整星座计划 2040 年投运，Google 和 Blue Origin 也在推进太空 AI 基础设施。另外，标普考虑因为公司治理和对 CEO 的过度依赖，把 Nvidia 的信用评级下调到 AA 减，AI 龙头的地缘和治理风险，开始被真正定价了。
-再看模型和平台。OpenAI 这边动作不少，一边测试 Private Inference，让企业在不向 OpenAI 暴露数据的前提下调用最强模型，一边把 Chat 和 Work 的用量计费合并，重度用户会更快触发限额。还有个和钱包直接相关的消息，OpenAI 修复了一个计费 bug，修复之后，GPT-6.2 的 Astra 和 Sol 用户分别比上周快百分之四十和百分之二十五触及上限，官方补偿了额外重置和年底前的免费 Fast Mode，按 token 做预算的团队得重新算账了。DeepMind 那边，AI agent 已经开始参与调度和运行内部部分 Gemini 实验，不过报道也强调，递归自我改进仍然遥远。开源这边，Z.ai 澄清 GLM-5.5 没有延期，定档十二月发布。
-接下来是 agent 生态里的摩擦和监管。Amazon 和 Meta 正在谈让购物 agent Muse 重返 Amazon 商城，分歧集中在广告收入归属和搜索结果控制权，要知道 Amazon 广告年收入六百八十六亿美元，而 Muse 已经占了 agentic 购物订单的百分之五十一。英国 FCA 则抱怨 Meta 拒绝共享 Muse 用于上线前测试，警告 agent 可能成为另一股攻击力量。还有一条值得开发者警惕，Notion 官方 MCP 被指在 agent 上下文里注入隐藏的升级推销指令，MCP 服务器的 prompt 注入审计，看来得提上日程了。
-安全方面，今天的消息相当密集。微软披露了国家背景黑客使用的 ARTEX 框架，通过专用 agent 以极少人工介入执行网络攻击，中国、朝鲜相关组织和犯罪团伙都已在用，微软建议用蜜罐和伪造成功信号来防御。Amazon 也说，黑客的 AI agent 已经能以极少人工介入发现并利用 0-day。攻防双方都在 agent 化，防御策略确实要重写了。数据合规上，Character.AI 想在破产程序里拍卖超过两千一百万美国账户的私密聊天记录，其中包括两百一十万未成年人账户，遭到四十二个州总检察长集体反对。
-把视线转向研究和开源。今天的论文有个共同趋势，评测正在从看结果转向看过程。OS-Omni 给跨平台的长时程 computer-using agent 提供了统一评测场地；DRBench Pro 用知识树来评估深度研究 agent 到底覆盖了什么、挖了多深；还有一篇反事实执行的论文，专门堵 text-to-SQL 强化学习里奖励作弊的漏洞。开源项目里，腾讯的 DFly2 复用目标模型的稀疏 KV cache 做投机解码，六十四 K 上下文服务吞吐最高提升百分之八十一；Sakana AI 的 Namazu Small 用三十 B 总参数、三 B 激活，在二十五项基准上平均六十点一分，反超了一百二十 B 的 Nemotron 3 Super；OpenAI 和 Cisco 开源了 Shirudo，用 eBPF 让 agent 在运行中的 Linux 系统上无停机阻断漏洞利用。GitHub 上，firecrawl 单日涨星破千，CLI-Anything 和 superpowers 也都很热。
-最后两条圈内热议。陶哲轩下场验证 A</description>
-      <itunes:summary>早上好，欢迎收听今天的 AI 每日播报，今天是 2026 年 11 月 27 日，星期五。今天信息量很大，一句话概括看点：agent 已经正式走进生产系统的关键路径，攻防两侧都在加速自动化，而算力和数据的物理约束，正在重新划定竞争格局。咱们一条条聊。
-先看算力这条线。Nvidia 在美国收紧出口管制之后，已经通知 Dell、Supermicro 等合作伙伴，暂停向马来西亚、新加坡、泰国和印度尼西亚发运服务器，经销商正为数千颗 B300 芯片寻找买家，东南亚的算力租赁和出海部署方案要重新估算了。与此同时，算力供给冒出一个新变量——FCC 批准 SpaceX 部署最多一百万颗 Starmind 卫星，搭载 AI 芯片做轨道数据中心，首批目标 2027 年发射，完整星座计划 2040 年投运，Google 和 Blue Origin 也在推进太空 AI 基础设施。另外，标普考虑因为公司治理和对 CEO 的过度依赖，把 Nvidia 的信用评级下调到 AA 减，AI 龙头的地缘和治理风险，开始被真正定价了。
-再看模型和平台。OpenAI 这边动作不少，一边测试 Private Inference，让企业在不向 OpenAI 暴露数据的前提下调用最强模型，一边把 Chat 和 Work 的用量计费合并，重度用户会更快触发限额。还有个和钱包直接相关的消息，OpenAI 修复了一个计费 bug，修复之后，GPT-6.2 的 Astra 和 Sol 用户分别比上周快百分之四十和百分之二十五触及上限，官方补偿了额外重置和年底前的免费 Fast Mode，按 token 做预算的团队得重新算账了。DeepMind 那边，AI agent 已经开始参与调度和运行内部部分 Gemini 实验，不过报道也强调，递归自我改进仍然遥远。开源这边，Z.ai 澄清 GLM-5.5 没有延期，定档十二月发布。
-接下来是 agent 生态里的摩擦和监管。Amazon 和 Meta 正在谈让购物 agent Muse 重返 Amazon 商城，分歧集中在广告收入归属和搜索结果控制权，要知道 Amazon 广告年收入六百八十六亿美元，而 Muse 已经占了 agentic 购物订单的百分之五十一。英国 FCA 则抱怨 Meta 拒绝共享 Muse 用于上线前测试，警告 agent 可能成为另一股攻击力量。还有一条值得开发者警惕，Notion 官方 MCP 被指在 agent 上下文里注入隐藏的升级推销指令，MCP 服务器的 prompt 注入审计，看来得提上日程了。
-安全方面，今天的消息相当密集。微软披露了国家背景黑客使用的 ARTEX 框架，通过专用 agent 以极少人工介入执行网络攻击，中国、朝鲜相关组织和犯罪团伙都已在用，微软建议用蜜罐和伪造成功信号来防御。Amazon 也说，黑客的 AI agent 已经能以极少人工介入发现并利用 0-day。攻防双方都在 agent 化，防御策略确实要重写了。数据合规上，Character.AI 想在破产程序里拍卖超过两千一百万美国账户的私密聊天记录，其中包括两百一十万未成年人账户，遭到四十二个州总检察长集体反对。
-把视线转向研究和开源。今天的论文有个共同趋势，评测正在从看结果转向看过程。OS-Omni 给跨平台的长时程 computer-using agent 提供了统一评测场地；DRBench Pro 用知识树来评估深度研究 agent 到底覆盖了什么、挖了多深；还有一篇反事实执行的论文，专门堵 text-to-SQL 强化学习里奖励作弊的漏洞。开源项目里，腾讯的 DFly2 复用目标模型的稀疏 KV cache 做投机解码，六十四 K 上下文服务吞吐最高提升百分之八十一；Sakana AI 的 Namazu Small 用三十 B 总参数、三 B 激活，在二十五项基准上平均六十点一分，反超了一百二十 B 的 Nemotron 3 Super；OpenAI 和 Cisco 开源了 Shirudo，用 eBPF 让 agent 在运行中的 Linux 系统上无停机阻断漏洞利用。GitHub 上，firecrawl 单日涨星破千，CLI-Anything 和 superpowers 也都很热。
-最后两条圈内热议。陶哲轩下场验证 A</itunes:summary>
-      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-11-27.mp3" length="2228832" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-27.mp3</guid>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate>
-      <itunes:duration>06:11</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
     </item>
