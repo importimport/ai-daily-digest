@@ -1,0 +1,1510 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Daily Digest · 2026-12-14</title>
+  <meta name="description" content="AI领域2026-12-14每日简报，涵盖行业新闻、重要论文与开源项目。">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
+      } catch (e) {}
+      try {
+        var lng = localStorage.getItem('lang');
+        if (!lng) lng = (navigator.language || 'zh').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en';
+        document.documentElement.setAttribute('data-lang', lng);
+        if (lng === 'en') document.documentElement.setAttribute('lang', 'en');
+      } catch (e) { document.documentElement.setAttribute('data-lang', 'zh'); }
+    })();
+  </script>
+  <style>
+:root {
+  color-scheme: dark;
+  --bg: #0d1117;
+  --text: #e6edf3;
+  --text-muted: #8b949e;
+  --text-soft: #c9d1d9;
+  --card: #161b22;
+  --border: #21262d;
+  --border-strong: #30363d;
+  --header-bg: rgba(13,17,23,0.95);
+  --hover: #1c2230;
+}
+html[data-theme="light"] {
+  color-scheme: light;
+  --bg: #ffffff;
+  --text: #1f2328;
+  --text-muted: #656d76;
+  --text-soft: #3d444d;
+  --card: #f6f8fa;
+  --border: #d8dee4;
+  --border-strong: #d0d7de;
+  --header-bg: rgba(255,255,255,0.92);
+  --hover: #eaeef2;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.7;
+  transition: background .2s, color .2s;
+}
+
+a { color: #58a6ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ── Reading progress bar ── */
+#progressBar {
+  position: fixed;
+  top: 0; left: 0;
+  height: 3px;
+  width: 0;
+  background: linear-gradient(90deg, #58a6ff, #bc8cff);
+  z-index: 200;
+  transition: width .1s linear;
+}
+
+/* ── Header ── */
+.site-header {
+  border-bottom: 1px solid var(--border);
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  background: var(--header-bg);
+  backdrop-filter: blur(8px);
+  z-index: 100;
+}
+.site-header .logo {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+.site-header .logo a { color: inherit; }
+.site-header .logo a:hover { text-decoration: none; }
+.site-header .logo span { color: #58a6ff; }
+
+.header-tools {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* ── Search ── */
+.search-box { position: relative; }
+.search-box input {
+  width: 220px;
+  max-width: 50vw;
+  background: var(--card);
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  color: var(--text);
+  font-size: 13px;
+  padding: 7px 12px;
+  outline: none;
+  transition: border-color .15s, width .15s;
+}
+.search-box input:focus { border-color: #58a6ff; width: 280px; }
+.search-results {
+  display: none;
+  position: absolute;
+  top: 110%;
+  right: 0;
+  width: 360px;
+  max-width: 80vw;
+  max-height: 420px;
+  overflow-y: auto;
+  background: var(--card);
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+  box-shadow: 0 12px 40px rgba(0,0,0,.5);
+  z-index: 150;
+}
+.search-results.active { display: block; }
+.sr-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+  color: inherit;
+}
+.sr-item:last-child { border-bottom: none; }
+.sr-item:hover { background: var(--hover); text-decoration: none; }
+.sr-date { font-size: 11px; color: var(--text-muted); }
+.sr-title { font-size: 13px; color: var(--text); line-height: 1.4; }
+.sr-cat { font-size: 11px; color: #58a6ff; }
+.sr-empty, .sr-hint { padding: 14px; font-size: 13px; color: var(--text-muted); text-align: center; }
+
+/* ── Date picker ── */
+.date-picker {
+  background: var(--card);
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  color: var(--text);
+  font-size: 13px;
+  padding: 6px 10px;
+  outline: none;
+  cursor: pointer;
+}
+.date-picker:focus { border-color: #58a6ff; }
+
+.site-header nav { display: flex; gap: 8px; }
+.site-header nav a {
+  font-size: 13px;
+  color: var(--text-muted);
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background .15s;
+  white-space: nowrap;
+}
+.site-header nav a:hover { background: var(--border); color: var(--text); text-decoration: none; }
+
+/* ── Theme / language toggle ── */
+.theme-toggle, .lang-toggle {
+  background: var(--card);
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  color: var(--text);
+  font-size: 15px;
+  height: 34px;
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color .15s, background .15s;
+}
+.theme-toggle { width: 34px; }
+.lang-toggle { padding: 0 12px; font-size: 13px; font-weight: 600; min-width: 42px; }
+.theme-toggle:hover, .lang-toggle:hover { border-color: #58a6ff; }
+
+/* ── Language content toggle ── */
+html[data-lang="en"] [data-lang-content="zh"] { display: none; }
+html[data-lang="zh"] [data-lang-content="en"] { display: none; }
+
+/* ── Hot words / trends ── */
+.trends {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 22px 24px;
+  margin: 8px 0 8px;
+}
+.trends .trends-head {
+  display: flex; align-items: baseline; gap: 10px;
+  margin-bottom: 16px;
+}
+.trends .trends-head h2 { font-size: 15px; font-weight: 700; color: var(--text); }
+.trends .trends-head .sub { font-size: 12px; color: var(--text-muted); }
+.trend-tags { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.trend-tag {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--bg);
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  padding: 5px 14px;
+  color: var(--text);
+  cursor: pointer;
+  transition: border-color .15s, transform .15s, color .15s;
+  user-select: none;
+}
+.trend-tag:hover { border-color: #58a6ff; color: #58a6ff; transform: translateY(-1px); }
+.trend-tag .cnt {
+  font-size: 11px; color: #fff;
+  background: linear-gradient(135deg, #1f6feb, #bc8cff);
+  border-radius: 999px; padding: 1px 7px;
+}
+.trend-tag.s1 { font-size: 13px; }
+.trend-tag.s2 { font-size: 14px; }
+.trend-tag.s3 { font-size: 16px; font-weight: 600; }
+
+/* ── Audio player (voice broadcast) ── */
+.audio-player {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  background: linear-gradient(135deg, rgba(31,111,235,.12), rgba(188,140,255,.08));
+  border: 1px solid rgba(88,166,255,.25);
+  border-radius: 14px;
+  padding: 16px 20px;
+  margin: 0 0 28px;
+}
+.audio-player .ap-label {
+  font-size: 14px; font-weight: 600; color: #58a6ff;
+  display: flex; align-items: center; gap: 6px; white-space: nowrap;
+}
+.audio-player .ap-sub { font-size: 12px; color: var(--text-muted); }
+.audio-player audio { flex: 1; min-width: 220px; height: 38px; }
+.audio-player .ap-text { display: flex; flex-direction: column; gap: 2px; }
+
+/* Subscribe-to-podcast button */
+.podcast-cta {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--card);
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  color: var(--text);
+  font-size: 13px;
+  padding: 8px 18px;
+  cursor: pointer;
+  transition: border-color .15s, transform .15s;
+}
+.podcast-cta:hover { border-color: #58a6ff; transform: translateY(-1px); text-decoration: none; }
+.podcast-cta.primary {
+  background: linear-gradient(135deg, #1f6feb, #bc8cff);
+  border-color: transparent; color: #fff; font-weight: 600;
+  font-size: 14px; padding: 11px 24px;
+}
+.podcast-cta.primary:hover { border-color: transparent; filter: brightness(1.08); }
+.podcast-cta-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.podcast-hint {
+  margin-top: 14px; font-size: 12px; color: var(--text-muted);
+  word-break: break-all;
+}
+.podcast-hint code {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 6px; padding: 2px 6px; color: var(--text-soft);
+}
+.audio-badge { font-size: 13px; margin-left: 6px; }
+
+/* ── Speak (TTS) button ── */
+.speak-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  margin-top: 16px;
+  background: var(--bg);
+  border: 1px solid rgba(88,166,255,.35);
+  border-radius: 999px;
+  color: #58a6ff;
+  font-size: 13px;
+  padding: 6px 14px;
+  cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+.speak-btn:hover { background: rgba(88,166,255,.1); }
+.speak-btn.playing { border-color: #f85149; color: #f85149; }
+
+/* ── Layout ── */
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 40px 24px 80px;
+}
+
+/* ── Hero ── */
+.hero {
+  text-align: center;
+  padding: 56px 0 32px;
+}
+.hero h1 {
+  font-size: 40px;
+  font-weight: 800;
+  background: linear-gradient(135deg, #58a6ff, #bc8cff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 12px;
+}
+.hero p { color: var(--text-muted); font-size: 16px; }
+.hero .stats {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  margin-top: 24px;
+}
+.hero .stat .num { font-size: 24px; font-weight: 700; color: var(--text); }
+.hero .stat .lbl { font-size: 12px; color: var(--text-muted); }
+
+/* ── Section heading ── */
+.section-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  margin: 48px 0 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ── Date grid (archive) ── */
+.date-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 14px;
+}
+.date-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px;
+  transition: border-color .2s, transform .2s;
+  display: block;
+  color: inherit;
+}
+.date-card:hover {
+  border-color: #58a6ff;
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+.date-card .date-label { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 4px; }
+.date-card .weekday { font-size: 12px; color: var(--text-muted); }
+.date-card .latest-badge {
+  display: inline-block;
+  font-size: 11px;
+  background: #1f6feb;
+  color: #fff;
+  padding: 2px 8px;
+  border-radius: 999px;
+  margin-top: 10px;
+}
+
+/* ── Day hero ── */
+.day-hero { margin-bottom: 24px; }
+.day-hero .date-str {
+  font-size: 13px; color: var(--text-muted);
+  text-transform: uppercase; letter-spacing: .06em; margin-bottom: 6px;
+}
+.day-hero h1 { font-size: 28px; font-weight: 700; }
+
+/* ── Filter bar ── */
+.filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+}
+.filter-bar .tab {
+  font-size: 13px;
+  color: var(--text-muted);
+  padding: 5px 14px;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all .15s;
+  user-select: none;
+}
+.filter-bar .tab:hover { color: var(--text); border-color: #58a6ff; }
+.filter-bar .tab.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.filter-bar .star-toggle {
+  margin-left: auto;
+  font-size: 13px;
+  color: #e3b341;
+  padding: 5px 14px;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all .15s;
+  user-select: none;
+}
+.filter-bar .star-toggle:hover { border-color: #e3b341; }
+.filter-bar .star-toggle.active { background: rgba(227,179,65,.15); border-color: #e3b341; }
+
+/* ── Category section ── */
+.category { margin-bottom: 40px; }
+.category-header { display: flex; align-items: center; gap: 10px; margin-bottom: 20px; }
+.category-header h2 { font-size: 18px; font-weight: 700; }
+.cat-line { flex: 1; height: 1px; background: var(--border); }
+
+/* ── Item card ── */
+.item-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px 24px;
+  margin-bottom: 14px;
+  transition: border-color .2s;
+}
+.item-card:hover { border-color: var(--border-strong); }
+.item-title { font-size: 15px; font-weight: 600; color: var(--text); line-height: 1.5; margin-bottom: 8px; }
+.item-desc { font-size: 14px; color: var(--text-muted); margin-bottom: 14px; line-height: 1.6; }
+.item-meta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.stars { font-size: 13px; color: #e3b341; letter-spacing: 1px; }
+.item-value {
+  font-size: 13px; color: #7ee787;
+  background: rgba(46,160,67,.1); padding: 2px 10px; border-radius: 999px;
+}
+.item-sources { font-size: 13px; color: var(--text-muted); margin-left: auto; }
+.item-sources a { color: #58a6ff; margin-left: 6px; }
+.item-sources a:first-child { margin-left: 0; }
+
+/* ── Observation box ── */
+.observation {
+  background: linear-gradient(135deg, rgba(31,111,235,.12), rgba(188,140,255,.08));
+  border: 1px solid rgba(88,166,255,.2);
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 40px;
+}
+.observation h2 { font-size: 16px; font-weight: 700; color: #58a6ff; margin-bottom: 12px; }
+.observation p { font-size: 14px; color: var(--text-soft); line-height: 1.8; }
+
+.empty-filter { display: none; color: var(--text-muted); font-size: 14px; text-align: center; padding: 32px; }
+
+/* ── Day nav ── */
+.day-nav {
+  display: flex; justify-content: space-between;
+  margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border);
+}
+.nav-btn {
+  font-size: 14px; color: #58a6ff;
+  padding: 8px 16px; border: 1px solid var(--border); border-radius: 8px;
+  transition: background .15s;
+}
+.nav-btn:hover { background: var(--card); text-decoration: none; }
+
+/* ── Back to top ── */
+#backToTop {
+  position: fixed;
+  right: 24px; bottom: 24px;
+  width: 42px; height: 42px;
+  border-radius: 50%;
+  background: #1f6feb;
+  color: #fff;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s, transform .2s;
+  box-shadow: 0 6px 20px rgba(0,0,0,.4);
+  z-index: 120;
+}
+#backToTop.visible { opacity: 1; pointer-events: auto; }
+#backToTop:hover { transform: translateY(-2px); }
+
+/* ── Footer ── */
+.site-footer {
+  text-align: center; padding: 24px;
+  color: #484f58; font-size: 13px; border-top: 1px solid var(--border);
+}
+
+/* ── Responsive ── */
+@media (max-width: 680px) {
+  .hero h1 { font-size: 28px; }
+  .item-meta { flex-direction: column; align-items: flex-start; }
+  .item-sources { margin-left: 0; }
+  .site-header .logo { font-size: 15px; }
+  .search-box input { width: 150px; }
+  .search-box input:focus { width: 180px; }
+  .filter-bar .star-toggle { margin-left: 0; }
+}
+</style>
+</head>
+<body>
+  
+<div id="progressBar"></div>
+<header class="site-header">
+  <div class="logo"><a href="../index.html">⚡ AI <span>Daily</span> Digest</a></div>
+  <div class="header-tools">
+    <div class="search-box">
+      <input id="searchInput" type="text" placeholder="搜索全部日报…" autocomplete="off">
+      <div id="searchResults" class="search-results"></div>
+    </div>
+    <input id="datePicker" type="date" class="date-picker" aria-label="选择日期">
+    <button id="langToggle" class="lang-toggle" aria-label="切换语言 / Switch language">EN</button>
+    <button id="themeToggle" class="theme-toggle" aria-label="切换主题" title="切换浅色/深色">🌙</button>
+    <nav>
+      <a href="../index.html"><span data-lang-content="zh">归档</span><span data-lang-content="en">Archive</span></a>
+      <a href="https://github.com/importimport/ai-daily-digest" target="_blank">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+  
+    <div class="container">
+      <div class="day-hero">
+        <div class="date-str"><span data-lang-content="zh">周一 · 2026-12-14</span><span data-lang-content="en">Monday · 2026-12-14</span></div>
+        <h1><span data-lang-content="zh">AI 每日简报</span><span data-lang-content="en">AI Daily Digest</span></h1>
+      </div>
+      
+    <div class="audio-player">
+      <div class="ap-text">
+        <span class="ap-label">🎧 <span data-lang-content="zh">语音播报</span><span data-lang-content="en">Listen</span></span>
+        <span class="ap-sub"><span data-lang-content="zh">通勤路上用耳朵看简报</span><span data-lang-content="en">Catch the digest on your commute</span></span>
+      </div>
+      <audio controls preload="none" src="../audio/2026-12-14.mp3" data-date="2026-12-14"></audio>
+    </div>
+      <div data-lang-content="zh">
+    <div class="digest-scope">
+      
+    <div class="filter-bar">
+      <span class="tab active" data-cat="all">全部</span><span class="tab" data-cat="news">新闻</span><span class="tab" data-cat="paper">论文</span><span class="tab" data-cat="project">项目</span><span class="tab" data-cat="buzz">热议</span>
+      <span class="star-toggle">★ 只看重点 (4+)</span>
+    </div>
+      
+        <div class="category" data-cat="news">
+          <div class="category-header">
+            <h2>📰 行业新闻</h2>
+            <div class="cat-line"></div>
+          </div>
+          
+    <div class="item-card" data-stars="5">
+      <div class="item-title">OpenAI 发布 GPT-6.3 Astra 旗舰模型</div>
+      <div class='item-desc'>OpenAI 推出新一代旗舰模型 GPT-6.3 Astra，首次原生支持音频与视频理解，API 价格维持 $8/$40 不变，Terminal-Bench 4.1 得分 67.3%，并新增 24 小时持续推理模式。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">原生多模态+长时推理，编码与专业工作流能力显著提升</span>
+        <div class="item-sources"><a href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank">OpenAI</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="4">
+      <div class="item-title">OpenAI 报告 11 月营收大幅不及预期</div>
+      <div class='item-desc'>据报道 OpenAI 11 月多数营收目标未达成，引发对其商业化节奏的担忧。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★☆</span>
+        <span class="item-value">头部实验室变现承压，影响行业估值与算力投入预期</span>
+        <div class="item-sources"><a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/" target="_blank">TechCrunch AI</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">Anthropic 调查近 50 万 Claude 用户：最大诉求是 AI 安全</div>
+      <div class='item-desc'>Anthropic 调研 180 个国家 490,074 名 Claude 与 Claude Code 用户，约 21.5 万人主动提及 AI 依赖问题，62% 表示已察觉过度依赖，最担忧的是丧失独立思考能力。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">用户侧安全与依赖焦虑成为产品设计新维度</span>
+        <div class="item-sources"><a href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/" target="_blank">TechCrunch AI</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">前 OpenAI/Anthropic 安全人士转向立法者施压</div>
+      <div class='item-desc'>前 OpenAI 与 Anthropic 安全员工推动立法放缓前沿 AI 发展，称实验室内部竞争压力已削弱安全努力。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">安全监管从内部自律转向外部立法博弈</span>
+        <div class="item-sources"><a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" target="_blank">TechCrunch AI</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">英国 AI 安全研究所发布首份前沿模型技术指南</div>
+      <div class='item-desc'>UK AI Security Institute 发布三份技术指南，规定前沿开发者应如何监控系统、报告研究与记录风险；Anthropic、Google DeepMind、OpenAI 参与了草案反馈。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">前沿模型合规有了可参照的操作框架</span>
+        <div class="item-sources"><a href="https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/" target="_blank">The Decoder</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="4">
+      <div class="item-title">Google 更新 SynthID Detector，支持 C2PA 内容凭证</div>
+      <div class='item-desc'>SynthID Detector 现可识别 C2PA Content Credentials，并推出 Verify AI API，扩大 AI 生成/编辑媒体的检测覆盖。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★☆</span>
+        <span class="item-value">AI 内容溯源与检测能力向标准化凭证靠拢</span>
+        <div class="item-sources"><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/" target="_blank">Google AI Blog</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">Google Nano Banana 3 强化图像精确编辑</div>
+      <div class='item-desc'>Google 最新图像模型支持调整光照、分离图层与精确编辑文字，被 Wired 称为“AI 编辑时代正式到来”。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">图像编辑可控性大幅提升，合成内容更难辨别</span>
+        <div class="item-sources"><a href="https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/" target="_blank">Wired AI</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">Google DeepMind 发布 AlphaFold Kinome</div>
+      <div class='item-desc'>基于 AlphaFold 3 的模型用于预测丝氨酸/苏氨酸激酶对蛋白位点的磷酸化排序，在 AlphaFold Database 中提供 6 个物种共 1.547 亿条预测。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">细胞信号通路研究获得大规模可查询结构预测</span>
+        <div class="item-sources"><a href="https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/" target="_blank">MarkTechPost</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="4">
+      <div class="item-title">微软 Azure 故障影响云存储并导致航班取消</div>
+      <div class='item-desc'>Azure 云存储服务中断波及下游业务，出现航班取消。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★☆</span>
+        <span class="item-value">云依赖单点风险再次显现，AI 服务连续性受影响</span>
+        <div class="item-sources"><a href="https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a" target="_blank">WSJ</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="4">
+      <div class="item-title">AI 安全公司披露针对 AI Agent 的活跃恶意攻击活动 “AI Hulud”</div>
+      <div class='item-desc'>Air Security 报告一场正在传播的恶意活动，专门针对 AI Agent 发起攻击。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★☆</span>
+        <span class="item-value">Agent 安全威胁从理论走向实战，需立即排查防护</span>
+        <div class="item-sources"><a href="https://www.air.security/blog-posts/ai-hulud" target="_blank">Air Security</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="4">
+      <div class="item-title">Elizabeth Warren 拟以银行业委员会主席身份强化 AI 问责</div>
+      <div class='item-desc'>参议员 Warren 表示将推动 AI 企业与高管承担民事及刑事责任，不排除入狱追责。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★☆</span>
+        <span class="item-value">美国立法层面对 AI 责任的强硬信号</span>
+        <div class="item-sources"><a href="https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang" target="_blank">The Verge AI</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="4">
+      <div class="item-title">研究：OpenAI、Google、Anthropic 依赖同一小批数据供应商</div>
+      <div class='item-desc'>arXiv 研究分析 1,950 条供应关系，发现 Scale AI 等少数供应商同时服务多家竞对，供应网络沿国别分化为中美两个集群。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★☆</span>
+        <span class="item-value">训练数据供应链集中度构成系统性风险</span>
+        <div class="item-sources"><a href="https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/" target="_blank">The Decoder</a></div>
+      </div>
+    </div>
+        </div>
+        <div class="category" data-cat="paper">
+          <div class="category-header">
+            <h2>📄 重要论文</h2>
+            <div class="cat-line"></div>
+          </div>
+          
+    <div class="item-card" data-stars="5">
+      <div class="item-title">OpenAI 发布 12 篇数学手稿，含约 150 页扩展黎曼猜想证明</div>
+      <div class='item-desc'>OpenAI 公布包括扩展黎曼猜想证明在内的 12 篇数学手稿；数学家 Abhishek Saha 称其读起来像“超人类 AI 制造的迷幻梦境”，MIT 的 Andrew Sutherland 报告证明通过了 Lean 验证。另有报道称 OpenAI 内部模型用 21 页证明 π 与 e 代数独立。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">AI 数学发现进入可形式化验证阶段</span>
+        <div class="item-sources"><a href="https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/" target="_blank">The Decoder</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">Nvidia Research 推出 Nanolize：AI Agent 重写精简代码库</div>
+      <div class='item-desc'>Nanolize 用 AI Agent 从零重建开源项目，平均减少 45%-59% 代码且保留完整功能；写代码与设计测试的 Agent 通过防火墙隔离以防作弊，代码已开源于 GitHub。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">Agent 驱动的代码重构有了可复现的工程范式</span>
+        <div class="item-sources"><a href="https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/" target="_blank">The Decoder</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">Qwen-Image-2.1：通用、快速、强力的开源图像生成基础模型</div>
+      <div class='item-desc'>统一文生图、单图与多图编辑的开放基础模型，力图填补开源社区在通用图像生成上的空白。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">开源图像生成迎来通用型基座模型</span>
+        <div class="item-sources"><a href="https://huggingface.co/papers/2612.18943" target="_blank">HuggingFace Papers</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">LingSante-3.1-flash：560B MoE 医疗推理模型</div>
+      <div class='item-desc'>开放权重 MoE 模型，总参数 560B、每 token 激活 25B，面向医疗推理与专业判断，同时保留通用能力。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">医疗垂直领域出现超大规模开放权重模型</span>
+        <div class="item-sources"><a href="https://huggingface.co/papers/2612.16318" target="_blank">HuggingFace Papers</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">Loxi-Edit：实时参考图引导的角色替换</div>
+      <div class='item-desc'>1.3B 四步自回归扩散模型，用单张参考图将直播视频中的表演者替换为目标角色，保持动作与场景，在严格延迟约束下实现实时吞吐。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">实时视频角色替换的延迟与一致性难题取得突破</span>
+        <div class="item-sources"><a href="https://huggingface.co/papers/2612.12697" target="_blank">HuggingFace Papers</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">RSI-Compass：评估自主研究与递归自我改进的框架</div>
+      <div class='item-desc'>针对 AI 系统能否从自身研究经验中学习并加速自我改进这一核心开放问题，提出可扩展评估框架，填补现有评测盲区。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">递归自我改进从猜想走向可测量科学</span>
+        <div class="item-sources"><a href="https://huggingface.co/papers/2612.18769" target="_blank">HuggingFace Papers</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="4">
+      <div class="item-title">Stanford 研究：用管理学理论设计 AI Agent 团队</div>
+      <div class='item-desc'>将数十年组织管理研究应用于 Agent 系统设计，早期测试中该方案解决 78% 的难题，而独立工作的 Agent 仅 35%，但运行成本约为四 Agent 团队的三倍。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★☆</span>
+        <span class="item-value">多 Agent 协作设计可借鉴组织行为学，但成本需权衡</span>
+        <div class="item-sources"><a href="https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/" target="_blank">The Decoder</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">X-Live：实时语音 Agent 的并发说与做</div>
+      <div class='item-desc'>全双工语音 Agent 系统，解决前端模型在同一生成流中同时说话与执行任务导致相互干扰的问题。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">实时语音 Agent 的对话与任务执行可真正并行</span>
+        <div class="item-sources"><a href="https://huggingface.co/papers/2612.14829" target="_blank">HuggingFace Papers</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">VistaSpec：防止长程多模态 Agent 投机解码退化</div>
+      <div class='item-desc'>分析发现现有 draft 模型在长程多模态交互中因 drafter 缓存未剪枝、旋转位置间隙与历史图像偏移导致加速效果持续衰减，并提出修复方案。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">多模态 Agent 推理加速的长程退化问题被定位并解决</span>
+        <div class="item-sources"><a href="https://huggingface.co/papers/2612.14598" target="_blank">HuggingFace Papers</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">LatentCommBench：多 Agent LLM 系统隐空间通信基准</div>
+      <div class='item-desc'>系统评估 Agent 间交换隐状态或 KV 缓存相对于单模型推理与文本通信的真实优势，提供统一成本核算与因果归因。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">隐空间通信的收益首次被严格量化与归因</span>
+        <div class="item-sources"><a href="https://huggingface.co/papers/2612.03355" target="_blank">HuggingFace Papers</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">Can We Linearize Transformers without Training?</div>
+      <div class='item-desc'>分析随机特征近似注意力图能否在不微调预训练参数的前提下实现免训练线性化，并指出既有方法难以保持预训练模型表现的原因。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">免训练注意力线性化可行性获得系统性分析</span>
+        <div class="item-sources"><a href="https://huggingface.co/papers/2612.18631" target="_blank">HuggingFace Papers</a></div>
+      </div>
+    </div>
+        </div>
+        <div class="category" data-cat="project">
+          <div class="category-header">
+            <h2>🔧 开源项目</h2>
+            <div class="cat-line"></div>
+          </div>
+          
+    <div class="item-card" data-stars="5">
+      <div class="item-title">mksglu/context-mode（今日 +1,059 star）</div>
+      <div class='item-desc'>免费本地插件，将工具输出移出编码 Agent 的上下文窗口，基于沙箱与 SQLite FTS5 搜索，上下文字节数减少 99%，支持 Claude Code、Codex、Gemini CLI 等十余种 Agent，零遥测。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">直接缓解编码 Agent 上下文膨胀与成本问题</span>
+        <div class="item-sources"><a href="https://github.com/mksglu/context-mode" target="_blank">GitHub Trending</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">DietrichGebert/ponytail（今日 +1,316 star）</div>
+      <div class='item-desc'>让 AI Agent 像“最懒的资深工程师”一样思考——最好的代码是从未写过的代码。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">用极简主义约束 Agent 过度生成代码的倾向</span>
+        <div class="item-sources"><a href="https://github.com/DietrichGebert/ponytail" target="_blank">GitHub Trending</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">cloudflare/security-audit-skill（今日 +820 star）</div>
+      <div class='item-desc'>Cloudflare 开源的编码 Agent 技能，执行多阶段安全审计，输出经独立验证、机器可读的发现。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">Agent 安全审计流程标准化、结果可自动消费</span>
+        <div class="item-sources"><a href="https://github.com/cloudflare/security-audit-skill" target="_blank">GitHub Trending</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">NousResearch/hermes-agent（今日 +576 star）</div>
+      <div class='item-desc'>Nous Research 开源的 Agent 框架，“与你共同成长的 Agent”。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">主流研究机构开源 Agent 框架，生态值得跟踪</span>
+        <div class="item-sources"><a href="https://github.com/NousResearch/hermes-agent" target="_blank">GitHub Trending</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">AlexsJones/llmfit（今日 +202 star）</div>
+      <div class='item-desc'>一条命令在数百个模型与提供商中找出可在你硬件上运行的模型。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">本地部署选型效率大幅提升</span>
+        <div class="item-sources"><a href="https://github.com/AlexsJones/llmfit" target="_blank">GitHub Trending</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">KeygraphHQ/shannon（今日 +83 star）</div>
+      <div class='item-desc'>面向 Web 应用与 API 的 AI 渗透测试工具，分析源码、识别攻击向量并执行真实利用以在投产前证明漏洞。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">AI 驱动的自动化渗透测试可落地验证漏洞</span>
+        <div class="item-sources"><a href="https://github.com/KeygraphHQ/shannon" target="_blank">GitHub Trending</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="4">
+      <div class="item-title">Deterministic BitTorrent Infohashes for Open-Weight Models（HN 300 分）</div>
+      <div class='item-desc'>为开放权重模型定义确定性的 BitTorrent infohash 打包规范，便于模型分发与校验。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★☆</span>
+        <span class="item-value">开放权重模型分发与完整性校验标准化</span>
+        <div class="item-sources"><a href="https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md" target="_blank">GitHub</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="4">
+      <div class="item-title">Aleph Alpha 发布 Bienenelfe-Mini：11.9B MoE，0.65B 激活参数</div>
+      <div class='item-desc'>英德双语 MoE 模型，单 GPU 可运行，Apache 2.0 许可，并提供每个训练阶段的开放 checkpoint。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★☆</span>
+        <span class="item-value">单卡可跑的双语 MoE，训练过程完全开放</span>
+        <div class="item-sources"><a href="https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/" target="_blank">MarkTechPost</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="4">
+      <div class="item-title">Cloudflare 发布 Clef 2 开放权重决策模型</div>
+      <div class='item-desc'>基于 Qwen4 MoE 骨干的 Apache 2.0 决策模型，可读文本、JSON 与最多 32 张图像，返回概率而非文本，输入价格 $0.24/百万 token。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★☆</span>
+        <span class="item-value">分类/决策类任务可用概率输出模型替代生成模型</span>
+        <div class="item-sources"><a href="https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/" target="_blank">MarkTechPost</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="4">
+      <div class="item-title">Molmo 3：紧凑视觉模型的开放 3D 空间理解</div>
+      <div class='item-desc'>Allen Institute for AI 发布 Molmo 3，可估计距离、判断表面朝向并检测 3D 物体；4B 与 8B 版本在深度估计上超过 Gemini 4 Argon、GPT-6 Astra 等更大 API 模型，作为机器人控制器底座也有明显优势。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★☆</span>
+        <span class="item-value">小参数开放模型在 3D 空间理解上超越闭源大模型</span>
+        <div class="item-sources"><a href="https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/" target="_blank">The Decoder</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="4">
+      <div class="item-title">Zyphra 发布 ZAYA1.5-8B-Diffusion</div>
+      <div class='item-desc'>Apache 2.0 的 MoE 扩散语言模型，总参数 8.8B、激活 1.3B，单次前向完成草稿与验证，解码最高加速 2.1 倍。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★☆</span>
+        <span class="item-value">扩散语言模型的自投机解码带来实际加速</span>
+        <div class="item-sources"><a href="https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/" target="_blank">MarkTechPost</a></div>
+      </div>
+    </div>
+        </div>
+        <div class="category" data-cat="buzz">
+          <div class="category-header">
+            <h2>🐦 AI 圈热议</h2>
+            <div class="cat-line"></div>
+          </div>
+          
+    <div class="item-card" data-stars="4">
+      <div class="item-title">AI 生成内容规模：每 15 天产出相当于整个公开互联网的文本</div>
+      <div class='item-desc'>sid.ai 研究称 LLM 输出量已达到“每 15 天相当于一个公开互联网”的量级，在 Hacker News 引发 409 分、259 条评论的激烈讨论；同期另一则 HN 热帖（501 分、605 评论）指出年轻观众正在快速对 AI 生成内容失去兴趣。两条线索共同指向：AI 内容供给爆炸与受众注意力饱和的矛盾正在成为核心议题。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★☆</span>
+        <span class="item-value">内容泛滥与受众疲劳将重塑产品与分发策略</span>
+        <div class="item-sources"><a href="https://www.sid.ai/research/llm-output-vs-human-text" target="_blank">Hacker News</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">Simon Willison：GPT-6.3 Astra 在视频生成与 3D 建模上“是个猛兽”</div>
+      <div class='item-desc'>模型全面开放约 48 小时后，Simon Willison 分享实测，指出其 2D/3D 动画与建模能力是最令人印象深刻的能力之一；Lenny's Newsletter 也发布实操评测，称用 Codex Persistent Mode 让 70 个子 Agent 一夜删除近 25 万行代码、纯代码生成 Blender 动画，并直言“我讨厌 GPT-6.2，但 GPT-6.3 Astra 改变了我的想法”。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">一线开发者实测确认 Astra 在创意与长程编码上的跃升</span>
+        <div class="item-sources"><a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/" target="_blank">Simon Willison</a></div>
+      </div>
+    </div>
+        </div>
+      <div class="empty-filter">该筛选条件下没有内容。</div>
+      
+        <div class="observation">
+          <h2>💡 今日观察</h2>
+          <p>今天最集中的信号是 GPT-6.3 Astra 的发布及其带来的连锁反应：价格不变、原生音视频、24 小时持续推理，且一线实测迅速确认了它在 3D 建模与长程 Agent 工作流上的跃升，OpenAI 用工程效率而非涨价来争夺市场。与之形成张力的是，同一天 OpenAI 被曝 11 月营收大幅不及预期——能力领先与商业化兑现之间的落差正在拉大。另一条主线是 Agent 安全与治理的同步收紧：AI Hulud 恶意活动实证了 Agent 攻击面，英国 AI 安全研究所发布首份前沿模型指南、Warren 准备以立法追责，而 Anthropic 近 50 万用户的调研显示用户最担心的恰恰是失去独立思考能力。此外，Nanolize 与 Stanford 的 Agent 团队研究共同说明，Agent 的下一步突破更多来自工程约束与组织设计，而非单纯堆模型参数。</p>
+          <button class="speak-btn" data-label="🔊 朗读今日观察" data-stop="⏹ 停止" data-speak-lang="zh-CN" data-text="今天最集中的信号是 GPT-6.3 Astra 的发布及其带来的连锁反应：价格不变、原生音视频、24 小时持续推理，且一线实测迅速确认了它在 3D 建模与长程 Agent 工作流上的跃升，OpenAI 用工程效率而非涨价来争夺市场。与之形成张力的是，同一天 OpenAI 被曝 11 月营收大幅不及预期——能力领先与商业化兑现之间的落差正在拉大。另一条主线是 Agent 安全与治理的同步收紧：AI Hulud 恶意活动实证了 Agent 攻击面，英国 AI 安全研究所发布首份前沿模型指南、Warren 准备以立法追责，而 Anthropic 近 50 万用户的调研显示用户最担心的恰恰是失去独立思考能力。此外，Nanolize 与 Stanford 的 Agent 团队研究共同说明，Agent 的下一步突破更多来自工程约束与组织设计，而非单纯堆模型参数。">🔊 朗读今日观察</button>
+        </div>
+    </div></div><div data-lang-content="en">
+    <div class="digest-scope">
+      
+    <div class="filter-bar">
+      <span class="tab active" data-cat="all">All</span><span class="tab" data-cat="news">News</span><span class="tab" data-cat="paper">Papers</span><span class="tab" data-cat="project">Projects</span>
+      <span class="star-toggle">★ Top picks (4+)</span>
+    </div>
+      
+        <div class="category" data-cat="news">
+          <div class="category-header">
+            <h2>📰 Industry News</h2>
+            <div class="cat-line"></div>
+          </div>
+          
+    <div class="item-card" data-stars="0">
+      <div class="item-title">OpenAI Releases GPT-6.3 Astra Flagship Model</div>
+      <div class='item-desc'>OpenAI launched GPT-6.3 Astra, its new flagship with native audio and video understanding, API pricing unchanged at $8/$40, 67.3% on Terminal-Bench 4.1, and a new 24-hour persistent reasoning mode.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">OpenAI Reportedly Sees Major Revenue Slowdown</div>
+      <div class='item-desc'>OpenAI reportedly missed most of its revenue targets in November, raising concerns about its commercialization pace.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">Anthropic Survey of ~500K Claude Users: Biggest Request Is AI Safety</div>
+      <div class='item-desc'>Anthropic surveyed 490,074 Claude and Claude Code users across 180 countries; ~215,000 raised AI dependence unprompted, 62% said they or others already over-rely on AI, with losing independent thinking the top worry.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">Ex-OpenAI and Anthropic Safety Insiders Push Lawmakers to Rein In Former Employers</div>
+      <div class='item-desc'>Former safety staff are pushing for legislation to slow frontier AI development, citing competitive pressures inside labs undermining safety efforts.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">UK AI Security Institute Publishes First Frontier Model Playbook</div>
+      <div class='item-desc'>The UK AISI released three technical guidelines on how frontier developers should monitor systems, report research, and document risks; Anthropic, Google DeepMind, and OpenAI gave feedback on drafts.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">Google Updates SynthID Detector to Check C2PA Content Credentials</div>
+      <div class='item-desc'>SynthID Detector can now spot C2PA Content Credentials, and Google launched a Verify AI API, broadening detection of AI-generated or AI-edited media.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">Google Nano Banana 3 Brings Precise Image Editing</div>
+      <div class='item-desc'>Google's latest image model lets users adjust lighting, separate layers, and edit text with surgical precision; Wired calls it the official arrival of the AI editing era.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">Google DeepMind Releases AlphaFold Kinome</div>
+      <div class='item-desc'>An AlphaFold 3-based model that ranks which serine/threonine kinase phosphorylates a protein site, shipping 154.7M predictions across 6 species in the AlphaFold Database.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations</div>
+      <div class='item-desc'>An Azure cloud storage disruption cascaded downstream and led to flight cancellations.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">Security Firm Discloses Live Malicious Campaign "AI Hulud" Targeting AI Agents</div>
+      <div class='item-desc'>Air Security reports an active campaign spreading and specifically targeting AI agents.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">Elizabeth Warren Prepares to Hold AI Industry Accountable as Banking Chair</div>
+      <div class='item-desc'>Sen. Warren says she will push for civil and criminal accountability for AI companies and executives, not ruling out prison time.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">Study: OpenAI, Google, Anthropic Rely on the Same Small Group of Data Suppliers</div>
+      <div class='item-desc'>An arXiv study of 1,950 supplier relationships finds a few vendors like Scale AI serve multiple competitors, with the supply network split into US and Chinese clusters.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+        </div>
+        <div class="category" data-cat="paper">
+          <div class="category-header">
+            <h2>📄 Papers</h2>
+            <div class="cat-line"></div>
+          </div>
+          
+    <div class="item-card" data-stars="0">
+      <div class="item-title">OpenAI Releases 12 Math Manuscripts, Including a ~150-Page Extended Riemann Hypothesis Proof</div>
+      <div class='item-desc'>OpenAI published 12 math manuscripts including a proposed extended Riemann hypothesis proof; mathematician Abhishek Saha calls it "a psychedelic dream conjured up by a superhuman AI," and MIT's Andrew Sutherland reports the proofs passed Lean checks. A separate report says an OpenAI internal model proved π and e algebraically independent in 21 pages.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">Nvidia Research Introduces Nanolize: AI Agents Rebuild Slimmer Codebases</div>
+      <div class='item-desc'>Nanolize uses AI agents to rebuild open-source projects from scratch with 45-59% less code on average while keeping full functionality; a firewall separates the coding agent from the test-designing agent to prevent gaming, and code is on GitHub.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">Qwen-Image-2.1: A General, Fast, Strong Open Image Generation Foundation Model</div>
+      <div class='item-desc'>An open foundation model unifying text-to-image generation and single-/multi-image editing, aimed at filling the open-source gap in general-purpose image generation.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">LingSante-3.1-flash: 560B MoE Medical Reasoning Model</div>
+      <div class='item-desc'>An open-weight MoE with 560B total and 25B activated parameters per token, targeting medical reasoning and professional judgment while retaining general capabilities.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">Loxi-Edit: Real-Time Reference-Guided Character Replacement</div>
+      <div class='item-desc'>A 1.3B four-step autoregressive diffusion model that replaces a performer in live video with a character from a single reference image while preserving motion and scene, achieving real-time throughput under strict latency.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">RSI-Compass: A Framework for Evaluating Autonomous Research and Recursive Self-Improvement</div>
+      <div class='item-desc'>An extensible framework addressing whether AI can learn from its own research experience and accelerate its own improvement, filling a major blind spot in existing evaluations.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">Stanford Study: Applying Management Theory to Design AI Agent Teams</div>
+      <div class='item-desc'>Researchers apply decades of organizational research to agent design; in early tests the system solved 78% of hard math problems versus 35% for fully independent agents, but cost nearly three times as much as a four-agent team.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents</div>
+      <div class='item-desc'>A full-duplex voice agent system that resolves interference when a frontend model handles speaking and acting within a single generation stream.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents</div>
+      <div class='item-desc'>Analysis shows existing drafters lose speedup over long multimodal interactions due to unpruned drafter caches, rotary position gaps, and past-image shifts, and proposes a fix.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">LatentCommBench: Benchmarking Latent Communication in Multi-Agent LLM Systems</div>
+      <div class='item-desc'>Systematically evaluates whether exchanging hidden states or KV caches beats single-model inference and text communication, with unified cost accounting and causal attribution.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">Can We Linearize Transformers without Training?</div>
+      <div class='item-desc'>Analyzes whether random-feature approximation of attention can linearize attention without fine-tuning pretrained parameters, and why existing methods fail to preserve pretrained model performance.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+        </div>
+        <div class="category" data-cat="project">
+          <div class="category-header">
+            <h2>🔧 Open Source</h2>
+            <div class="cat-line"></div>
+          </div>
+          
+    <div class="item-card" data-stars="0">
+      <div class="item-title">mksglu/context-mode (+1,059 stars today)</div>
+      <div class='item-desc'>A free local plugin that keeps tool output out of a coding agent's context window, using sandboxing and SQLite FTS5 search for 99% fewer bytes in context; works with Claude Code, Codex, Gemini CLI and 10+ agents, zero telemetry.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">DietrichGebert/ponytail (+1,316 stars today)</div>
+      <div class='item-desc'>Makes your AI agent think like the laziest senior dev in the room — the best code is the code you never wrote.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">cloudflare/security-audit-skill (+820 stars today)</div>
+      <div class='item-desc'>Cloudflare's open coding-agent skill for multi-phase security audits that produce independently verified, machine-readable findings.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">NousResearch/hermes-agent (+576 stars today)</div>
+      <div class='item-desc'>An open agent framework from Nous Research, "the agent that grows with you."</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">AlexsJones/llmfit (+202 stars today)</div>
+      <div class='item-desc'>One command to find, among hundreds of models and providers, what runs on your hardware.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">KeygraphHQ/shannon (+83 stars today)</div>
+      <div class='item-desc'>An AI pentester for web apps and APIs that analyzes source, identifies attack vectors, and executes real exploits to prove vulnerabilities before production.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">Deterministic BitTorrent Infohashes for Open-Weight Models (HN 300 points)</div>
+      <div class='item-desc'>A packing spec defining deterministic BitTorrent infohashes for open-weight models to ease distribution and verification.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params</div>
+      <div class='item-desc'>An English-German MoE model that runs on a single GPU under Apache 2.0, with open checkpoints from every training stage.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">Cloudflare Releases Clef 2, an Open-Weight Decision Model</div>
+      <div class='item-desc'>An Apache 2.0 decision model on a Qwen4 MoE backbone that reads text, JSON, and up to 32 images, returns probabilities instead of text, and costs $0.24 per million input tokens.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">Molmo 3: Open 3D Spatial Understanding for Compact Vision Models</div>
+      <div class='item-desc'>Allen Institute for AI's Molmo 3 estimates distances, surface orientation, and 3D objects; its 4B and 8B versions beat larger API models like Gemini 4 Argon and GPT-6 Astra at depth estimation and show clear advantages as a robot controller base.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+        </div>
+      <div class="empty-filter">No items match this filter.</div>
+      
+    </div></div>
+      <div class="day-nav">
+        <a class="nav-btn" href="2026-12-13.html">← 2026-12-13</a>
+        <span></span>
+      </div>
+    </div>
+  
+<button id="backToTop" aria-label="回到顶部">↑</button>
+<footer class="site-footer">
+  <span data-lang-content="zh">© AI Daily Digest · 全自动采集 · DeepSeek 智能筛选 · 每日更新</span>
+  <span data-lang-content="en">© AI Daily Digest · Auto-collected · Curated by DeepSeek · Updated daily</span>
+</footer>
+
+  <script>window.SITE_BASE="../";window.AVAILABLE_DATES=["2026-04-14", "2026-04-15", "2026-04-16", "2026-04-17", "2026-04-18", "2026-04-19", "2026-04-20", "2026-04-21", "2026-04-22", "2026-04-23", "2026-04-24", "2026-04-25", "2026-04-26", "2026-04-27", "2026-04-28", "2026-04-29", "2026-04-30", "2026-05-01", "2026-05-02", "2026-05-03", "2026-05-04", "2026-05-05", "2026-05-06", "2026-05-07", "2026-05-08", "2026-05-09", "2026-05-10", "2026-05-11", "2026-05-12", "2026-05-13", "2026-05-14", "2026-05-15", "2026-05-16", "2026-05-17", "2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21", "2026-05-22", "2026-05-23", "2026-05-26", "2026-05-27", "2026-05-28", "2026-05-29", "2026-05-31", "2026-06-01", "2026-06-02", "2026-06-03", "2026-06-04", "2026-06-05", "2026-06-06", "2026-06-07", "2026-06-08", "2026-06-09", "2026-06-10", "2026-06-11", "2026-06-12", "2026-06-13", "2026-06-14", "2026-06-15", "2026-06-16", "2026-06-17", "2026-06-18", "2026-06-19", "2026-06-20", "2026-06-21", "2026-06-22", "2026-06-23", "2026-06-24", "2026-06-25", "2026-06-26", "2026-06-27", "2026-06-28", "2026-06-29", "2026-06-30", "2026-07-01", "2026-07-02", "2026-07-03", "2026-07-04", "2026-07-05", "2026-07-06", "2026-07-07", "2026-07-08", "2026-07-09", "2026-07-10", "2026-07-11", "2026-07-12", "2026-07-13", "2026-07-14", "2026-07-15", "2026-07-16", "2026-07-17", "2026-07-18", "2026-07-19", "2026-07-20", "2026-07-21", "2026-07-22", "2026-07-23", "2026-07-24", "2026-07-27", "2026-07-28", "2026-07-29", "2026-07-30", "2026-07-31", "2026-08-01", "2026-08-02", "2026-08-03", "2026-08-04", "2026-08-05", "2026-08-06", "2026-08-07", "2026-08-08", "2026-08-09", "2026-08-10", "2026-08-11", "2026-08-12", "2026-08-13", "2026-08-14", "2026-08-15", "2026-08-16", "2026-08-17", "2026-08-18", "2026-08-19", "2026-08-20", "2026-08-21", "2026-08-22", "2026-08-23", "2026-08-24", "2026-08-25", "2026-08-26", "2026-08-27", "2026-08-28", "2026-08-29", "2026-08-30", "2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-05", "2026-09-06", "2026-09-07", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-12", "2026-09-13", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-19", "2026-09-20", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14"];window.CURRENT_DATE="2026-12-14";window.PREV_DATE="2026-12-13";</script>
+  <script>
+(function () {
+  var BASE = window.SITE_BASE || "";
+  var DATES = window.AVAILABLE_DATES || [];
+
+  function esc(s) {
+    return (s || "").replace(/[&<>"]/g, function (c) {
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];
+    });
+  }
+
+  // ── Date picker ──
+  var dp = document.getElementById('datePicker');
+  if (dp && DATES.length) {
+    dp.min = DATES[0];
+    dp.max = DATES[DATES.length - 1];
+    dp.value = window.CURRENT_DATE || DATES[DATES.length - 1];
+    dp.addEventListener('change', function () {
+      var v = dp.value;
+      if (DATES.indexOf(v) === -1) {
+        var earlier = DATES.filter(function (d) { return d <= v; });
+        v = earlier.length ? earlier[earlier.length - 1] : DATES[0];
+      }
+      window.location.href = BASE + 'daily/' + v + '.html';
+    });
+  }
+
+  // ── Search ──
+  var si = document.getElementById('searchInput');
+  var sr = document.getElementById('searchResults');
+  var INDEX = null;
+  function loadIndex() {
+    if (INDEX) return Promise.resolve(INDEX);
+    return fetch(BASE + 'search-index.json')
+      .then(function (r) { return r.json(); })
+      .then(function (data) { INDEX = data; return data; });
+  }
+  if (si && sr) {
+    si.addEventListener('input', function () {
+      var q = si.value.trim().toLowerCase();
+      if (q.length < 2) { sr.classList.remove('active'); sr.innerHTML = ''; return; }
+      loadIndex().then(function (idx) {
+        var en = window.CUR_LANG === 'en';
+        function fTitle(h) { return (en && h.title_en) ? h.title_en : h.title; }
+        function fDesc(h) { return (en && h.desc_en) ? h.desc_en : h.desc; }
+        function fCat(h) { return (en && h.cat_en) ? h.cat_en : h.cat; }
+        var hits = idx.filter(function (it) {
+          return (fTitle(it) + ' ' + fDesc(it) + ' ' + it.title + ' ' + it.desc)
+            .toLowerCase().indexOf(q) !== -1;
+        }).slice(0, 25);
+        if (!hits.length) {
+          sr.innerHTML = '<div class="sr-empty">' +
+            (en ? 'No matches' : '没有匹配结果') + '</div>';
+        } else {
+          sr.innerHTML = hits.map(function (h) {
+            return '<a class="sr-item" href="' + BASE + 'daily/' + h.date + '.html">' +
+                   '<span class="sr-date">' + h.date + ' · ' + esc(fCat(h)) + '</span>' +
+                   '<span class="sr-title">' + esc(fTitle(h)) + '</span></a>';
+          }).join('');
+        }
+        sr.classList.add('active');
+      });
+    });
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest('.search-box')) sr.classList.remove('active');
+    });
+  }
+
+  // ── Filters (category tabs + star toggle), scoped per digest ──
+  document.querySelectorAll('.filter-bar').forEach(function (bar) {
+    var scope = bar.closest('.digest-scope') || document;
+    var tabs = bar.querySelectorAll('.tab');
+    var starToggle = bar.querySelector('.star-toggle');
+    var curCat = 'all', starsOnly = false;
+
+    function apply() {
+      scope.querySelectorAll('.category').forEach(function (catEl) {
+        var ct = catEl.getAttribute('data-cat');
+        var catMatch = (curCat === 'all') || (ct === curCat);
+        var visible = 0;
+        catEl.querySelectorAll('.item-card').forEach(function (it) {
+          var stars = parseInt(it.getAttribute('data-stars') || '0', 10);
+          var show = catMatch && (!starsOnly || stars >= 4);
+          it.style.display = show ? '' : 'none';
+          if (show) visible++;
+        });
+        catEl.style.display = (catMatch && visible > 0) ? '' : 'none';
+      });
+      var anyVisible = Array.prototype.some.call(
+        scope.querySelectorAll('.category'),
+        function (c) { return c.style.display !== 'none'; }
+      );
+      var emptyMsg = scope.querySelector('.empty-filter');
+      if (emptyMsg) emptyMsg.style.display = anyVisible ? 'none' : 'block';
+    }
+
+    tabs.forEach(function (t) {
+      t.addEventListener('click', function () {
+        tabs.forEach(function (x) { x.classList.remove('active'); });
+        t.classList.add('active');
+        curCat = t.getAttribute('data-cat');
+        apply();
+      });
+    });
+    if (starToggle) {
+      starToggle.addEventListener('click', function () {
+        starsOnly = !starsOnly;
+        starToggle.classList.toggle('active', starsOnly);
+        apply();
+      });
+    }
+  });
+
+  // ── Keyboard navigation (day pages) ──
+  document.addEventListener('keydown', function (e) {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    if (e.key === 'ArrowLeft' && window.PREV_DATE) {
+      window.location.href = window.PREV_DATE + '.html';
+    } else if (e.key === 'ArrowRight' && window.NEXT_DATE) {
+      window.location.href = window.NEXT_DATE + '.html';
+    }
+  });
+
+  // ── Back to top ──
+  var btt = document.getElementById('backToTop');
+  if (btt) {
+    window.addEventListener('scroll', function () {
+      btt.classList.toggle('visible', window.scrollY > 400);
+    });
+    btt.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  // ── Reading progress ──
+  var pb = document.getElementById('progressBar');
+  if (pb) {
+    window.addEventListener('scroll', function () {
+      var h = document.documentElement.scrollHeight - window.innerHeight;
+      pb.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+    });
+  }
+
+  // ── Theme toggle ──
+  var tt = document.getElementById('themeToggle');
+  function curTheme() {
+    return document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+  }
+  function paintToggle() { if (tt) tt.textContent = curTheme() === 'light' ? '☀️' : '🌙'; }
+  paintToggle();
+  if (tt) {
+    tt.addEventListener('click', function () {
+      var next = curTheme() === 'light' ? 'dark' : 'light';
+      if (next === 'light') document.documentElement.setAttribute('data-theme', 'light');
+      else document.documentElement.removeAttribute('data-theme');
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      paintToggle();
+    });
+  }
+
+  // ── Language toggle ──
+  var PH = { zh: '搜索全部日报…', en: 'Search all digests…' };
+  function curLang() {
+    return document.documentElement.getAttribute('data-lang') === 'en' ? 'en' : 'zh';
+  }
+  window.CUR_LANG = curLang();
+  var lt = document.getElementById('langToggle');
+  function applyLang(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.setAttribute('lang', lang === 'en' ? 'en' : 'zh-Hans');
+    window.CUR_LANG = lang;
+    if (lt) lt.textContent = lang === 'en' ? '中' : 'EN';
+    if (si) si.setAttribute('placeholder', PH[lang]);
+  }
+  applyLang(curLang());
+  if (lt) {
+    lt.addEventListener('click', function () {
+      var next = curLang() === 'en' ? 'zh' : 'en';
+      try { localStorage.setItem('lang', next); } catch (e) {}
+      applyLang(next);
+    });
+  }
+
+  // ── Hot-word tags → search ──
+  document.querySelectorAll('.trend-tag').forEach(function (tag) {
+    tag.addEventListener('click', function () {
+      var term = tag.getAttribute('data-term');
+      if (si) {
+        si.value = term;
+        si.focus();
+        si.dispatchEvent(new Event('input', { bubbles: true }));
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    });
+  });
+
+  // ── Voice readout (Web Speech API) ──
+  var synth = window.speechSynthesis;
+  document.querySelectorAll('.speak-btn').forEach(function (btn) {
+    if (!synth) { btn.style.display = 'none'; return; }
+    var label = btn.getAttribute('data-label') || '🔊 朗读';
+    var stop = btn.getAttribute('data-stop') || '⏹ 停止';
+    btn.addEventListener('click', function () {
+      if (btn.classList.contains('playing')) {
+        synth.cancel();
+        return;
+      }
+      synth.cancel();
+      var u = new SpeechSynthesisUtterance(btn.getAttribute('data-text') || '');
+      u.lang = btn.getAttribute('data-speak-lang') || 'zh-CN';
+      u.rate = 1.0;
+      u.onend = u.onerror = function () {
+        btn.classList.remove('playing');
+        btn.textContent = label;
+      };
+      btn.classList.add('playing');
+      btn.textContent = stop;
+      synth.speak(u);
+    });
+  });
+  window.addEventListener('beforeunload', function () { if (synth) synth.cancel(); });
+
+  // ── Audio player: lock-screen / car metadata via MediaSession ──
+  document.querySelectorAll('.audio-player audio').forEach(function (audio) {
+    audio.addEventListener('play', function () {
+      if (!('mediaSession' in navigator)) return;
+      var date = audio.getAttribute('data-date') || '';
+      try {
+        navigator.mediaSession.metadata = new MediaMetadata({
+          title: 'AI 每日简报 · ' + date,
+          artist: 'AI Daily Digest',
+          album: 'AI 每日简报',
+          artwork: [{ src: BASE + 'podcast-cover.png', sizes: '1400x1400', type: 'image/png' }]
+        });
+      } catch (e) {}
+    });
+  });
+
+  // ── Copy podcast feed URL ──
+  document.querySelectorAll('[data-copy-feed]').forEach(function (el) {
+    el.addEventListener('click', function (e) {
+      e.preventDefault();
+      var url = el.getAttribute('data-copy-feed');
+      var done = function () {
+        var old = el.textContent;
+        el.textContent = (window.CUR_LANG === 'en' ? '✓ Copied!' : '✓ 已复制订阅链接');
+        setTimeout(function () { el.textContent = old; }, 1800);
+      };
+      if (navigator.clipboard) { navigator.clipboard.writeText(url).then(done, done); }
+      else { done(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>

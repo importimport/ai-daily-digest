@@ -15,6 +15,27 @@
     <image><url>https://importimport.github.io/ai-daily-digest/podcast-cover.png</url><title>AI 每日简报</title><link>https://importimport.github.io/ai-daily-digest/</link></image>
     <itunes:owner><itunes:name>AI Daily Digest</itunes:name></itunes:owner>
     <item>
+      <title>AI 每日简报 · 2026-12-14 周一</title>
+      <description>各位听众早上好，今天是 2026 年 12 月 14 日，欢迎收听今天的 AI 行业每日播报。今天最抢眼的消息，毫无疑问是 OpenAI 发布了新一代旗舰模型 GPT-6.3 Astra，原生支持音频和视频理解，还带来了 24 小时持续推理模式，而 API 价格保持不变。但同一天也传出 OpenAI 十一月营收大幅不及预期的消息，能力领先和商业兑现之间的落差值得关注。另外，Agent 安全和治理也在同步收紧，我们一条条来看。
+先说模型这块。GPT-6.3 Astra 在 Terminal-Bench 4.1 上拿到 67.3% 的得分，编码和专业工作流能力提升明显。开发者 Simon Willison 实测后说它在视频生成和 3D 建模上“是个猛兽”，还有人用它的持久模式让 70 个子 Agent 一夜删掉近 25 万行代码。Google 这边也没闲着，Nano Banana 3 强化了图像精确编辑，能调光照、分离图层、精确改文字，Wired 直接说 AI 编辑时代正式到来了。同时 Google 更新了 SynthID Detector，开始支持 C2PA 内容凭证，AI 内容溯源正在向标准化靠拢。DeepMind 还发布了 AlphaFold Kinome，基于 AlphaFold 3 预测激酶磷酸化位点，覆盖六个物种、超过 1.5 亿条预测。
+再看安全和治理这条线。Anthropic 调研了将近 50 万名 Claude 用户，结果很有意思，大家最大的诉求居然是 AI 安全，约 21.5 万人主动提到依赖问题，62% 说自己已经察觉过度依赖，最担心的是丧失独立思考能力。前 OpenAI 和 Anthropic 的安全员工也开始转向立法者施压，认为实验室内部的竞争压力已经削弱了安全努力。英国 AI 安全研究所发布了首份前沿模型技术指南，Anthropic、Google DeepMind 和 OpenAI 都参与了反馈。美国这边，参议员 Warren 表示要推动 AI 企业与高管承担民事甚至刑事责任。还有安全公司披露了一场专门针对 AI Agent 的活跃恶意攻击活动，叫 AI Hulud，说明 Agent 安全威胁已经从理论走向实战。另外微软 Azure 昨天出现云存储故障，甚至导致航班取消，云依赖的单点风险再次显现。
+研究和开源方面也有不少亮点。OpenAI 公布了 12 篇数学手稿，其中包括大约 150 页的扩展黎曼猜想证明，MIT 的研究者报告证明通过了 Lean 验证。Nvidia Research 推出 Nanolize，用 AI Agent 从零重建开源项目，平均减少 45% 到 59% 的代码还保留完整功能。斯坦福的研究把管理学理论用到 Agent 团队设计上，早期测试解决难题的比例达到 78%，而独立工作的 Agent 只有 35%，不过成本大约是四 Agent 团队的三倍。开源社区今天最热的是 context-mode，一天涨了一千多 star，能把工具输出移出编码 Agent 的上下文窗口，上下文字节数减少 99%。还有 ponytail，让 Agent 像最懒的资深工程师一样思考，最好的代码是从未写过的代码。Cloudflare 开源了安全审计技能，Nous Research 也放出了自己的 Agent 框架。模型方面，Aleph Alpha 发布了一个单卡可跑的双语 MoE 模型，Allen Institute 的 Molmo 3 在 3D 空间理解上甚至超过了更大的闭源模型。
+最后聊聊圈内热议。有研究称 LLM 的输出量已经达到每 15 天相当于一个公开互联网的规模，但另一条热帖指出年轻观众正在快速对 AI 生成内容失去兴趣，供给爆炸和注意力饱和的矛盾越来越突出。
+今日观察：今天最集中的信号，是 GPT-6.3 Astra 用工程效率而不是涨价来争夺市场，一线实测迅速确认了它在 3D 建模和长程 Agent 工作流上的跃升；但同一天营收不及预期的消息，也提醒我们能力领先和商业兑现之间的差距正在拉大。另一条主线是 Agent 安全与治理的同步收紧，从恶意攻击的实证，到英国的操作框架，再到立法层面的强硬信号，都在说明安全不再是实验室的内部议题。而 Nanolize 和斯坦福的 Agent 团队研究共同指向一件事</description>
+      <itunes:summary>各位听众早上好，今天是 2026 年 12 月 14 日，欢迎收听今天的 AI 行业每日播报。今天最抢眼的消息，毫无疑问是 OpenAI 发布了新一代旗舰模型 GPT-6.3 Astra，原生支持音频和视频理解，还带来了 24 小时持续推理模式，而 API 价格保持不变。但同一天也传出 OpenAI 十一月营收大幅不及预期的消息，能力领先和商业兑现之间的落差值得关注。另外，Agent 安全和治理也在同步收紧，我们一条条来看。
+先说模型这块。GPT-6.3 Astra 在 Terminal-Bench 4.1 上拿到 67.3% 的得分，编码和专业工作流能力提升明显。开发者 Simon Willison 实测后说它在视频生成和 3D 建模上“是个猛兽”，还有人用它的持久模式让 70 个子 Agent 一夜删掉近 25 万行代码。Google 这边也没闲着，Nano Banana 3 强化了图像精确编辑，能调光照、分离图层、精确改文字，Wired 直接说 AI 编辑时代正式到来了。同时 Google 更新了 SynthID Detector，开始支持 C2PA 内容凭证，AI 内容溯源正在向标准化靠拢。DeepMind 还发布了 AlphaFold Kinome，基于 AlphaFold 3 预测激酶磷酸化位点，覆盖六个物种、超过 1.5 亿条预测。
+再看安全和治理这条线。Anthropic 调研了将近 50 万名 Claude 用户，结果很有意思，大家最大的诉求居然是 AI 安全，约 21.5 万人主动提到依赖问题，62% 说自己已经察觉过度依赖，最担心的是丧失独立思考能力。前 OpenAI 和 Anthropic 的安全员工也开始转向立法者施压，认为实验室内部的竞争压力已经削弱了安全努力。英国 AI 安全研究所发布了首份前沿模型技术指南，Anthropic、Google DeepMind 和 OpenAI 都参与了反馈。美国这边，参议员 Warren 表示要推动 AI 企业与高管承担民事甚至刑事责任。还有安全公司披露了一场专门针对 AI Agent 的活跃恶意攻击活动，叫 AI Hulud，说明 Agent 安全威胁已经从理论走向实战。另外微软 Azure 昨天出现云存储故障，甚至导致航班取消，云依赖的单点风险再次显现。
+研究和开源方面也有不少亮点。OpenAI 公布了 12 篇数学手稿，其中包括大约 150 页的扩展黎曼猜想证明，MIT 的研究者报告证明通过了 Lean 验证。Nvidia Research 推出 Nanolize，用 AI Agent 从零重建开源项目，平均减少 45% 到 59% 的代码还保留完整功能。斯坦福的研究把管理学理论用到 Agent 团队设计上，早期测试解决难题的比例达到 78%，而独立工作的 Agent 只有 35%，不过成本大约是四 Agent 团队的三倍。开源社区今天最热的是 context-mode，一天涨了一千多 star，能把工具输出移出编码 Agent 的上下文窗口，上下文字节数减少 99%。还有 ponytail，让 Agent 像最懒的资深工程师一样思考，最好的代码是从未写过的代码。Cloudflare 开源了安全审计技能，Nous Research 也放出了自己的 Agent 框架。模型方面，Aleph Alpha 发布了一个单卡可跑的双语 MoE 模型，Allen Institute 的 Molmo 3 在 3D 空间理解上甚至超过了更大的闭源模型。
+最后聊聊圈内热议。有研究称 LLM 的输出量已经达到每 15 天相当于一个公开互联网的规模，但另一条热帖指出年轻观众正在快速对 AI 生成内容失去兴趣，供给爆炸和注意力饱和的矛盾越来越突出。
+今日观察：今天最集中的信号，是 GPT-6.3 Astra 用工程效率而不是涨价来争夺市场，一线实测迅速确认了它在 3D 建模和长程 Agent 工作流上的跃升；但同一天营收不及预期的消息，也提醒我们能力领先和商业兑现之间的差距正在拉大。另一条主线是 Agent 安全与治理的同步收紧，从恶意攻击的实证，到英国的操作框架，再到立法层面的强硬信号，都在说明安全不再是实验室的内部议题。而 Nanolize 和斯坦福的 Agent 团队研究共同指向一件事</itunes:summary>
+      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-12-14.mp3" length="1766016" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-12-14.mp3</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0800</pubDate>
+      <itunes:duration>04:54</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
+    </item>
+    <item>
       <title>AI 每日简报 · 2026-12-13 周日</title>
       <description>各位听众，早上好，今天是2026年12月13日，欢迎收听AI每日播报。今天的关键词，是“长周期”和“商业闭环”——一边是模型开始能自己连续干上一整天的活，另一边是实验室的业绩和Agent的创业实验同时泼来冷水。咱们一条条聊。
 先说OpenAI，今天动静最大。他们发布了新旗舰GPT-6.3 Astra，第一次原生理解音频和视频，不用先转写成文字、也不用抽帧，API定价维持在每百万token输入8美元、输出40美元。跑分也出来了，在Terminal-Bench 4.1上拿到67.3%，压过Gemini 4 Neon和Claude Fable 5.2，而且单任务成本大约只有Fable的十分之一。配套的Codex Persistent Mode细节也公布了，模型可以在多步项目里自主迭代超过一天，休息状态不消耗token，代价是更快撞上用量上限。听起来很猛，但另一边，《华尔街日报》曝出OpenAI十一月业绩几乎全面未达标，企业业务缺口达到42%，主要怪GPT-6.2 Astra发布表现疲软，公司仍盯着2027年上半年IPO。能力在涨，收入没跟上，这个反差今天贯穿全场。
@@ -359,29 +380,6 @@ Anthropic 今天还有两条。一条是回应争议，有用户指控 Claude �
       <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-29.mp3</guid>
       <pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate>
       <itunes:duration>05:40</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
-    </item>
-    <item>
-      <title>AI 每日简报 · 2026-11-28 周六</title>
-      <description>早上好，欢迎收听今天的 AI 日报，今天是 2026 年 11 月 28 日，星期六。今天的信息量相当大，一句话概括看点：训练效率在狂飙，合规红线在收紧，而智能体的安全神话正在被研究一条条戳破。咱们按主题慢慢聊。
-先说算力这条主线。Google Research 放出了一个新的残差连接方案，叫 DeepCrossAttention，在模型质量不掉的前提下，Transformer 训练最高能快三倍。这个改动的价值在于它是架构层面的，可以直接复用，等于给整个行业降训练成本。另一边，腾讯开源了 DFly2，用投机解码复用目标模型的稀疏 KV Cache，不增加草稿内存，六万四千 token 的长上下文服务吞吐最高提升百分之八十一，属于即插即用的加速方案。还有德国公司 Q.ANT，在尝试用光波来跑 AI 模型，瞄准的是推理能耗这个长期瓶颈。
-但效率的另一面是管制。Nvidia 已经要求制造伙伴暂停向马来西亚、新加坡、泰国和印尼发货，配合美国收紧对华 AI 芯片管控。而彭博的调查显示，被禁的 Blackwell 芯片居然出现在上海的数据中心里，序列号指向技嘉，出口管制的执行漏洞暴露得很彻底。更远一点看，FCC 批准了 SpaceX 部署最多一百万颗 AI 数据中心卫星，代号 Starmind，算力基础设施开始往太空延伸了。
-智能体这边，博弈很热闹。Amazon 和 Meta 正在谈，让 Meta 的 Muse 智能体能在亚马逊商城购物，分歧点在推荐品类和广告收入。英国金融行为监管局则抱怨 Meta 拒绝共享 Muse 用于上线前测试，警告智能体可能变成又一种攻击力量。OpenAI 这边在搭一个叫 Athena 的数据平台，用语义层给智能体提供标准化的业务指标定义，明显是冲着 Snowflake 和 Databricks 去的。另外 OpenAI 反诉 Apple 窃取商业机密，两家从合作走向了正面竞争。
-监管和隐私方面，四十二个州的总检察长试图阻止 Character.AI 在破产程序中拍卖超过两千一百万美国账户的聊天记录，其中包含两百一十万未成年人。纽约州则直接立法，禁止 AI 聊天机器人玩具五年。评级机构标普也在考虑下调 Nvidia 的信用评级，理由是治理结构和关键人风险。SAP 计划裁员至少一万人，全面转向 AI。
-研究侧今天有几个反直觉的结论值得记住。一是编码智能体在视觉推理上居然比原生视频模型更可靠，写代码这条符号化路径赢了。二是一篇预注册研究实测了 Claude Code、Codex CLI、Gemini CLI 和 OpenCode，结论很直接：规则文件不是防火墙，智能体安全不能靠 Markdown 承诺。另外 Meta 和 AMI Labs 的三项研究给 JEPA 世界模型添了实证，LeCun 押注的非语言路线又往前走了一步。开源生态这边，superpowers、CLI-Anything、stitch-skills 这些项目明显在往智能体技能标准化聚拢，单日涨星都很猛。
-今日观察。今天最硬的信号是降本已经成为各家竞争的主轴，从架构到解码再到光子计算，全在抠效率。但与此同时，算力和数据的灰色地带正在被逐一封堵，Nvidia 的出货暂停、Blackwell 现身上海、Character.AI 的数据拍卖，都是同一个方向的信号。研究侧提醒我们，智能体的可靠性远没有想象中稳固，规则文件挡不住风险，奖励设计也可能被钻空子。开源社区则把赌注押在了技能标准化上，这大概会是下一阶段工具链竞争的主战场。好，今天就聊到这儿，我们明天见。</description>
-      <itunes:summary>早上好，欢迎收听今天的 AI 日报，今天是 2026 年 11 月 28 日，星期六。今天的信息量相当大，一句话概括看点：训练效率在狂飙，合规红线在收紧，而智能体的安全神话正在被研究一条条戳破。咱们按主题慢慢聊。
-先说算力这条主线。Google Research 放出了一个新的残差连接方案，叫 DeepCrossAttention，在模型质量不掉的前提下，Transformer 训练最高能快三倍。这个改动的价值在于它是架构层面的，可以直接复用，等于给整个行业降训练成本。另一边，腾讯开源了 DFly2，用投机解码复用目标模型的稀疏 KV Cache，不增加草稿内存，六万四千 token 的长上下文服务吞吐最高提升百分之八十一，属于即插即用的加速方案。还有德国公司 Q.ANT，在尝试用光波来跑 AI 模型，瞄准的是推理能耗这个长期瓶颈。
-但效率的另一面是管制。Nvidia 已经要求制造伙伴暂停向马来西亚、新加坡、泰国和印尼发货，配合美国收紧对华 AI 芯片管控。而彭博的调查显示，被禁的 Blackwell 芯片居然出现在上海的数据中心里，序列号指向技嘉，出口管制的执行漏洞暴露得很彻底。更远一点看，FCC 批准了 SpaceX 部署最多一百万颗 AI 数据中心卫星，代号 Starmind，算力基础设施开始往太空延伸了。
-智能体这边，博弈很热闹。Amazon 和 Meta 正在谈，让 Meta 的 Muse 智能体能在亚马逊商城购物，分歧点在推荐品类和广告收入。英国金融行为监管局则抱怨 Meta 拒绝共享 Muse 用于上线前测试，警告智能体可能变成又一种攻击力量。OpenAI 这边在搭一个叫 Athena 的数据平台，用语义层给智能体提供标准化的业务指标定义，明显是冲着 Snowflake 和 Databricks 去的。另外 OpenAI 反诉 Apple 窃取商业机密，两家从合作走向了正面竞争。
-监管和隐私方面，四十二个州的总检察长试图阻止 Character.AI 在破产程序中拍卖超过两千一百万美国账户的聊天记录，其中包含两百一十万未成年人。纽约州则直接立法，禁止 AI 聊天机器人玩具五年。评级机构标普也在考虑下调 Nvidia 的信用评级，理由是治理结构和关键人风险。SAP 计划裁员至少一万人，全面转向 AI。
-研究侧今天有几个反直觉的结论值得记住。一是编码智能体在视觉推理上居然比原生视频模型更可靠，写代码这条符号化路径赢了。二是一篇预注册研究实测了 Claude Code、Codex CLI、Gemini CLI 和 OpenCode，结论很直接：规则文件不是防火墙，智能体安全不能靠 Markdown 承诺。另外 Meta 和 AMI Labs 的三项研究给 JEPA 世界模型添了实证，LeCun 押注的非语言路线又往前走了一步。开源生态这边，superpowers、CLI-Anything、stitch-skills 这些项目明显在往智能体技能标准化聚拢，单日涨星都很猛。
-今日观察。今天最硬的信号是降本已经成为各家竞争的主轴，从架构到解码再到光子计算，全在抠效率。但与此同时，算力和数据的灰色地带正在被逐一封堵，Nvidia 的出货暂停、Blackwell 现身上海、Character.AI 的数据拍卖，都是同一个方向的信号。研究侧提醒我们，智能体的可靠性远没有想象中稳固，规则文件挡不住风险，奖励设计也可能被钻空子。开源社区则把赌注押在了技能标准化上，这大概会是下一阶段工具链竞争的主战场。好，今天就聊到这儿，我们明天见。</itunes:summary>
-      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-11-28.mp3" length="1489248" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-28.mp3</guid>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate>
-      <itunes:duration>04:08</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
     </item>
