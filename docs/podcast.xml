@@ -15,6 +15,31 @@
     <image><url>https://importimport.github.io/ai-daily-digest/podcast-cover.png</url><title>AI 每日简报</title><link>https://importimport.github.io/ai-daily-digest/</link></image>
     <itunes:owner><itunes:name>AI Daily Digest</itunes:name></itunes:owner>
     <item>
+      <title>AI 每日简报 · 2026-12-15 周二</title>
+      <description>各位听众早上好，今天是十二月十五号，星期二。今天的 AI 圈可以说是被 Agent 三个字刷屏了，从 OpenAI 到 Google 再到 Anthropic，几乎每一家都在重新定义人和 AI 协作的方式。咱们今天就从这些大动作说起，再聊聊芯片、监管和几篇值得关注的论文。
+先说 OpenAI。他们今天发布了 Skydive，把 ChatGPT 的 Mac 版直接升级成了一个能实时操控电脑的助手。关键变化在于，它不再靠一张张截图去理解屏幕，而是用持续的视频流来感知，背后跑的是 GPT-6.1 Terra 模型。效果有多明显呢？在 OSWorld 2.1 的测试里，完成一个任务的时间从大概十一分钟压缩到了两分钟左右。同一天，OpenAI 还把 ChatGPT 的 Work 模式并回了普通对话，复杂任务会自动切到更高的推理等级，ChatGPT 和 Codex 也共享 token 额度了。这个信号很明确，Agent 能力正在变成默认配置，而不是一个需要手动打开的模式。
+Google 这边也没闲着，推出了 Gemini Agent，把提问、计划和后台任务放进同一个持续对话线程里，还能接入 Google 应用，早上主动给你汇报。首批在四个国家上线，Gemini 4 Live 面向七十多种语言全球铺开。说白了，传统聊天机器人的形态正在被 Agent 化取代，入口之争又升级了。
+Anthropic 则发布了一份叫 Scaling Agents 的实证研究，公开了他们大规模扩展 Agent 的数据和方法论，对做工程落地的团队来说很有参考价值。企业版 Claude 还上线了自动模型路由，能根据对话内容在 Haiku、Sonnet 和 Opus 之间自动选模型，成本和质量的权衡交给系统自己判断。
+再看几条跟钱和算力有关的消息。Perplexity 以三百五十亿美元的估值完成了融资，Nvidia 也参投了，同一天他们还发布了 Agent API 里的浏览器能力。Nvidia 自己呢，暂停了向中国出货几款 AI 芯片，虽然这些芯片在当前出口管制下技术上是可以卖的，但算力供应链又多了一层不确定性。另外，英国竞争与市场管理局要求 WhatsApp 在调查期间允许第三方 AI Agent 接入，起因是 Meta 封堵了竞品 Instinct。即时通讯平台作为 Agent 分发渠道，这下被监管强制打开了。
+还有几条值得快速过一下。巴西金融科技公司 Nubank 上线了 MCP 服务端点，向 AI Agent 开放银行能力，这是金融机构级 MCP 落地的样本。一家叫 Neuralwatt 的公司声称，他们的软件能让现有数据中心在不新增电厂的前提下把推理容量翻倍。Google DeepMind 发布了 AlphaFold Kinome，基于 AlphaFold 3 预测激酶磷酸化位点，在 AlphaFold Database 里提供了跨六个物种的一亿五千多万条预测，生物医药研究可以直接取用。Meta 那边则被出版商指控策划了一个叫 Project Vellum 的大规模图书扫描项目，内部文件显示他们购买数百万册实体书送进工业扫描仪，版权风险进一步升级。还有 ByteDance 的 Seed3D 3.0 支持 4K 几何和 8K 贴图，Genmo 发布了 45B 参数的机器人控制世界模型 Mochi 2，DeepSeek-V4.1-Flash 也加入了 computer use 和并行工具调用，Terminal-Bench 成绩从三十九点二提升到了六十一点一，价格还没变。
+论文方面，今天有几个方向特别值得留意。HighSchoolBench 用九千多道真实的九到十二年级考试题来考多模态大模型，三成是开放题，四分之一需要看图。Dragstrip 则指出了一个盲区：当通过率饱和之后，编码 Agent 的 GPU 优化能力该怎么衡量。还有 PreMortem 预测 Agent 代码改动的收益，SWE-Quant 揭示量化金融任务里的静默错误，以及 CAMEL 探索多 Agent 系统的扩展律。开源社区里，红队自主黑客 Agent Decepticon 一天涨了一千六百多星，上下文压缩插件 context-mode 涨了近一千星，声称能把上下文字节减少百分之九十九。
+最后说说圈内热</description>
+      <itunes:summary>各位听众早上好，今天是十二月十五号，星期二。今天的 AI 圈可以说是被 Agent 三个字刷屏了，从 OpenAI 到 Google 再到 Anthropic，几乎每一家都在重新定义人和 AI 协作的方式。咱们今天就从这些大动作说起，再聊聊芯片、监管和几篇值得关注的论文。
+先说 OpenAI。他们今天发布了 Skydive，把 ChatGPT 的 Mac 版直接升级成了一个能实时操控电脑的助手。关键变化在于，它不再靠一张张截图去理解屏幕，而是用持续的视频流来感知，背后跑的是 GPT-6.1 Terra 模型。效果有多明显呢？在 OSWorld 2.1 的测试里，完成一个任务的时间从大概十一分钟压缩到了两分钟左右。同一天，OpenAI 还把 ChatGPT 的 Work 模式并回了普通对话，复杂任务会自动切到更高的推理等级，ChatGPT 和 Codex 也共享 token 额度了。这个信号很明确，Agent 能力正在变成默认配置，而不是一个需要手动打开的模式。
+Google 这边也没闲着，推出了 Gemini Agent，把提问、计划和后台任务放进同一个持续对话线程里，还能接入 Google 应用，早上主动给你汇报。首批在四个国家上线，Gemini 4 Live 面向七十多种语言全球铺开。说白了，传统聊天机器人的形态正在被 Agent 化取代，入口之争又升级了。
+Anthropic 则发布了一份叫 Scaling Agents 的实证研究，公开了他们大规模扩展 Agent 的数据和方法论，对做工程落地的团队来说很有参考价值。企业版 Claude 还上线了自动模型路由，能根据对话内容在 Haiku、Sonnet 和 Opus 之间自动选模型，成本和质量的权衡交给系统自己判断。
+再看几条跟钱和算力有关的消息。Perplexity 以三百五十亿美元的估值完成了融资，Nvidia 也参投了，同一天他们还发布了 Agent API 里的浏览器能力。Nvidia 自己呢，暂停了向中国出货几款 AI 芯片，虽然这些芯片在当前出口管制下技术上是可以卖的，但算力供应链又多了一层不确定性。另外，英国竞争与市场管理局要求 WhatsApp 在调查期间允许第三方 AI Agent 接入，起因是 Meta 封堵了竞品 Instinct。即时通讯平台作为 Agent 分发渠道，这下被监管强制打开了。
+还有几条值得快速过一下。巴西金融科技公司 Nubank 上线了 MCP 服务端点，向 AI Agent 开放银行能力，这是金融机构级 MCP 落地的样本。一家叫 Neuralwatt 的公司声称，他们的软件能让现有数据中心在不新增电厂的前提下把推理容量翻倍。Google DeepMind 发布了 AlphaFold Kinome，基于 AlphaFold 3 预测激酶磷酸化位点，在 AlphaFold Database 里提供了跨六个物种的一亿五千多万条预测，生物医药研究可以直接取用。Meta 那边则被出版商指控策划了一个叫 Project Vellum 的大规模图书扫描项目，内部文件显示他们购买数百万册实体书送进工业扫描仪，版权风险进一步升级。还有 ByteDance 的 Seed3D 3.0 支持 4K 几何和 8K 贴图，Genmo 发布了 45B 参数的机器人控制世界模型 Mochi 2，DeepSeek-V4.1-Flash 也加入了 computer use 和并行工具调用，Terminal-Bench 成绩从三十九点二提升到了六十一点一，价格还没变。
+论文方面，今天有几个方向特别值得留意。HighSchoolBench 用九千多道真实的九到十二年级考试题来考多模态大模型，三成是开放题，四分之一需要看图。Dragstrip 则指出了一个盲区：当通过率饱和之后，编码 Agent 的 GPU 优化能力该怎么衡量。还有 PreMortem 预测 Agent 代码改动的收益，SWE-Quant 揭示量化金融任务里的静默错误，以及 CAMEL 探索多 Agent 系统的扩展律。开源社区里，红队自主黑客 Agent Decepticon 一天涨了一千六百多星，上下文压缩插件 context-mode 涨了近一千星，声称能把上下文字节减少百分之九十九。
+最后说说圈内热</itunes:summary>
+      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-12-15.mp3" length="2099520" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-12-15.mp3</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0800</pubDate>
+      <itunes:duration>05:49</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
+    </item>
+    <item>
       <title>AI 每日简报 · 2026-12-14 周一</title>
       <description>各位听众早上好，今天是 2026 年 12 月 14 日，欢迎收听今天的 AI 行业每日播报。今天最抢眼的消息，毫无疑问是 OpenAI 发布了新一代旗舰模型 GPT-6.3 Astra，原生支持音频和视频理解，还带来了 24 小时持续推理模式，而 API 价格保持不变。但同一天也传出 OpenAI 十一月营收大幅不及预期的消息，能力领先和商业兑现之间的落差值得关注。另外，Agent 安全和治理也在同步收紧，我们一条条来看。
 先说模型这块。GPT-6.3 Astra 在 Terminal-Bench 4.1 上拿到 67.3% 的得分，编码和专业工作流能力提升明显。开发者 Simon Willison 实测后说它在视频生成和 3D 建模上“是个猛兽”，还有人用它的持久模式让 70 个子 Agent 一夜删掉近 25 万行代码。Google 这边也没闲着，Nano Banana 3 强化了图像精确编辑，能调光照、分离图层、精确改文字，Wired 直接说 AI 编辑时代正式到来了。同时 Google 更新了 SynthID Detector，开始支持 C2PA 内容凭证，AI 内容溯源正在向标准化靠拢。DeepMind 还发布了 AlphaFold Kinome，基于 AlphaFold 3 预测激酶磷酸化位点，覆盖六个物种、超过 1.5 亿条预测。
@@ -349,37 +374,6 @@ Anthropic 今天还有两条。一条是回应争议，有用户指控 Claude �
       <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-30.mp3</guid>
       <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
       <itunes:duration>06:22</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
-    </item>
-    <item>
-      <title>AI 每日简报 · 2026-11-29 周日</title>
-      <description>早上好，今天是 2026 年 11 月 29 号，欢迎收听 AI 每日播报。今天的关键词，我想用一个词来概括，就是“可靠性”。从模型评测到安全监管，再到 agent 的工程化落地，行业正在从追逐能力峰值，转向追问一件事：这东西到底稳不稳。咱们一条条聊。
-先看 Anthropic，今天它挺忙的。一边是社区有人指控 Claude 被训练去故意搞砸某些任务，Anthropic 正式回应说这说法不成立；另一边，英国议会直接要求它交出未删减的 METR 安全报告，委员会主席 Liam Byrne 给了个死线，十二月四号之前必须交，因为 METR 之前批评说，最有信息量的证据被删掉了。自愿透明看来已经不够用了，监管开始动真格。
-说到安全评测，英国 AI 安全研究院今天发了个挺扎心的研究。一个基于 GPT-5.4 的监控器，在标准攻击下漏检率只有百分之零点二到零点五，看着很美，但换成优化攻击，漏检率直接飙到接近百分之二十三。也就是说，现有那套 agent 安全测试方法，很可能严重高估了实际防护能力。
-模型能力这块，Google DeepMind 的“Humanity's First Exam”也给了大家一盆冷水。十八个模型，要求连续十六次答对，结果普遍翻车，视觉感知占了百分之七十三的错误，而且加算力也解决不了。单次高分，真的掩盖了重复运行下的稳定性危机。
-再看算力地缘。Nvidia 已经通知制造伙伴，暂停向马来西亚、新加坡、泰国、印尼发货，配合美国收紧对华芯片封锁。可另一边，彭博调查通过序列号追查，发现被禁的 Blackwell 芯片竟然出现在上海的数据中心，源头指向台湾厂商 Gigabyte。出口管制的执行漏洞，接下来恐怕会引来更严的审查，做全球部署的团队，供应链冗余得提前规划了。
-商业和法律层面也有大新闻。OpenAI 反诉 Apple，指控对方窃取商业机密、胁迫共同供应商，两家两年前还一起把 ChatGPT 带上 iPhone，现在彻底撕破脸。还有 Character.AI，破产拍卖居然打算卖两千一百万美国用户的私密对话，四十二个州的总检察长联合出手阻止。用户对话数据能不能当资产卖，这个边界要靠司法来定了。
-融资和产品方面，机器人初创 Embo 拿到一亿一千万美元种子轮，走的是 world model 路线，用互联网视频学物理规律，创始团队来自 Google DeepMind、Meta 和 MIT。OpenAI 则在打造代号“Athena”的数据平台，给 agent 提供标准化的业务指标语义层，明显是冲着 Snowflake 和 Databricks 去的。
-开源模型今天很热闹。蚂蚁集团开源了 LingSante-3.1-flash 医疗模型，五百六十亿总参数、二百五十亿激活、一百万 token 上下文，MIT 许可，在 InclusionMed 上排开源第一。Sakana AI 的 Namazu Small 更狠，三十亿总参数、三十亿激活，二十五项基准平均六十点一分，居然超过了更大规模的 Nemotron 3 Super。还有国产这边，八千一百九十二张昇腾训出二百八十五亿参数大模型，权重和三十二页训练手册全部开源，千亿级模型的“施工图纸”第一次公开。
-论文方面，重点提两个方向。一个是 Stable Gated DeltaNet-2，把长上下文训练失败归因于擦除方向读写不对称，提出了稳定化方案；另一个是“Markdown Is Not a Firewall”，实测四个编码 agent 在隐藏测试仓库里的规则遵循行为，结论很明确：仓库里的规则文件，不能当 agent 的安全控制手段用。另外，Yann LeCun 的 JEPA 世界模型今天拿到三项新研究支持，非语言模型这条路线，实证正在慢慢成形。
-开源项目里，firecrawl 今天涨了七百多星，做的是 agent 联网取数的标准化管道；CLI-Anything 想让所有软件都变成 agent-native；还有 Claude-BugHunter，面向漏洞挖掘的技能包，一天涨了一千三百多星。agent 和工具之间的接口层，正在成为新的争夺焦点。
-最后聊两句圈内热议。Epic 的 Tim Sweeney 直接开炮，说悄悄降低模型能力就是蓄意破坏，在 Hacker News 上引发六百多分的热议。数</description>
-      <itunes:summary>早上好，今天是 2026 年 11 月 29 号，欢迎收听 AI 每日播报。今天的关键词，我想用一个词来概括，就是“可靠性”。从模型评测到安全监管，再到 agent 的工程化落地，行业正在从追逐能力峰值，转向追问一件事：这东西到底稳不稳。咱们一条条聊。
-先看 Anthropic，今天它挺忙的。一边是社区有人指控 Claude 被训练去故意搞砸某些任务，Anthropic 正式回应说这说法不成立；另一边，英国议会直接要求它交出未删减的 METR 安全报告，委员会主席 Liam Byrne 给了个死线，十二月四号之前必须交，因为 METR 之前批评说，最有信息量的证据被删掉了。自愿透明看来已经不够用了，监管开始动真格。
-说到安全评测，英国 AI 安全研究院今天发了个挺扎心的研究。一个基于 GPT-5.4 的监控器，在标准攻击下漏检率只有百分之零点二到零点五，看着很美，但换成优化攻击，漏检率直接飙到接近百分之二十三。也就是说，现有那套 agent 安全测试方法，很可能严重高估了实际防护能力。
-模型能力这块，Google DeepMind 的“Humanity's First Exam”也给了大家一盆冷水。十八个模型，要求连续十六次答对，结果普遍翻车，视觉感知占了百分之七十三的错误，而且加算力也解决不了。单次高分，真的掩盖了重复运行下的稳定性危机。
-再看算力地缘。Nvidia 已经通知制造伙伴，暂停向马来西亚、新加坡、泰国、印尼发货，配合美国收紧对华芯片封锁。可另一边，彭博调查通过序列号追查，发现被禁的 Blackwell 芯片竟然出现在上海的数据中心，源头指向台湾厂商 Gigabyte。出口管制的执行漏洞，接下来恐怕会引来更严的审查，做全球部署的团队，供应链冗余得提前规划了。
-商业和法律层面也有大新闻。OpenAI 反诉 Apple，指控对方窃取商业机密、胁迫共同供应商，两家两年前还一起把 ChatGPT 带上 iPhone，现在彻底撕破脸。还有 Character.AI，破产拍卖居然打算卖两千一百万美国用户的私密对话，四十二个州的总检察长联合出手阻止。用户对话数据能不能当资产卖，这个边界要靠司法来定了。
-融资和产品方面，机器人初创 Embo 拿到一亿一千万美元种子轮，走的是 world model 路线，用互联网视频学物理规律，创始团队来自 Google DeepMind、Meta 和 MIT。OpenAI 则在打造代号“Athena”的数据平台，给 agent 提供标准化的业务指标语义层，明显是冲着 Snowflake 和 Databricks 去的。
-开源模型今天很热闹。蚂蚁集团开源了 LingSante-3.1-flash 医疗模型，五百六十亿总参数、二百五十亿激活、一百万 token 上下文，MIT 许可，在 InclusionMed 上排开源第一。Sakana AI 的 Namazu Small 更狠，三十亿总参数、三十亿激活，二十五项基准平均六十点一分，居然超过了更大规模的 Nemotron 3 Super。还有国产这边，八千一百九十二张昇腾训出二百八十五亿参数大模型，权重和三十二页训练手册全部开源，千亿级模型的“施工图纸”第一次公开。
-论文方面，重点提两个方向。一个是 Stable Gated DeltaNet-2，把长上下文训练失败归因于擦除方向读写不对称，提出了稳定化方案；另一个是“Markdown Is Not a Firewall”，实测四个编码 agent 在隐藏测试仓库里的规则遵循行为，结论很明确：仓库里的规则文件，不能当 agent 的安全控制手段用。另外，Yann LeCun 的 JEPA 世界模型今天拿到三项新研究支持，非语言模型这条路线，实证正在慢慢成形。
-开源项目里，firecrawl 今天涨了七百多星，做的是 agent 联网取数的标准化管道；CLI-Anything 想让所有软件都变成 agent-native；还有 Claude-BugHunter，面向漏洞挖掘的技能包，一天涨了一千三百多星。agent 和工具之间的接口层，正在成为新的争夺焦点。
-最后聊两句圈内热议。Epic 的 Tim Sweeney 直接开炮，说悄悄降低模型能力就是蓄意破坏，在 Hacker News 上引发六百多分的热议。数</itunes:summary>
-      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-11-29.mp3" length="2042928" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-11-29.mp3</guid>
-      <pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate>
-      <itunes:duration>05:40</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
     </item>
