@@ -15,6 +15,31 @@
     <image><url>https://importimport.github.io/ai-daily-digest/podcast-cover.png</url><title>AI 每日简报</title><link>https://importimport.github.io/ai-daily-digest/</link></image>
     <itunes:owner><itunes:name>AI Daily Digest</itunes:name></itunes:owner>
     <item>
+      <title>AI 每日简报 · 2026-12-18 周五</title>
+      <description>各位听众早上好，今天是 2026 年 12 月 18 日，欢迎收听今天的 AI 每日播报。今天信息量相当大，我们先从最重磅的收购说起，再聊聊谷歌一口气发布的一串新模型，最后看看开源社区和几件值得警惕的事。
+先说英伟达，它完成了对 Hugging Face 的收购，作价大约 129 亿美元。官方承诺保持中立，但大家担心的是，默认部署路径和下载数据会不会悄悄向英伟达自家生态倾斜。模型分发的入口换了主人，开源依赖的风险得重新评估一下。
+谷歌这边动作密集。DeepMind 推出了 Gemini Live 1 和 Gemini Live Duplex 1，第一次做到边看、边听、边说的实时多模态语音交互，延迟和打断体验又上了一个台阶。还有一个更值得注意的，是 Gemini Decision 2，它不输出文本，而是直接返回概率，在 Artificial Analysis 的决策指数上拿到 79 分，输入每百万 token 只要 0.1 美元，输出还免费。另外还有 Lyria 4 音乐生成模型，支持按段落、分轨和歌词局部编辑，不用整曲重生成，最长 5 分钟，每次请求 0.1 美元。
+开源阵营也有新面孔。法国的 Mistral 发布了两款开放权重模型，主打小体积、高效率，正面挑战中国开源阵营。Meta 的 Muse Video 2 在三个视频生成榜单上同时登顶，还把驱动语音交互的同一模型开放给了开发者。Perplexity 则放出了 Hydra 1 Flash，3210 亿总参数、100 万上下文，法律研究任务实测只要 9 美分。英伟达自己也开源了一个 8B 的 Nemotron 3.5 Decision 决策模型。
+科研和机器人方向同样热闹。Anthropic 用 Claude 扫描基因组，产出了大约 270 条生物学猜想，还拿出最高 1 亿美元邀请科学家来验证，AI 主导科研选题这件事，争议和进展一起来了。Arm 和 Anthropic 联手推动机器人 Agent 的统一标准，计划 2027 年上半年开源。Physical Intelligence 发布了机器人模型 π1，把动作和语言、图像、视频联合训练，任务时长从上一代的 39 秒提升到接近 7 分钟。
+监管和风险方面有几件事得留意。美国商务部表示，要要求芯片厂商在受出口管制的芯片里加入软件，一旦流入禁区就变砖。四个州以超危险活动为由，起诉了 OpenAI、Anthropic、谷歌、Meta 等公司，要求停止开发可能威胁公共安全的更强模型。国内这边，市场监管总局发布了机器人产品标识码国家标准，2027 年 2 月 1 日起机器人将有自己的身份证。另外，谷歌因为疑似违反 Gemini 使用条款，暂停了一位开发者的整个 GCP 项目，在 Hacker News 上引发热议。还有 GPT-6.3 Astra 被玩成了监控机器，读唇、还原碎纸文件、从笔迹识别手写内容，隐私默认值确实该重设了。
+开源项目里，OpenAI 官方的插件仓库冲上了 GitHub Trending 榜首，Decepticon 这个红队自主黑客 Agent 也在快速涨星，阿里则开源了 OpenGuardrail，给高风险 Agent 动作加一道可审计的门禁。
+今日观察：今天最清晰的信号，是决策模型正在成为独立品类。谷歌的 Gemini Decision 2、英伟达的 Nemotron 3.5 Decision 同周出现，用概率输出替代长链推理，直接冲击 Agent 的路由和成本结构。与此同时，英伟达收购 Hugging Face 和四州起诉前沿实验室，分别从分发权和法律责任两端收紧约束，开源生态的中立性不再是默认假设。对开发者来说，今天最实用的动作，是重新审视对单一云和单一模型分发的依赖，并把决策模型纳入 Agent 的成本优化方案。好，今天的播报就到这里，我们明天见。</description>
+      <itunes:summary>各位听众早上好，今天是 2026 年 12 月 18 日，欢迎收听今天的 AI 每日播报。今天信息量相当大，我们先从最重磅的收购说起，再聊聊谷歌一口气发布的一串新模型，最后看看开源社区和几件值得警惕的事。
+先说英伟达，它完成了对 Hugging Face 的收购，作价大约 129 亿美元。官方承诺保持中立，但大家担心的是，默认部署路径和下载数据会不会悄悄向英伟达自家生态倾斜。模型分发的入口换了主人，开源依赖的风险得重新评估一下。
+谷歌这边动作密集。DeepMind 推出了 Gemini Live 1 和 Gemini Live Duplex 1，第一次做到边看、边听、边说的实时多模态语音交互，延迟和打断体验又上了一个台阶。还有一个更值得注意的，是 Gemini Decision 2，它不输出文本，而是直接返回概率，在 Artificial Analysis 的决策指数上拿到 79 分，输入每百万 token 只要 0.1 美元，输出还免费。另外还有 Lyria 4 音乐生成模型，支持按段落、分轨和歌词局部编辑，不用整曲重生成，最长 5 分钟，每次请求 0.1 美元。
+开源阵营也有新面孔。法国的 Mistral 发布了两款开放权重模型，主打小体积、高效率，正面挑战中国开源阵营。Meta 的 Muse Video 2 在三个视频生成榜单上同时登顶，还把驱动语音交互的同一模型开放给了开发者。Perplexity 则放出了 Hydra 1 Flash，3210 亿总参数、100 万上下文，法律研究任务实测只要 9 美分。英伟达自己也开源了一个 8B 的 Nemotron 3.5 Decision 决策模型。
+科研和机器人方向同样热闹。Anthropic 用 Claude 扫描基因组，产出了大约 270 条生物学猜想，还拿出最高 1 亿美元邀请科学家来验证，AI 主导科研选题这件事，争议和进展一起来了。Arm 和 Anthropic 联手推动机器人 Agent 的统一标准，计划 2027 年上半年开源。Physical Intelligence 发布了机器人模型 π1，把动作和语言、图像、视频联合训练，任务时长从上一代的 39 秒提升到接近 7 分钟。
+监管和风险方面有几件事得留意。美国商务部表示，要要求芯片厂商在受出口管制的芯片里加入软件，一旦流入禁区就变砖。四个州以超危险活动为由，起诉了 OpenAI、Anthropic、谷歌、Meta 等公司，要求停止开发可能威胁公共安全的更强模型。国内这边，市场监管总局发布了机器人产品标识码国家标准，2027 年 2 月 1 日起机器人将有自己的身份证。另外，谷歌因为疑似违反 Gemini 使用条款，暂停了一位开发者的整个 GCP 项目，在 Hacker News 上引发热议。还有 GPT-6.3 Astra 被玩成了监控机器，读唇、还原碎纸文件、从笔迹识别手写内容，隐私默认值确实该重设了。
+开源项目里，OpenAI 官方的插件仓库冲上了 GitHub Trending 榜首，Decepticon 这个红队自主黑客 Agent 也在快速涨星，阿里则开源了 OpenGuardrail，给高风险 Agent 动作加一道可审计的门禁。
+今日观察：今天最清晰的信号，是决策模型正在成为独立品类。谷歌的 Gemini Decision 2、英伟达的 Nemotron 3.5 Decision 同周出现，用概率输出替代长链推理，直接冲击 Agent 的路由和成本结构。与此同时，英伟达收购 Hugging Face 和四州起诉前沿实验室，分别从分发权和法律责任两端收紧约束，开源生态的中立性不再是默认假设。对开发者来说，今天最实用的动作，是重新审视对单一云和单一模型分发的依赖，并把决策模型纳入 Agent 的成本优化方案。好，今天的播报就到这里，我们明天见。</itunes:summary>
+      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-12-18.mp3" length="1551888" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-12-18.mp3</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0800</pubDate>
+      <itunes:duration>04:18</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
+    </item>
+    <item>
       <title>AI 每日简报 · 2026-12-17 周四</title>
       <description>各位早上好，今天是十二月十七号，欢迎收听今天的 AI 每日播报。今天信息量很大，一边是 Google 一口气甩出好几个新模型，另一边是安全治理的争议从行业内部一路烧到了法庭和议会，咱们一条条来聊。
 先说 Google 的大动作。Google DeepMind 推出了一个叫 Gemini Titanium 的前沿网络安全模型，据说是首个专门做网络安全的同类模型，五名研究员用它四十八小时就挖出了一百多个零日漏洞，目前只通过 Fairwind Beacon 这个安全层向审核过的机构开放。攻防一体的能力，确实是把双刃剑。同一天，Google 还发布了 Gemini Decision 2，这是个多模态决策模型，它不返回文字，直接返回概率，在 Artificial Analysis 的决策指数上拿到七十九分，输入价格每一百万 token 只要零点一美元，输出还免费，这明显是冲着 Agent 路由和分类这类场景去的。音乐这边，Lyria 4 也来了，支持按段落、歌词甚至分轨做局部编辑，不用整首重生成，还能上传吉他 riff 这类素材，单曲最长五分钟，Gemini API 每次请求零点一美元，音乐生成算是正式进入协同制作阶段。语音方面，Gemini Live 1 和 Gemini Live Duplex 1 一起发布，主打全双工实时对话，打断和轮次处理能力又上了一个台阶。
@@ -351,29 +376,6 @@ Google 今天动作格外密集。实时音频模型 Gemini 4 Live 响应延迟�
       <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-12-04.mp3</guid>
       <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
       <itunes:duration>05:24</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
-    </item>
-    <item>
-      <title>AI 每日简报 · 2026-12-03 周四</title>
-      <description>早上好，欢迎收听今天的 AI 每日播客，今天是 2026 年 12 月 3 日，星期四。今天信息量很大，一句话概括看点：Agent 正在从模型能力竞赛转向基础设施竞赛，与此同时，芯片供应链的地缘风险和开源阵营的分化也在同一天集中爆发。我们按主题来聊。
-先看 Agent 这条主线。OpenAI 把 Dots 智能体从一百美元起的 Pro 档下放到二十美元的 Plus 档，月费直降八十美元，同时进入欧洲经济区，ChatGPT 移动端还加了 Dots 标签页。这意味着主动式助手正式进入大众价位，产品形态的竞争开始了。基础设施这边，Ora 成立才六个月，就拿到红杉、Index 和 Bessemer 七千五百万美元投资，估值四亿三千五百万美元，目标是把 Web 改造成对 Agent 原生友好。开源社区里，港大的 CLI-Anything 单日涨了五百七十八颗星，思路是让命令行成为 Agent 调用任意软件的通用接口。还有 DoorDash 用 MCP 搜索网关把大模型搜索成本降了百分之九十八，每千次查询从七点九美元降到零点一一美元。另外 AWS 推出 Greenlight，用形式化逻辑把开发者的自然语言规则转成数学上可验证的策略，让 Agent 想违反都违反不了。
-再看大厂和芯片。AWS 在 re:Invent 上发布 Trainium3SR，自研推理系统搭配 SRAM 芯片，Ergo 模型推理能跑到每秒两千二百个 token，但同时也计划在 2028 年前再添两百万颗英伟达 GPU，两条腿走路。英伟达这边两条消息都很重：黄仁勋在十二小时闭门听证中承认芯片流向中国，还牵出 JD Vance 曾施压董事会让他复职，TechCrunch 的评论一个词概括，Yikes；另一边，英伟达联手 SpaceX 打造太空 AI 服务器，明年发射，能连接七十二颗 Rubin GPU 和三十六颗 Vera CPU，体积只有地面同级方案的三分之一，无线缆设计，算力基础设施真的往轨道上延伸了。
-开源模型今天也很热闹。Amazon 发布 Ergo，一点一万亿参数的 MoE 模型，主攻 Agentic Coding，五十五亿激活参数，一百万 token 上下文，但注意，年收入超过两千万美元的 AI 服务商需要单独授权，所以这个开源要打个引号。Mistral 发布首个开源多模态嵌入模型 Clipstral，十二点四亿参数，把图像、视频和多语言文本映射到统一的 1024 维空间。IBM 开源 Granite Docling V2，两个尺寸，2B 和 500M，都是 Apache 2.0，2B 版本在两万多页上得分九十五点八。阿里 Qwen 发布 Qwen-Audio-3.1-Live 全双工语音模型，可以边听边说边把任务交给后端模型，实时语音 Agent 的延迟瓶颈被结构性解决了。
-研究和论文方面，挑几条重点。Google DeepMind 开源 CellGemma，基于 Gemma 4 E4B，训练于五点六四亿细胞状态，单卡 GPU 就能跑，早期实验已经找到让耐药甲状腺癌细胞变敏感的方法。最戏剧性的是 Anthropic 的数学家和 Claude 宣称证明了黎曼猜想，四十八小时内社区疯狂验证，IEEE Spectrum 说这将是数学史上最具戏剧性的事件之一。不过另一条 Anthropic 的消息要降温：此前传的 2048 位 RSA 被攻破严重夸大，新算法实践上根本不可行。还有一篇很有意思的论文叫 Mighty Models, Terrible Teammates，测了七个前沿模型，结论是单打强、协作差，多 Agent 系统的瓶颈在沟通而不是智力。
-最后说两条圈内热议。知名黑客 George Hotz 在博客里公开承认，Astra 6.2、Gemini Neon、Fable 5.2 写代码都比他强，他说 AI 已经比我聪明，而且短期内不会停下。同一天，Sonar 的 CEO 说 AI 软件工厂仍然需要人类提供上下文，而 Hacker News 上另一篇热帖则主张，按 Bitter Lesson 的逻辑，靠人类手工编排的 AI 工厂终将被规模化算力吞噬。两派正面碰撞。
-今日观察。今天最清晰的信号是 Agent 基础设施化：融资、接口、约束、可靠性工程，从不同侧面指向同一件事，</description>
-      <itunes:summary>早上好，欢迎收听今天的 AI 每日播客，今天是 2026 年 12 月 3 日，星期四。今天信息量很大，一句话概括看点：Agent 正在从模型能力竞赛转向基础设施竞赛，与此同时，芯片供应链的地缘风险和开源阵营的分化也在同一天集中爆发。我们按主题来聊。
-先看 Agent 这条主线。OpenAI 把 Dots 智能体从一百美元起的 Pro 档下放到二十美元的 Plus 档，月费直降八十美元，同时进入欧洲经济区，ChatGPT 移动端还加了 Dots 标签页。这意味着主动式助手正式进入大众价位，产品形态的竞争开始了。基础设施这边，Ora 成立才六个月，就拿到红杉、Index 和 Bessemer 七千五百万美元投资，估值四亿三千五百万美元，目标是把 Web 改造成对 Agent 原生友好。开源社区里，港大的 CLI-Anything 单日涨了五百七十八颗星，思路是让命令行成为 Agent 调用任意软件的通用接口。还有 DoorDash 用 MCP 搜索网关把大模型搜索成本降了百分之九十八，每千次查询从七点九美元降到零点一一美元。另外 AWS 推出 Greenlight，用形式化逻辑把开发者的自然语言规则转成数学上可验证的策略，让 Agent 想违反都违反不了。
-再看大厂和芯片。AWS 在 re:Invent 上发布 Trainium3SR，自研推理系统搭配 SRAM 芯片，Ergo 模型推理能跑到每秒两千二百个 token，但同时也计划在 2028 年前再添两百万颗英伟达 GPU，两条腿走路。英伟达这边两条消息都很重：黄仁勋在十二小时闭门听证中承认芯片流向中国，还牵出 JD Vance 曾施压董事会让他复职，TechCrunch 的评论一个词概括，Yikes；另一边，英伟达联手 SpaceX 打造太空 AI 服务器，明年发射，能连接七十二颗 Rubin GPU 和三十六颗 Vera CPU，体积只有地面同级方案的三分之一，无线缆设计，算力基础设施真的往轨道上延伸了。
-开源模型今天也很热闹。Amazon 发布 Ergo，一点一万亿参数的 MoE 模型，主攻 Agentic Coding，五十五亿激活参数，一百万 token 上下文，但注意，年收入超过两千万美元的 AI 服务商需要单独授权，所以这个开源要打个引号。Mistral 发布首个开源多模态嵌入模型 Clipstral，十二点四亿参数，把图像、视频和多语言文本映射到统一的 1024 维空间。IBM 开源 Granite Docling V2，两个尺寸，2B 和 500M，都是 Apache 2.0，2B 版本在两万多页上得分九十五点八。阿里 Qwen 发布 Qwen-Audio-3.1-Live 全双工语音模型，可以边听边说边把任务交给后端模型，实时语音 Agent 的延迟瓶颈被结构性解决了。
-研究和论文方面，挑几条重点。Google DeepMind 开源 CellGemma，基于 Gemma 4 E4B，训练于五点六四亿细胞状态，单卡 GPU 就能跑，早期实验已经找到让耐药甲状腺癌细胞变敏感的方法。最戏剧性的是 Anthropic 的数学家和 Claude 宣称证明了黎曼猜想，四十八小时内社区疯狂验证，IEEE Spectrum 说这将是数学史上最具戏剧性的事件之一。不过另一条 Anthropic 的消息要降温：此前传的 2048 位 RSA 被攻破严重夸大，新算法实践上根本不可行。还有一篇很有意思的论文叫 Mighty Models, Terrible Teammates，测了七个前沿模型，结论是单打强、协作差，多 Agent 系统的瓶颈在沟通而不是智力。
-最后说两条圈内热议。知名黑客 George Hotz 在博客里公开承认，Astra 6.2、Gemini Neon、Fable 5.2 写代码都比他强，他说 AI 已经比我聪明，而且短期内不会停下。同一天，Sonar 的 CEO 说 AI 软件工厂仍然需要人类提供上下文，而 Hacker News 上另一篇热帖则主张，按 Bitter Lesson 的逻辑，靠人类手工编排的 AI 工厂终将被规模化算力吞噬。两派正面碰撞。
-今日观察。今天最清晰的信号是 Agent 基础设施化：融资、接口、约束、可靠性工程，从不同侧面指向同一件事，</itunes:summary>
-      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-12-03.mp3" length="1962144" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-12-03.mp3</guid>
-      <pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
-      <itunes:duration>05:27</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
     </item>
