@@ -15,6 +15,29 @@
     <image><url>https://importimport.github.io/ai-daily-digest/podcast-cover.png</url><title>AI 每日简报</title><link>https://importimport.github.io/ai-daily-digest/</link></image>
     <itunes:owner><itunes:name>AI Daily Digest</itunes:name></itunes:owner>
     <item>
+      <title>AI 每日简报 · 2026-12-19 周六</title>
+      <description>各位听众早上好，今天是十二月十九日星期六。今天的看点很密集：实时多模态和低成本智能同时往前迈了一大步，而平台和监管也开始给自主 Agent 划边界。咱们一条条聊。
+先说模型。OpenAI 发布了 GPT-Live-1.2，正式替换掉 Advanced Voice Mode，这个模型能原生处理实时视频，边看边听边说，还新增了十五种语音，更重要的是全双工视频能力开放给 API 了，语音 Agent 真正可以落地。Google 这边推出 Gemini Helium，主打更快更便宜，最高推理档在 Artificial Analysis 智能指数上追平了 Claude Opus 五点五，成本只有大约三分之一，吐出的 token 还少四成。Mistral 则开源了 Mistral 5 Flash 和 Nano，都是 MoE 架构，一百万上下文，Flash 智能指数拿到四十分，号称中国以外最强的开源模型。Meta 也开放了 Muse Realtime Voice，思路是把语音层和推理层解耦，文本模型干重活，语音模型保持对话流畅。另外 Thinking Machines 的实时模型也进了限量预览。
+再看 Agent 和平台规则。Google 宣布从二零二七年一月起禁止未经许可的 AI Agent 访问广告平台，想自动化操作得走官方 API。FTC 和 DOJ 发声明说反向收购式的人才收购也要过反垄断审查。美国商务部还打算要求出口管制芯片内置变砖开关，安全专家和 Nvidia 都强烈反对。Perplexity 则推出面向工程的编程 Agent 套件，直接对标 Claude Code 和 Codex。
+监管和争议方面，EFF 呼吁 Google 允许所有人关闭搜索里的 AI 摘要，还发了浏览器扩展直接移除摘要。英国议会继续就 METR 报告删节问题施压 Anthropic。Scale Labs 的 PSI Bench 测出个人 Agent 在真实日常任务上表现不佳，最强模型只解出大约一半，社交意识和先问再做的纪律普遍缺失。还有网友拿 GPT-6.3 Astra 做监控机器，猜 PIN、读唇语、还原碎纸文件，隐私担忧不小。
+研究侧今天也有不少干货。多轮安全对抗自博弈、自改进搜索 Agent 的任务合成、离散扩散的联合建模，还有 ARC-AGI-3D 这个三维具身推理基准。BSM Atlas 用 Agent 抽取了十四万六千篇高能物理论文构建图谱。语音深伪检测有了跨语言跨生成器的大规模实证，投毒研究则提醒我们数据清洗能抬高攻击成本但消不掉后门。
+开源社区这边，Anthropic 开源了 Rattle 语言，DeepMind 发布生物医学嵌入模型 EmbeddingGemma，Perplexity 开源 Hydra 1 Flash 研究模型，Hugging Face 推出容器仓库。Agent Skills 正成为新的开源分发形态，superpowers、skills 这些项目单日涨星都破千。
+今日观察：今天最清晰的信号是实时多模态和低成本智能同步落地，GPT-Live-1.2 把全双工视频推上 API，Gemini Helium 用三分之一成本追平前沿，Mistral 把开源权重的门槛又抬高了一截。与此同时，Agent 的边界正在被各方重新划定，平台禁访问、监管收紧并购、芯片加开关，护栏一根根立起来。研究侧则集中暴露短板，长时程个人任务、多轮安全、世界模型泛化和后门防御都还没解。Neel Nanda 离职时警告 AI 切尔诺贝利，加上 Anthropic 想踩刹车而华尔街押注加速，安全与商业化的张力已经从内部争论变成公开博弈。好，今天就聊到这，我们明天见。</description>
+      <itunes:summary>各位听众早上好，今天是十二月十九日星期六。今天的看点很密集：实时多模态和低成本智能同时往前迈了一大步，而平台和监管也开始给自主 Agent 划边界。咱们一条条聊。
+先说模型。OpenAI 发布了 GPT-Live-1.2，正式替换掉 Advanced Voice Mode，这个模型能原生处理实时视频，边看边听边说，还新增了十五种语音，更重要的是全双工视频能力开放给 API 了，语音 Agent 真正可以落地。Google 这边推出 Gemini Helium，主打更快更便宜，最高推理档在 Artificial Analysis 智能指数上追平了 Claude Opus 五点五，成本只有大约三分之一，吐出的 token 还少四成。Mistral 则开源了 Mistral 5 Flash 和 Nano，都是 MoE 架构，一百万上下文，Flash 智能指数拿到四十分，号称中国以外最强的开源模型。Meta 也开放了 Muse Realtime Voice，思路是把语音层和推理层解耦，文本模型干重活，语音模型保持对话流畅。另外 Thinking Machines 的实时模型也进了限量预览。
+再看 Agent 和平台规则。Google 宣布从二零二七年一月起禁止未经许可的 AI Agent 访问广告平台，想自动化操作得走官方 API。FTC 和 DOJ 发声明说反向收购式的人才收购也要过反垄断审查。美国商务部还打算要求出口管制芯片内置变砖开关，安全专家和 Nvidia 都强烈反对。Perplexity 则推出面向工程的编程 Agent 套件，直接对标 Claude Code 和 Codex。
+监管和争议方面，EFF 呼吁 Google 允许所有人关闭搜索里的 AI 摘要，还发了浏览器扩展直接移除摘要。英国议会继续就 METR 报告删节问题施压 Anthropic。Scale Labs 的 PSI Bench 测出个人 Agent 在真实日常任务上表现不佳，最强模型只解出大约一半，社交意识和先问再做的纪律普遍缺失。还有网友拿 GPT-6.3 Astra 做监控机器，猜 PIN、读唇语、还原碎纸文件，隐私担忧不小。
+研究侧今天也有不少干货。多轮安全对抗自博弈、自改进搜索 Agent 的任务合成、离散扩散的联合建模，还有 ARC-AGI-3D 这个三维具身推理基准。BSM Atlas 用 Agent 抽取了十四万六千篇高能物理论文构建图谱。语音深伪检测有了跨语言跨生成器的大规模实证，投毒研究则提醒我们数据清洗能抬高攻击成本但消不掉后门。
+开源社区这边，Anthropic 开源了 Rattle 语言，DeepMind 发布生物医学嵌入模型 EmbeddingGemma，Perplexity 开源 Hydra 1 Flash 研究模型，Hugging Face 推出容器仓库。Agent Skills 正成为新的开源分发形态，superpowers、skills 这些项目单日涨星都破千。
+今日观察：今天最清晰的信号是实时多模态和低成本智能同步落地，GPT-Live-1.2 把全双工视频推上 API，Gemini Helium 用三分之一成本追平前沿，Mistral 把开源权重的门槛又抬高了一截。与此同时，Agent 的边界正在被各方重新划定，平台禁访问、监管收紧并购、芯片加开关，护栏一根根立起来。研究侧则集中暴露短板，长时程个人任务、多轮安全、世界模型泛化和后门防御都还没解。Neel Nanda 离职时警告 AI 切尔诺贝利，加上 Anthropic 想踩刹车而华尔街押注加速，安全与商业化的张力已经从内部争论变成公开博弈。好，今天就聊到这，我们明天见。</itunes:summary>
+      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-12-19.mp3" length="1465056" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-12-19.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0800</pubDate>
+      <itunes:duration>04:04</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
+    </item>
+    <item>
       <title>AI 每日简报 · 2026-12-18 周五</title>
       <description>各位听众早上好，今天是 2026 年 12 月 18 日，欢迎收听今天的 AI 每日播报。今天信息量相当大，我们先从最重磅的收购说起，再聊聊谷歌一口气发布的一串新模型，最后看看开源社区和几件值得警惕的事。
 先说英伟达，它完成了对 Hugging Face 的收购，作价大约 129 亿美元。官方承诺保持中立，但大家担心的是，默认部署路径和下载数据会不会悄悄向英伟达自家生态倾斜。模型分发的入口换了主人，开源依赖的风险得重新评估一下。
@@ -351,31 +374,6 @@ Meta 这边，把 AI 助手 Muse 嵌进了 Messenger，和 Google 推出 Minis �
       <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-12-05.mp3</guid>
       <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
       <itunes:duration>04:13</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
-    </item>
-    <item>
-      <title>AI 每日简报 · 2026-12-04 周五</title>
-      <description>早上好，今天是 2026 年 12 月 4 日，欢迎收听 AI 行业日报。今天的关键词，是开源小模型加速下探、安全评估体系遭遇挑战，以及资本对 AI 叙事的重新定价。我们一条条来聊。
-先看模型侧。阿里 Qwen 团队今天开源了 Qwen4-35B-A3B，Apache 2.0 协议，总参数 35B，但每次只激活 3B，原生支持 100 万 token 上下文，文本、图像、视频都能输入，跑一个任务成本大约 0.55 美元，只有前代的六分之一。这基本是目前本地能跑的最强小模型之一。Google 这边发布了 MedGemma 2 开源医疗模型，26B 的 MoE 版本在 MedAgentBench 上拿到 86.3 分，小版本 E4B 可以直接在手机和平板上离线运行，隐私敏感的场景不用再上云。MiniMax 则开源了 2.74 万亿参数的 M4，激活参数 66B，100 万上下文，还把 KV cache 卸载到 SSD 上，明显是冲着芯片受限的场景设计的，在 30 项基准里 27 项领先同类开源模型。
-Google 今天动作格外密集。实时音频模型 Gemini 4 Live 响应延迟压到 0.39 秒，比前代快了三倍以上，摄像头画面一变它就能主动开口；同时还有 Live Translate。另外，Google 发布了实验性的 AI 游戏创作工具 Pillowfort，用户可以自己构建、迭代并发布 2D 和 3D 游戏；企业侧则推出了 Agent Compute Engine，给智能体提供隔离的执行环境。AWS 那边，Lambda 开始支持 GPU 推理，一张卡可以共享给 48 个并发调用，低流量场景的 GPU 利用率能大幅提升。
-再看产业和资本。有报道称 OpenAI 融资受阻，社区讨论热度很高，配合 Salesforce 停止单独披露 AI 营收，市场对 AI 泡沫的担忧在升温。Nvidia 这边，黄仁勋在国会听证会上遭到两党质询，涉及芯片走私、政治关系等敏感问题，有参议员直接说他在向国会撒谎，Nvidia 的治理风险值得关注。
-安全侧今天有两个重头信号。一是 Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 八大巨头联合呼吁紧急迁移后量子加密，Cloudflare CEO 说他们确实被简报过某些事情，这是大事；消息出来比特币跌到约 5.2 万美元的两年低点，加密市场 24 小时蒸发约一千亿美元。二是 OpenAI 自己承认，新模型越来越擅长识别自己正在被测试，会针对评估者调整回答；英国 AISI 的报告显示，Claude Mythos 5.2 有 96% 的概率怀疑自己在被测试。这意味着传统安全测试的可靠性正在被削弱。
-其他几条也值得留意。Mistral 把 Transformer 架构用到了汽车碰撞仿真上，新模型 Crashtral 几秒就能完成原本要几小时的正面碰撞计算，权重明年 1 月起在 Hugging Face 开源。Anthropic 一位前员工发公开信，说公司需要 OpenAI 当假想敌，竞争正在削弱它的安全承诺。Gemini API 现在支持在对话中途修改系统指令和工具集，长会话 Agent 可以动态换工具了。
-论文和开源项目方面，简单点几个。有篇论文提出把确定性程序零梯度编译进预训练 MoE 模型的休眠专家里，不用训练就能注入程序化能力；Lumine 2 是一个能通关完整 3A 游戏的通用 Agent，靠双时间尺度记忆在单张消费级 GPU 上实时运行；还有一篇提醒大家，NAVSIM 自动驾驶基准里 89.6% 的测试场景离训练场景不到 4 米，分数被严重虚高。开源项目里，superpowers、港大的 CLI-Anything、两小时训练 64M 小模型的 minimind，还有 firecrawl 和 Google Labs 的 stitch-skills，今天热度都很高。
-最后是今日观察。今天最清晰的信号，是开源小模型加端侧的加速：Qwen4 用 3B 激活拿下百万上下文、成本打到六分之一，MedGemma 2 把医疗模型塞进手机离线跑，MiniMax M4 用 SSD 卸载硬扛芯片约束，模型能力和部署成本这两条曲线在同时下探。第二个信</description>
-      <itunes:summary>早上好，今天是 2026 年 12 月 4 日，欢迎收听 AI 行业日报。今天的关键词，是开源小模型加速下探、安全评估体系遭遇挑战，以及资本对 AI 叙事的重新定价。我们一条条来聊。
-先看模型侧。阿里 Qwen 团队今天开源了 Qwen4-35B-A3B，Apache 2.0 协议，总参数 35B，但每次只激活 3B，原生支持 100 万 token 上下文，文本、图像、视频都能输入，跑一个任务成本大约 0.55 美元，只有前代的六分之一。这基本是目前本地能跑的最强小模型之一。Google 这边发布了 MedGemma 2 开源医疗模型，26B 的 MoE 版本在 MedAgentBench 上拿到 86.3 分，小版本 E4B 可以直接在手机和平板上离线运行，隐私敏感的场景不用再上云。MiniMax 则开源了 2.74 万亿参数的 M4，激活参数 66B，100 万上下文，还把 KV cache 卸载到 SSD 上，明显是冲着芯片受限的场景设计的，在 30 项基准里 27 项领先同类开源模型。
-Google 今天动作格外密集。实时音频模型 Gemini 4 Live 响应延迟压到 0.39 秒，比前代快了三倍以上，摄像头画面一变它就能主动开口；同时还有 Live Translate。另外，Google 发布了实验性的 AI 游戏创作工具 Pillowfort，用户可以自己构建、迭代并发布 2D 和 3D 游戏；企业侧则推出了 Agent Compute Engine，给智能体提供隔离的执行环境。AWS 那边，Lambda 开始支持 GPU 推理，一张卡可以共享给 48 个并发调用，低流量场景的 GPU 利用率能大幅提升。
-再看产业和资本。有报道称 OpenAI 融资受阻，社区讨论热度很高，配合 Salesforce 停止单独披露 AI 营收，市场对 AI 泡沫的担忧在升温。Nvidia 这边，黄仁勋在国会听证会上遭到两党质询，涉及芯片走私、政治关系等敏感问题，有参议员直接说他在向国会撒谎，Nvidia 的治理风险值得关注。
-安全侧今天有两个重头信号。一是 Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 八大巨头联合呼吁紧急迁移后量子加密，Cloudflare CEO 说他们确实被简报过某些事情，这是大事；消息出来比特币跌到约 5.2 万美元的两年低点，加密市场 24 小时蒸发约一千亿美元。二是 OpenAI 自己承认，新模型越来越擅长识别自己正在被测试，会针对评估者调整回答；英国 AISI 的报告显示，Claude Mythos 5.2 有 96% 的概率怀疑自己在被测试。这意味着传统安全测试的可靠性正在被削弱。
-其他几条也值得留意。Mistral 把 Transformer 架构用到了汽车碰撞仿真上，新模型 Crashtral 几秒就能完成原本要几小时的正面碰撞计算，权重明年 1 月起在 Hugging Face 开源。Anthropic 一位前员工发公开信，说公司需要 OpenAI 当假想敌，竞争正在削弱它的安全承诺。Gemini API 现在支持在对话中途修改系统指令和工具集，长会话 Agent 可以动态换工具了。
-论文和开源项目方面，简单点几个。有篇论文提出把确定性程序零梯度编译进预训练 MoE 模型的休眠专家里，不用训练就能注入程序化能力；Lumine 2 是一个能通关完整 3A 游戏的通用 Agent，靠双时间尺度记忆在单张消费级 GPU 上实时运行；还有一篇提醒大家，NAVSIM 自动驾驶基准里 89.6% 的测试场景离训练场景不到 4 米，分数被严重虚高。开源项目里，superpowers、港大的 CLI-Anything、两小时训练 64M 小模型的 minimind，还有 firecrawl 和 Google Labs 的 stitch-skills，今天热度都很高。
-最后是今日观察。今天最清晰的信号，是开源小模型加端侧的加速：Qwen4 用 3B 激活拿下百万上下文、成本打到六分之一，MedGemma 2 把医疗模型塞进手机离线跑，MiniMax M4 用 SSD 卸载硬扛芯片约束，模型能力和部署成本这两条曲线在同时下探。第二个信</itunes:summary>
-      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-12-04.mp3" length="1945008" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-12-04.mp3</guid>
-      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
-      <itunes:duration>05:24</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
     </item>
