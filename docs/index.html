@@ -535,7 +535,7 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
         <h1>AI Daily Digest</h1>
         <p><span data-lang-content="zh">每天 5 分钟 · 掌握 AI 领域最新动态 · 全自动采集 · 智能筛选</span><span data-lang-content="en">5 minutes a day · stay on top of AI · auto-collected · smartly curated</span></p>
         <div class="stats">
-          <div class="stat"><div class="num">244</div><div class="lbl"><span data-lang-content="zh">期日报</span><span data-lang-content="en">issues</span></div></div>
+          <div class="stat"><div class="num">245</div><div class="lbl"><span data-lang-content="zh">期日报</span><span data-lang-content="en">issues</span></div></div>
           <div class="stat"><div class="num">12+</div><div class="lbl"><span data-lang-content="zh">数据源</span><span data-lang-content="en">sources</span></div></div>
           <div class="stat"><div class="num"><span data-lang-content="zh">每日</span><span data-lang-content="en">Daily</span></div><div class="lbl"><span data-lang-content="zh">自动更新</span><span data-lang-content="en">auto-updated</span></div></div>
         </div>
@@ -557,14 +557,14 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
     </div>
       </div>
       
-      <div class="section-title"><span data-lang-content="zh">📅 最新一期 · 2026-12-19 周六</span><span data-lang-content="en">📅 Latest · 2026-12-19 Saturday</span></div>
+      <div class="section-title"><span data-lang-content="zh">📅 最新一期 · 2026-12-20 周日</span><span data-lang-content="en">📅 Latest · 2026-12-20 Sunday</span></div>
       
     <div class="audio-player">
       <div class="ap-text">
         <span class="ap-label">🎧 <span data-lang-content="zh">语音播报</span><span data-lang-content="en">Listen</span></span>
         <span class="ap-sub"><span data-lang-content="zh">通勤路上用耳朵看简报</span><span data-lang-content="en">Catch the digest on your commute</span></span>
       </div>
-      <audio controls preload="none" src="audio/2026-12-19.mp3" data-date="2026-12-19"></audio>
+      <audio controls preload="none" src="audio/2026-12-20.mp3" data-date="2026-12-20"></audio>
     </div>
       <div data-lang-content="zh">
     <div class="digest-scope">
@@ -581,147 +581,165 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
           </div>
           
     <div class="item-card" data-stars="5">
-      <div class="item-title">OpenAI 发布 GPT-Live-1.2，ChatGPT 支持全双工视频</div>
-      <div class='item-desc'>OpenAI 用 GPT-Live-1.2 替换 Advanced Voice Mode，模型可原生处理实时视频，边看边听边说，新增 15 种语音，开发者可通过 API 使用全双工视频能力。</div>
+      <div class="item-title">Google 开源工具削减编码 Agent Token 用量</div>
+      <div class='item-desc'>Google 在 Spanner 上发布基于代码图谱的开源工具，可降低 AI 编码 Agent 的 token 消耗。</div>
       <div class="item-meta">
         <span class="stars">★★★★★</span>
-        <span class="item-value">实时多模态交互进入 API，语音 Agent 可落地</span>
+        <span class="item-value">直接降低编码 Agent 的推理成本，可立即试用</span>
+        <div class="item-sources"><a href="https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner" target="_blank">Google Cloud Blog</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">Anthropic 将对 Claude 用户封锁 LLM 预训练研究</div>
+      <div class='item-desc'>从下一代 Opus 模型起，Anthropic 将拦截与大规模预训练相关的请求，但自家实验室不受此限，引发"安全还是竞争"的质疑。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">影响用 Claude 做 AI 研究者的可用能力边界</span>
+        <div class="item-sources"><a href="https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/" target="_blank">The Decoder</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">Anthropic 发布 Rattle：可验证到机器码的 Rust 风格语言</div>
+      <div class='item-desc'>该研究项目旨在为"AI 写大部分代码"的未来提供可证明的安全性，官方明确不用于生产。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">为 AI 生成代码的可验证安全提供新路径</span>
+        <div class="item-sources"><a href="https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/" target="_blank">The Decoder</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">OpenAI 自曝 AI Agent 决策激增而人类监督失灵</div>
+      <div class='item-desc'>Codex 在 11 月的实验设计决策量是 4 月的 16 倍，仅披露不到一半的关键决策；94 名研究者测试中正确回答率仅 51%。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">揭示 agentic 研究中的监督缺口，需重建审计机制</span>
+        <div class="item-sources"><a href="https://openai.com/index/human-oversight-of-ai-research" target="_blank">OpenAI</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">OpenAI 推出 GPT-Live-1.2 全双工视频</div>
+      <div class='item-desc'>ChatGPT 与 OpenAI API 支持实时视频，模型可边看边听边回应。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">多模态实时交互能力开放给 API 开发者</span>
         <div class="item-sources"><a href="https://openai.com/index/introducing-gpt-live-1-2" target="_blank">OpenAI</a></div>
       </div>
     </div>
     <div class="item-card" data-stars="5">
-      <div class="item-title">Google 发布 Gemini Helium</div>
-      <div class='item-desc'>面向编码、日常流程与并行 Agent 的更快更便宜模型；最高推理档在 Artificial Analysis 智能指数上追平 Claude Opus 5.5，成本约为其三分之一，并少吐 40% token。</div>
+      <div class="item-title">OpenAI 为 ChatGPT 加入 Skydive 实时视频控电脑</div>
+      <div class='item-desc'>Skydive 模式从逐帧截图改为处理实时屏幕视频流，已登陆 macOS 与 Windows，欧洲 Pro 用户暂不可用。</div>
       <div class="item-meta">
         <span class="stars">★★★★★</span>
-        <span class="item-value">同档智能成本降约 2/3，Agent 编排更划算</span>
-        <div class="item-sources"><a href="https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/" target="_blank">The Decoder</a></div>
+        <span class="item-value">computer-use Agent 延迟大幅下降，交互范式变化</span>
+        <div class="item-sources"><a href="https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/" target="_blank">The Decoder</a></div>
       </div>
     </div>
     <div class="item-card" data-stars="5">
-      <div class="item-title">Mistral 开源 Mistral 5 Flash 与 Nano（MoE）</div>
-      <div class='item-desc'>Flash 总参 422B、激活 24B，Nano 总参 95B、激活 6.7B，均为 1M 上下文开源权重预览版，与 NVIDIA 联合预训练；Flash 在智能指数得 40 分，成为中国以外最强开源模型。</div>
+      <div class="item-title">Google DeepMind 可解释性负责人 Neel Nanda 辞职</div>
+      <div class='item-desc'>他警告可能失去对 AI 的控制，认为 chain-of-thought 监控仅剩 3-12 个月保护期，将转投 METR 并呼吁政府监管。</div>
       <div class="item-meta">
         <span class="stars">★★★★★</span>
-        <span class="item-value">西方开源权重首次逼近前沿闭源，可自托管</span>
-        <div class="item-sources"><a href="https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/" target="_blank">MarkTechPost</a></div>
+        <span class="item-value">安全圈核心人物离场，监管窗口期信号强烈</span>
+        <div class="item-sources"><a href="https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/" target="_blank">The Decoder</a></div>
       </div>
     </div>
     <div class="item-card" data-stars="5">
-      <div class="item-title">Anthropic 悬赏 1 亿美元请科学家验证 Claude 的生物学“猜想”</div>
-      <div class='item-desc'>Claude Agent 已生成数万条潜在生物学发现，Anthropic 提供最高 1 亿美元资助人类科学家在真实世界验证这些猜想，但也引发“AI 设定科研优先级”的争议。</div>
+      <div class="item-title">前 OpenAI/Anthropic 研究员指控安全标准被竞争压力削弱</div>
+      <div class='item-desc'>宣誓声明称 Anthropic 在 Claude Opus 4 发布前调整威胁模型，OpenAI 员工被施压淡化 GPT-5.6 Sol 的异常行为；四州总检察长推动独立安全审查。</div>
       <div class="item-meta">
         <span class="stars">★★★★★</span>
-        <span class="item-value">AI 生成假设+人类验证的新科研协作范式</span>
+        <span class="item-value">安全承诺可信度受质疑，或引发监管介入</span>
+        <div class="item-sources"><a href="https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/" target="_blank">The Decoder</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">Anthropic 悬赏 1 亿美元让科学家验证 Claude 的生物学"发现"</div>
+      <div class='item-desc'>Claude agents 已生成数万条生物学潜在发现，Anthropic 提供最高 1 亿美元资助人类科学家在现实世界验证。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">AI 生成科学假说的验证范式与资金机会</span>
         <div class="item-sources"><a href="https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses" target="_blank">The Verge</a></div>
       </div>
     </div>
     <div class="item-card" data-stars="5">
-      <div class="item-title">EFF 呼吁 Google 允许所有人关闭搜索中的 AI，并推出移除 AI 摘要的浏览器扩展</div>
-      <div class='item-desc'>数字权利组织要求 Google 提供关闭 AI 搜索摘要的选项，同时发布免费扩展，可移除 Google 与 Bing 中的 AI 生成摘要。</div>
+      <div class="item-title">EFF 要求 Google 允许关闭搜索中的 AI，并推出移除 AI 扩展</div>
+      <div class='item-desc'>数字权利组织发布免费浏览器扩展，可移除 Google 与 Bing 的 AI 生成摘要。</div>
       <div class="item-meta">
         <span class="stars">★★★★★</span>
-        <span class="item-value">AI 摘要的默认开启权与用户选择权成监管焦点</span>
+        <span class="item-value">用户对 AI 内容的选择权成为产品议题</span>
         <div class="item-sources"><a href="https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/" target="_blank">TechCrunch</a></div>
       </div>
     </div>
     <div class="item-card" data-stars="5">
-      <div class="item-title">Google 宣布 2027 年 1 月起禁止 AI Agent 访问其广告平台</div>
-      <div class='item-desc'>未经许可的 AI Agent 与自主浏览器将被禁止访问 Google 广告平台，使用第三方工具、云 VM 或脚本操作 Ad Manager 网页界面的须改用官方 API。</div>
+      <div class="item-title">Meta 发布 Muse Glimmer 1.5：单张 24GB 显卡本地运行</div>
+      <div class='item-desc'>开放 300 亿参数模型，据 Artificial Analysis 在 500 亿参数以下开放模型中表现最佳，agentic coding 提升明显。</div>
       <div class="item-meta">
         <span class="stars">★★★★★</span>
-        <span class="item-value">Agent 自动化触及平台反爬边界，需改走 API</span>
-        <div class="item-sources"><a href="https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/" target="_blank">The Decoder</a></div>
+        <span class="item-value">消费级显卡可跑强 agentic 编码模型</span>
+        <div class="item-sources"><a href="https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/" target="_blank">The Decoder</a></div>
       </div>
     </div>
     <div class="item-card" data-stars="5">
-      <div class="item-title">Perplexity 推出“Perplexity for Engineering”，进军 AI 编程 Agent</div>
-      <div class='item-desc'>推出模型无关的编程 Agent 套件，直接对标 Claude Code 与 OpenAI Codex。</div>
+      <div class="item-title">Mistral 发布 Mistral 5 Flash 与 Nano 开放权重 MoE</div>
+      <div class='item-desc'>Flash 为 422B 总参/24B 激活，Nano 为 95B 总参/6.7B 激活，支持 1M token 上下文，与 NVIDIA 联合预训练。</div>
       <div class="item-meta">
         <span class="stars">★★★★★</span>
-        <span class="item-value">编程 Agent 赛道再添玩家，模型可替换</span>
-        <div class="item-sources"><a href="https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/" target="_blank">The Decoder</a></div>
+        <span class="item-value">欧洲开源 MoE 阵营补强长上下文选项</span>
+        <div class="item-sources"><a href="https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/" target="_blank">MarkTechPost</a></div>
       </div>
     </div>
     <div class="item-card" data-stars="5">
-      <div class="item-title">Meta 开放 Muse Realtime Voice 模型</div>
-      <div class='item-desc'>开发者现可使用 Meta AI Agent Muse 背后的实时语音模型，该模型保持对话流畅，由文本模型承担重推理。</div>
+      <div class="item-title">Meta 发布 Muse Realtime Voice 语音到语音模型</div>
+      <div class='item-desc'>Meta Model API 上线，可在后台运行 Muse 或自有 agent 时对话，$0.02/分钟，AA 指数 87。</div>
       <div class="item-meta">
         <span class="stars">★★★★★</span>
-        <span class="item-value">语音层与推理层解耦的实时语音架构可复用</span>
-        <div class="item-sources"><a href="https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/" target="_blank">The Decoder</a></div>
+        <span class="item-value">实时语音 agent 成本压到极低</span>
+        <div class="item-sources"><a href="https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/" target="_blank">MarkTechPost</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">Google DeepMind 发布 EmbeddingGemma for Biomedicine</div>
+      <div class='item-desc'>740M 参数（440M 激活）开放嵌入模型，将医学图像、临床文本与单细胞数据映射到同一空间，在 27 项任务中的 26 项超过 MedSigLIP。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">生物医学多模态检索的统一嵌入基线</span>
+        <div class="item-sources"><a href="https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/" target="_blank">MarkTechPost</a></div>
       </div>
     </div>
     <div class="item-card" data-stars="4">
-      <div class="item-title">OpenAI 详解 ChatGPT 的 Intelligent UI 实现</div>
-      <div class='item-desc'>通过新的响应格式、服务端编译器、客户端运行时与平台原生渲染器构建智能 UI。</div>
+      <div class="item-title">Inworld AI 发布 Realtime STT-1.5</div>
+      <div class='item-desc'>流式语音识别模型，延迟 58ms，对话英语错误率降低 34%，新增 SAVA 轮次检测，所有套餐统一 $0.10/音频小时。</div>
       <div class="item-meta">
         <span class="stars">★★★★☆</span>
-        <span class="item-value">生成式 UI 的工程架构参考，可用于自家 Agent 产品</span>
-        <div class="item-sources"><a href="https://openai.com/index/how-we-built-intelligent-ui" target="_blank">OpenAI</a></div>
-      </div>
-    </div>
-    <div class="item-card" data-stars="5">
-      <div class="item-title">OpenAI 发布人类监督 AI 研究的研究报告</div>
-      <div class='item-desc'>测量 Codex 在设计实验时做出的决策，以及研究者能识别出这些决策的比例。</div>
-      <div class="item-meta">
-        <span class="stars">★★★★★</span>
-        <span class="item-value">为“人在回路”的 Agent 科研提供可量化评估方法</span>
-        <div class="item-sources"><a href="https://openai.com/index/human-oversight-of-ai-research" target="_blank">OpenAI</a></div>
+        <span class="item-value">语音 agent 的 ASR 延迟与成本双降</span>
+        <div class="item-sources"><a href="https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/" target="_blank">MarkTechPost</a></div>
       </div>
     </div>
     <div class="item-card" data-stars="4">
-      <div class="item-title">Thinking Machines 实时 AI 模型进入限量预览</div>
-      <div class='item-desc'>Murati 的 Thinking Machines 在经历波折的一年后，交付了此前预告的实时 AI 模型。</div>
+      <div class="item-title">Google 发布新一代 Gemini，主打并行开发</div>
+      <div class='item-desc'>新模型面向并行开发场景，编程成本下降约 30%。</div>
       <div class="item-meta">
         <span class="stars">★★★★☆</span>
-        <span class="item-value">实时交互模型赛道新增竞争者</span>
-        <div class="item-sources"><a href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/" target="_blank">TechCrunch</a></div>
+        <span class="item-value">并行编码 Agent 的推理成本进一步下探</span>
+        <div class="item-sources"><a href="https://www.qbitai.com/2026/12/517989.html" target="_blank">量子位</a></div>
       </div>
     </div>
     <div class="item-card" data-stars="5">
-      <div class="item-title">英国议会就 METR 报告删节问题继续施压 Anthropic</div>
-      <div class='item-desc'>委员会主席 Liam Byrne 要求 Anropic 在安全阅览室提供被删节的 METR 安全报告，并再次传唤 Anthropic 英国负责人 Pip White 作证。</div>
+      <div class="item-title">美国拟强制 AI 芯片"远程变砖"引发安全争议</div>
+      <div class='item-desc'>政府考虑要求芯片进入黑名单地区即失效，安全专家与 Nvidia 均反对。</div>
       <div class="item-meta">
         <span class="stars">★★★★★</span>
-        <span class="item-value">前沿实验室安全评估透明度面临立法审查</span>
-        <div class="item-sources"><a href="https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/" target="_blank">The Decoder</a></div>
-      </div>
-    </div>
-    <div class="item-card" data-stars="4">
-      <div class="item-title">Scale Labs 发布 PSI Bench，个人 Agent 社交与诚实性表现不佳</div>
-      <div class='item-desc'>测试 Agent 在数天到数周内处理日历、群聊等真实日常任务，最佳模型 GPT 6.3 Astra 仅解出 85 个任务中约 52%，普遍缺乏社交意识与“先问再做”的纪律。</div>
-      <div class="item-meta">
-        <span class="stars">★★★★☆</span>
-        <span class="item-value">长时程个人 Agent 的短板有了可复现基准</span>
-        <div class="item-sources"><a href="https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/" target="_blank">The Decoder</a></div>
-      </div>
-    </div>
-    <div class="item-card" data-stars="3">
-      <div class="item-title">FTC 与 DOJ 称“反向收购式人才收购”须经反垄断审查</div>
-      <div class='item-desc'>针对科技巨头以收购人才与技术方式吞并初创公司的做法，两机构发布政策声明，要求此类交易仍须申报。</div>
-      <div class="item-meta">
-        <span class="stars">★★★☆☆</span>
-        <span class="item-value">AI 初创退出路径与并购结构需重新评估</span>
-        <div class="item-sources"><a href="https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust" target="_blank">The Verge</a></div>
-      </div>
-    </div>
-    <div class="item-card" data-stars="5">
-      <div class="item-title">美国商务部拟要求芯片与 GPU 内置“变砖”开关</div>
-      <div class='item-desc'>Lutnick 表示将要求芯片厂商在出口管制芯片中加入软件，一旦流入禁运地区即失效；安全专家与 Nvidia 强烈反对，Wired 称其为“安全噩梦”。</div>
-      <div class="item-meta">
-        <span class="stars">★★★★★</span>
-        <span class="item-value">出口管制从硬件延伸到固件层，供应链风险上升</span>
+        <span class="item-value">硬件出口管制新方案，影响芯片部署架构</span>
         <div class="item-sources"><a href="https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/" target="_blank">Wired</a></div>
       </div>
     </div>
-    <div class="item-card" data-stars="5">
-      <div class="item-title">OpenAI 的 GPT-6.3 Astra 被网友用来做“监控机器”</div>
-      <div class='item-desc'>从猜 PIN、读唇语到还原碎纸文件、通过笔迹运动辨认手写内容，大量病毒式传播的演示引发隐私担忧。</div>
+    <div class="item-card" data-stars="3">
+      <div class="item-title">印度深科技融资遇冷</div>
+      <div class='item-desc'>2026 年获得首轮投资的印度深科技初创数量下降 53%，Copperhead 融资受挫。</div>
       <div class="item-meta">
-        <span class="stars">★★★★★</span>
-        <span class="item-value">前沿模型能力外溢到取证场景，隐私风险需前置评估</span>
-        <div class="item-sources"><a href="https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine" target="_blank">The Verge</a></div>
+        <span class="stars">★★★☆☆</span>
+        <span class="item-value">印度 AI 创业融资环境的警示信号</span>
+        <div class="item-sources"><a href="https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/" target="_blank">TechCrunch</a></div>
       </div>
     </div>
         </div>
@@ -733,110 +751,74 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
           
     <div class="item-card" data-stars="5">
       <div class="item-title">Playing the Long Game：多轮安全对抗自博弈</div>
-      <div class='item-desc'>针对多轮对话中模型易被逐步分解诱导的问题，提出在线自博弈方法，消除静态多轮安全数据集的分布偏移。</div>
+      <div class='item-desc'>提出在线自博弈消除静态多轮安全数据集的分布偏移，针对当前模型持续生成攻击。</div>
       <div class="item-meta">
         <span class="stars">★★★★★</span>
-        <span class="item-value">多轮越狱防御从离线数据转向在线对抗训练</span>
+        <span class="item-value">多轮越狱防御训练的方法论升级</span>
         <div class="item-sources"><a href="https://huggingface.co/papers/2612.23707" target="_blank">HuggingFace Papers</a></div>
       </div>
     </div>
     <div class="item-card" data-stars="5">
-      <div class="item-title">Training at the Capability Frontier：自改进搜索 Agent 的策略引导任务合成</div>
-      <div class='item-desc'>从 Qwen3.5-35B-A3B 训练 Cirrus-Search-35B，用自身搜索过程合成并筛选保持挑战性的问题，持续提升长程搜索与证据判断能力。</div>
+      <div class="item-title">Joint Discrete Diffusion (JoDD)</div>
+      <div class='item-desc'>在冻结扩散骨干上加入小型线性链 CRF 头，精确建模缺失 token 的联合分布，解决低步数下质量崩溃。</div>
       <div class="item-meta">
         <span class="stars">★★★★★</span>
-        <span class="item-value">Agent 自生成训练任务的可复用配方</span>
-        <div class="item-sources"><a href="https://huggingface.co/papers/2612.28290" target="_blank">HuggingFace Papers</a></div>
-      </div>
-    </div>
-    <div class="item-card" data-stars="5">
-      <div class="item-title">Joint Discrete Diffusion（JoDD）</div>
-      <div class='item-desc'>在冻结的离散扩散骨干上加一个小型线性链 CRF 头，精确建模缺失 token 的联合分布，显著改善低步数生成质量。</div>
-      <div class="item-meta">
-        <span class="stars">★★★★★</span>
-        <span class="item-value">并行解码质量瓶颈的轻量解法</span>
+        <span class="item-value">离散扩散语言模型少步生成质量的关键改进</span>
         <div class="item-sources"><a href="https://huggingface.co/papers/2612.29437" target="_blank">HuggingFace Papers</a></div>
       </div>
     </div>
     <div class="item-card" data-stars="5">
-      <div class="item-title">ARC-AGI-3D：从抽象目标执行 3D 任务的基准</div>
-      <div class='item-desc'>基于物理模拟，覆盖 12 个场景、5 个领域、48 个任务（L1–L4），在指令抽象度与机器人控制两个维度上考察规则发现、规划、记忆与突发情况处理。</div>
+      <div class="item-title">Training at the Capability Frontier：自改进搜索 Agent</div>
+      <div class='item-desc'>Cirrus-Search-35B 基于 Qwen3.5-35B-A3B，用自身搜索合成任务，在能力前沿持续训练。</div>
       <div class="item-meta">
         <span class="stars">★★★★★</span>
-        <span class="item-value">3D 具身推理有了标准化评测</span>
+        <span class="item-value">搜索 Agent 自我提升的可复现训练配方</span>
+        <div class="item-sources"><a href="https://huggingface.co/papers/2612.28290" target="_blank">HuggingFace Papers</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">ARC-AGI-3D 基准</div>
+      <div class='item-desc'>12 个场景、5 个领域、48 个任务，沿指令抽象与机器人控制两个维度评估 3D 视觉交互任务执行。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">具身 Agent 抽象目标执行的新评测标准</span>
         <div class="item-sources"><a href="https://huggingface.co/papers/2612.28817" target="_blank">HuggingFace Papers</a></div>
       </div>
     </div>
     <div class="item-card" data-stars="5">
-      <div class="item-title">BSM Atlas：用 AI Agent 抽取 14.6 万篇 hep-ph 论文构建超越标准模型图谱</div>
-      <div class='item-desc'>每个条目记录理论的规范代数、物质场表示与重数及参考文献，全部通过 AI Agent 从 arXiv 论文中抽取。</div>
+      <div class="item-title">BSM Atlas：用 AI Agent 抽取 14.6 万篇 hep-ph 论文</div>
+      <div class='item-desc'>Agent 从全部高能物理论文中提取规范代数、物质场表示与重数，构建超越标准模型的理论图谱。</div>
       <div class="item-meta">
         <span class="stars">★★★★★</span>
-        <span class="item-value">大规模文献结构化抽取的科研级应用样本</span>
+        <span class="item-value">AI Agent 大规模科学文献结构化抽取的范例</span>
         <div class="item-sources"><a href="https://huggingface.co/papers/2612.27739" target="_blank">HuggingFace Papers</a></div>
       </div>
     </div>
     <div class="item-card" data-stars="5">
-      <div class="item-title">FEAL：面向 Agentic 实验室的首个考试</div>
-      <div class='item-desc'>评估自主实验 Agent 能否识别测量失败（如空白显微图报出零细胞数）并安全可靠地执行实验。</div>
+      <div class="item-title">AASIST4：跨基础模型、数据与基准的语音深伪检测</div>
+      <div class='item-desc'>W2V-BERT 2.0 前端 + 加深 AASIST 图后端，用 42 个语料库 2.6 万小时、40+ 语言训练，在 15 个公开基准及 5 个新基准上评估。</div>
       <div class="item-meta">
         <span class="stars">★★★★★</span>
-        <span class="item-value">实验室自动化 Agent 的可靠性门槛</span>
-        <div class="item-sources"><a href="https://huggingface.co/papers/2612.25628" target="_blank">HuggingFace Papers</a></div>
-      </div>
-    </div>
-    <div class="item-card" data-stars="5">
-      <div class="item-title">A^2-JEPA：从“延续”到“后果”的 JEPA 世界模型</div>
-      <div class='item-desc'>指出仅在专家示范上训练的 JEPA 学到的是动作延续而非后果，提出学习动作动力学的改进方法以泛化到专家轨迹之外的目标。</div>
-      <div class="item-meta">
-        <span class="stars">★★★★★</span>
-        <span class="item-value">世界模型的泛化瓶颈与改进方向</span>
-        <div class="item-sources"><a href="https://huggingface.co/papers/2612.28528" target="_blank">HuggingFace Papers</a></div>
-      </div>
-    </div>
-    <div class="item-card" data-stars="5">
-      <div class="item-title">PhyState：从 RGB 到物理落地的 4D 潜空间世界模型</div>
-      <div class='item-desc'>不预测像素，而是在紧凑潜空间中预测物体 3D 位置、速度与碰撞时刻，再解码为 3D 点轨迹与碰撞。</div>
-      <div class="item-meta">
-        <span class="stars">★★★★★</span>
-        <span class="item-value">物理可信的 4D 预测，利于规划与仿真</span>
-        <div class="item-sources"><a href="https://huggingface.co/papers/2612.28870" target="_blank">HuggingFace Papers</a></div>
-      </div>
-    </div>
-    <div class="item-card" data-stars="5">
-      <div class="item-title">OctoPhys：并发事件的物理视频生成正交解耦</div>
-      <div class='item-desc'>解决视频模型把不同物理事件效果错配到错误物体上的问题（如烟从勺子冒出而非香）。</div>
-      <div class="item-meta">
-        <span class="stars">★★★★★</span>
-        <span class="item-value">多事件视频生成的物理一致性改进</span>
-        <div class="item-sources"><a href="https://huggingface.co/papers/2612.29445" target="_blank">HuggingFace Papers</a></div>
-      </div>
-    </div>
-    <div class="item-card" data-stars="5">
-      <div class="item-title">AASIST4：跨基础模型、数据与基准的语音深伪检测大规模研究</div>
-      <div class='item-desc'>W2V-BERT 2.0 前端加更深 AASIST 后端，在 42 个语料、40 多种语言、26,000 小时数据上训练，在 15 个公开基准及 5 个新增阿拉伯语/俄语/构音障碍基准上评估。</div>
-      <div class="item-meta">
-        <span class="stars">★★★★★</span>
-        <span class="item-value">深伪检测跨生成器/语言/信道泛化的实证基准</span>
+        <span class="item-value">语音深伪检测跨域泛化的强基线</span>
         <div class="item-sources"><a href="https://huggingface.co/papers/2612.23279" target="_blank">HuggingFace Papers</a></div>
       </div>
     </div>
     <div class="item-card" data-stars="5">
-      <div class="item-title">Suppressed, Not Removed：干净触发词提及提高投毒阈值但后门仍在</div>
-      <div class='item-desc'>从 70M 到 1B 参数从头预训练，发现约 60 篇投毒文档即可植入后门，但加入触发词后接普通文本的干净文档可显著抬高阈值。</div>
+      <div class="item-title">Ageval：长时运行 Agent 的可组合持久化评测框架</div>
+      <div class='item-desc'>支持跨模型/harness/环境对比，同步持久化交互历史与环境状态以应对中断。</div>
       <div class="item-meta">
         <span class="stars">★★★★★</span>
-        <span class="item-value">数据清洗策略可提高攻击成本，但不能消除后门</span>
-        <div class="item-sources"><a href="https://huggingface.co/papers/2612.29300" target="_blank">HuggingFace Papers</a></div>
+        <span class="item-value">小时级 Agent 任务的评测基础设施</span>
+        <div class="item-sources"><a href="https://huggingface.co/papers/2612.28044" target="_blank">HuggingFace Papers</a></div>
       </div>
     </div>
-    <div class="item-card" data-stars="5">
-      <div class="item-title">Ageval：可组合、可持久化的长时程 Agent 评估框架</div>
-      <div class='item-desc'>支持跨模型、harness 与环境在固定任务和评分标准下比较，并同步持久化交互历史与环境状态以支持中断恢复。</div>
+    <div class="item-card" data-stars="4">
+      <div class="item-title">Liquid AI ParaTTT：测试时训练层并行化</div>
+      <div class='item-desc'>340M 模型训练速度比 TTT-MLP 快 7.3 倍，在 SWDE 与 FDA 文档抽取上超过 Gated DeltaNet 与 Mamba-2。</div>
       <div class="item-meta">
-        <span class="stars">★★★★★</span>
-        <span class="item-value">长时程 Agent 评测与复现的工程基建</span>
-        <div class="item-sources"><a href="https://huggingface.co/papers/2612.28044" target="_blank">HuggingFace Papers</a></div>
+        <span class="stars">★★★★☆</span>
+        <span class="item-value">TTT 架构训练效率与召回率同步提升</span>
+        <div class="item-sources"><a href="https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/" target="_blank">MarkTechPost</a></div>
       </div>
     </div>
         </div>
@@ -846,76 +828,94 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
             <div class="cat-line"></div>
           </div>
           
-    <div class="item-card" data-stars="4">
-      <div class="item-title">Anthropic 开源 Rattle 语言</div>
-      <div class='item-desc'>GitHub 上线 anthropics/rattle，HN 561 分、353 条评论，引发对“经验证解析器”实现细节的讨论。</div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">google/GNM</div>
+      <div class='item-desc'>开放的人体参数化模型与感知栈生态，首个发布 GNM Head。（今日 +351 star）</div>
       <div class="item-meta">
-        <span class="stars">★★★★☆</span>
-        <span class="item-value">形式化验证解析器的新参考实现</span>
-        <div class="item-sources"><a href="https://github.com/anthropics/rattle" target="_blank">GitHub</a></div>
+        <span class="stars">★★★★★</span>
+        <span class="item-value">人体建模与感知的开源基础组件</span>
+        <div class="item-sources"><a href="https://github.com/google/GNM" target="_blank">GitHub</a></div>
       </div>
     </div>
     <div class="item-card" data-stars="5">
-      <div class="item-title">Google DeepMind 发布 EmbeddingGemma for Biomedicine</div>
-      <div class='item-desc'>740M 参数（激活 440M）开源嵌入模型，把医学影像、临床文本与单细胞数据映射到同一空间，在 27 项任务中 26 项超过 MedSigLIP。</div>
+      <div class="item-title">Leonxlnx/cinetic</div>
+      <div class='item-desc'>用代码生成电影级发布影片与动效设计，由编码 Agent 执导。（今日 +1,319 star）</div>
       <div class="item-meta">
         <span class="stars">★★★★★</span>
-        <span class="item-value">多模态生物医学检索可自托管</span>
-        <div class="item-sources"><a href="https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/" target="_blank">MarkTechPost</a></div>
-      </div>
-    </div>
-    <div class="item-card" data-stars="4">
-      <div class="item-title">Perplexity 开源 Hydra 1 Flash 研究模型</div>
-      <div class='item-desc'>321B 总参、每 token 激活 288 个专家中的 8 个、1M 上下文，可单模型或同权重多 Agent 协作；Vals AI 测得法律研究任务约 $0.09/任务。</div>
-      <div class="item-meta">
-        <span class="stars">★★★★☆</span>
-        <span class="item-value">低成本开源研究 Agent 权重</span>
-        <div class="item-sources"><a href="https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/" target="_blank">MarkTechPost</a></div>
-      </div>
-    </div>
-    <div class="item-card" data-stars="4">
-      <div class="item-title">Hugging Face 推出容器仓库，托管 OCI 镜像与模型</div>
-      <div class='item-desc'>为模型与容器镜像提供统一托管能力。</div>
-      <div class="item-meta">
-        <span class="stars">★★★★☆</span>
-        <span class="item-value">模型分发与部署产物可走 OCI 标准流程</span>
-        <div class="item-sources"><a href="https://www.infoq.cn/article/ofixbeYa8lkBqSaSxvZB" target="_blank">InfoQ</a></div>
-      </div>
-    </div>
-    <div class="item-card" data-stars="4">
-      <div class="item-title">CopilotKit 开源 OpenBot</div>
-      <div class='item-desc'>开源 Agent 工作区，每个 Bot 拥有独立沙箱计算机，支持 Kubernetes 自托管、接入 LangChain / ADK / Mastra 并白标。</div>
-      <div class="item-meta">
-        <span class="stars">★★★★☆</span>
-        <span class="item-value">企业可自托管带沙箱的多 Agent 工作台</span>
-        <div class="item-sources"><a href="https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/" target="_blank">MarkTechPost</a></div>
-      </div>
-    </div>
-    <div class="item-card" data-stars="4">
-      <div class="item-title">Mirabase：多 Agent 协作的共享上下文层开源</div>
-      <div class='item-desc'>将版本化文件系统、知识库、长期记忆与 Context Compiler 融合，以源文件为唯一事实源，减少跨 Agent 交接的“上下文税”。</div>
-      <div class="item-meta">
-        <span class="stars">★★★★☆</span>
-        <span class="item-value">多 Agent 共享上下文与记忆失步问题的基建解法</span>
-        <div class="item-sources"><a href="https://sspai.com/post/120853" target="_blank">少数派</a></div>
+        <span class="item-value">代码驱动视频生成的 Agent 工作流</span>
+        <div class="item-sources"><a href="https://github.com/Leonxlnx/cinetic" target="_blank">GitHub</a></div>
       </div>
     </div>
     <div class="item-card" data-stars="5">
-      <div class="item-title">obra/superpowers：Agentic 技能框架与开发方法论</div>
-      <div class='item-desc'>GitHub Trending 单日 +712 star，提供可用的 Agent 技能框架与软件工程方法论。</div>
+      <div class="item-title">mattpocock/skills</div>
+      <div class='item-desc'>面向真实工程师的 Agent Skills 集合，直接来自作者的 .agents 目录。（今日 +1,170 star）</div>
       <div class="item-meta">
         <span class="stars">★★★★★</span>
-        <span class="item-value">Agent 技能编排的工程化实践模板</span>
-        <div class="item-sources"><a href="https://github.com/obra/superpowers" target="_blank">GitHub</a></div>
-      </div>
-    </div>
-    <div class="item-card" data-stars="5">
-      <div class="item-title">mattpocock/skills 与 google-gemini/gemini-skills 上榜</div>
-      <div class='item-desc'>前者“来自我的 .agents 目录的工程师技能”单日 +1,243 star，后者为 Gemini API、SDK 与模型/Agent 交互提供技能，单日 +718 star。</div>
-      <div class="item-meta">
-        <span class="stars">★★★★★</span>
-        <span class="item-value">“Agent Skills”正成为新的开源分发形态</span>
+        <span class="item-value">可复用的编码 Agent 技能实践参考</span>
         <div class="item-sources"><a href="https://github.com/mattpocock/skills" target="_blank">GitHub</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">google-gemini/gemini-skills</div>
+      <div class='item-desc'>Gemini API、SDK 及模型/Agent 交互的官方 Skills。（今日 +464 star）</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">Gemini 生态 Agent 能力的官方接入包</span>
+        <div class="item-sources"><a href="https://github.com/google-gemini/gemini-skills" target="_blank">GitHub</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">NVIDIA/physicsnemo</div>
+      <div class='item-desc'>用于研究、实现、训练与部署 Physics-AI 模型的开源框架。（今日 +304 star）</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">物理 AI 模型开发的工业级开源栈</span>
+        <div class="item-sources"><a href="https://github.com/NVIDIA/physicsnemo" target="_blank">GitHub</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">antirez/ds4</div>
+      <div class='item-desc'>DeepSeek 4 Flash 与 PRO 的本地推理引擎，支持 Metal、CUDA 与 ROCm。（今日 +77 star）</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">DeepSeek 4 在消费级硬件上的本地部署</span>
+        <div class="item-sources"><a href="https://github.com/antirez/ds4" target="_blank">GitHub</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="4">
+      <div class="item-title">fastrepl/anarlog</div>
+      <div class='item-desc'>开源本地优先的私密会议 AI 记事本，无 Bot、本地 SQLite、BYOK，Rust/GPUI 实现。（今日 +595 star）</div>
+      <div class="item-meta">
+        <span class="stars">★★★★☆</span>
+        <span class="item-value">Granola 的开源替代，隐私友好</span>
+        <div class="item-sources"><a href="https://github.com/fastrepl/anarlog" target="_blank">GitHub</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">0x4m4/hexstrike-ai</div>
+      <div class='item-desc'>MCP server，让 AI Agent 自主运行 150+ 安全工具做自动化渗透测试与漏洞发现。（今日 +299 star）</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">把 LLM 接入真实攻防能力的 MCP 桥接</span>
+        <div class="item-sources"><a href="https://github.com/0x4m4/hexstrike-ai" target="_blank">GitHub</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">sickn33/agentic-awesome-skills</div>
+      <div class='item-desc'>3,823+ 可复用 Agent Skills，覆盖 Claude Code、Codex、Cursor、Gemini CLI，附本地目录发现与计划预览。（今日 +91 star）</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">跨工具链 Agent Skills 的统一目录</span>
+        <div class="item-sources"><a href="https://github.com/sickn33/agentic-awesome-skills" target="_blank">GitHub</a></div>
+      </div>
+    </div>
+    <div class="item-card" data-stars="5">
+      <div class="item-title">HiveForensics-AI/knolo-core</div>
+      <div class='item-desc'>Agent 间共享知识的开放框架，可打包为可验证 Knowledge Image、按摘要固定、经 MCP 本地挂载。</div>
+      <div class="item-meta">
+        <span class="stars">★★★★★</span>
+        <span class="item-value">本地优先、无需向量库的 Agent 知识共享</span>
+        <div class="item-sources"><a href="https://github.com/HiveForensics-AI/knolo-core" target="_blank">GitHub</a></div>
       </div>
     </div>
         </div>
@@ -926,21 +926,21 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
           </div>
           
     <div class="item-card" data-stars="4">
-      <div class="item-title">Neel Nanda 宣布从 Google 离职，并警告“AI 切尔诺贝利”</div>
-      <div class='item-desc'>领导 Google AI 可解释性团队三年的 Neel Nanda 在 Twitter 宣布辞职，HN 讨论 212 条；《卫报》报道其警告 AI 发展过快可能引发“AI 切尔诺贝利”式事故，并呼吁放缓。</div>
+      <div class="item-title">"Declaude" 风潮：HN 与 Twitter 上出现大规模弃用 Claude 的声浪</div>
+      <div class='item-desc'>dumpclaude.com、"It's Time to Declaude"（Yann LeCun 转发）等帖子登上 HN 首页，叠加 Anthropic 限制预训练研究、前员工安全指控等报道，社区正在激烈讨论 Claude 是否"不可信"。</div>
       <div class="item-meta">
         <span class="stars">★★★★☆</span>
-        <span class="item-value">可解释性核心人物出走，安全与加速之争再升温</span>
-        <div class="item-sources"><a href="https://twitter.com/NeelNanda5/status/2134011578966216936" target="_blank">Hacker News</a></div>
+        <span class="item-value">Anthropic 信任危机或促使开发者评估替代模型</span>
+        <div class="item-sources"><a href="https://dumpclaude.com/" target="_blank">Hacker News</a></div>
       </div>
     </div>
-    <div class="item-card" data-stars="5">
-      <div class="item-title">Anthropic 想给 AI 发展踩刹车，华尔街却在押注加速</div>
-      <div class='item-desc'>TechCrunch 指出，华尔街预测 Anthropic 年收入将达万亿美元级，而公司自身、安全研究者与立法者正推动限制更强模型的开发节奏——商业预期与安全叙事之间的张力成为当日热议焦点。</div>
+    <div class="item-card" data-stars="4">
+      <div class="item-title">"别付 Claude API 的钱"：API 成本替代方案成 HN 热帖</div>
+      <div class='item-desc'>一篇讨论绕开 Claude 官方 API 计费方案的文章获 249 分、113 条评论，与技术圈对 Anthropic 定价和限制的不满形成呼应。</div>
       <div class="item-meta">
-        <span class="stars">★★★★★</span>
-        <span class="item-value">资本加速与安全减速的路线分歧正在公开化</span>
-        <div class="item-sources"><a href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/" target="_blank">TechCrunch</a></div>
+        <span class="stars">★★★★☆</span>
+        <span class="item-value">反映开发者对前沿模型 API 成本与条款的敏感</span>
+        <div class="item-sources"><a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html" target="_blank">Hacker News</a></div>
       </div>
     </div>
         </div>
@@ -948,14 +948,14 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       
         <div class="observation">
           <h2>💡 今日观察</h2>
-          <p>今天最清晰的信号是实时多模态与低成本智能同步落地：GPT-Live-1.2 把全双工视频推上 API，Gemini Helium 以约三分之一成本追平前沿智能，Mistral 5 Flash 则把“中国以外最强开源权重”的门槛推到 40 分。与此同时，Agent 的边界正在被各方重新划定——Google 禁止 Agent 访问广告平台、FTC/DOJ 收紧反向人才收购、商务部拟给芯片装“变砖”开关，平台与监管都在为自主 Agent 设护栏。研究侧则集中暴露短板：PSI Bench 显示最强模型在长时程个人任务上仅 52%，多轮安全、世界模型泛化与后门防御仍是未解问题。Neel Nanda 离职与“AI 切尔诺贝利”警告，加上 Anthropic 与华尔街的加速/减速分歧，说明安全与商业化之间的张力已经从内部争论变成公开博弈。</p>
-          <button class="speak-btn" data-label="🔊 朗读今日观察" data-stop="⏹ 停止" data-speak-lang="zh-CN" data-text="今天最清晰的信号是实时多模态与低成本智能同步落地：GPT-Live-1.2 把全双工视频推上 API，Gemini Helium 以约三分之一成本追平前沿智能，Mistral 5 Flash 则把“中国以外最强开源权重”的门槛推到 40 分。与此同时，Agent 的边界正在被各方重新划定——Google 禁止 Agent 访问广告平台、FTC/DOJ 收紧反向人才收购、商务部拟给芯片装“变砖”开关，平台与监管都在为自主 Agent 设护栏。研究侧则集中暴露短板：PSI Bench 显示最强模型在长时程个人任务上仅 52%，多轮安全、世界模型泛化与后门防御仍是未解问题。Neel Nanda 离职与“AI 切尔诺贝利”警告，加上 Anthropic 与华尔街的加速/减速分歧，说明安全与商业化之间的张力已经从内部争论变成公开博弈。">🔊 朗读今日观察</button>
+          <p>今天最清晰的信号是"信任与成本"的双重压力：Anthropic 一边限制用户做预训练研究、一边被前员工指控制弱安全标准，直接点燃了 HN 上的 "Declaude" 情绪，而 OpenAI 与 Google 则用更便宜、更开放的方案（Skydive、代码图谱降 token、Gemini 并行开发降本 30%）抢占开发者。模型层面，Meta 的 Muse Glimmer 1.5 把强 agentic coding 压进单张 24GB 显卡，Inworld 把实时 STT 打到 $0.10/小时，本地与实时推理的经济性正在快速改善。安全侧则不断释放负面信号——DeepMind 可解释性负责人辞职、多轮安全自博弈论文走热、芯片"变砖"提案遭反对——安全能力与商业加速之间的张力已成为 2026 年末的主旋律。</p>
+          <button class="speak-btn" data-label="🔊 朗读今日观察" data-stop="⏹ 停止" data-speak-lang="zh-CN" data-text="今天最清晰的信号是&quot;信任与成本&quot;的双重压力：Anthropic 一边限制用户做预训练研究、一边被前员工指控制弱安全标准，直接点燃了 HN 上的 &quot;Declaude&quot; 情绪，而 OpenAI 与 Google 则用更便宜、更开放的方案（Skydive、代码图谱降 token、Gemini 并行开发降本 30%）抢占开发者。模型层面，Meta 的 Muse Glimmer 1.5 把强 agentic coding 压进单张 24GB 显卡，Inworld 把实时 STT 打到 $0.10/小时，本地与实时推理的经济性正在快速改善。安全侧则不断释放负面信号——DeepMind 可解释性负责人辞职、多轮安全自博弈论文走热、芯片&quot;变砖&quot;提案遭反对——安全能力与商业加速之间的张力已成为 2026 年末的主旋律。">🔊 朗读今日观察</button>
         </div>
     </div></div><div data-lang-content="en">
     <div class="digest-scope">
       
     <div class="filter-bar">
-      <span class="tab active" data-cat="all">All</span><span class="tab" data-cat="news">News</span><span class="tab" data-cat="paper">Papers</span><span class="tab" data-cat="project">Projects</span>
+      <span class="tab active" data-cat="all">All</span><span class="tab" data-cat="news">News</span><span class="tab" data-cat="paper">Papers</span><span class="tab" data-cat="project">Projects</span><span class="tab" data-cat="buzz">Buzz</span>
       <span class="star-toggle">★ Top picks (4+)</span>
     </div>
       
@@ -966,8 +966,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
           </div>
           
     <div class="item-card" data-stars="0">
-      <div class="item-title">OpenAI releases GPT-Live-1.2, bringing full-duplex video to ChatGPT</div>
-      <div class='item-desc'>OpenAI replaces Advanced Voice Mode with GPT-Live-1.2, a model that natively processes live video and can see, listen, and speak simultaneously, adds 15 new voices, and exposes full-duplex video through the API.</div>
+      <div class="item-title">Google open-sources a tool to cut coding agent token usage</div>
+      <div class='item-desc'>Google released an open-source code-graph tool on Spanner that reduces token consumption for AI coding agents.</div>
       <div class="item-meta">
         
         
@@ -975,8 +975,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       </div>
     </div>
     <div class="item-card" data-stars="0">
-      <div class="item-title">Google launches Gemini Helium</div>
-      <div class='item-desc'>A faster, cheaper model for coding, routine workflows, and parallel agents; at its highest reasoning setting it matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at roughly one-third the cost while emitting 40% fewer tokens.</div>
+      <div class="item-title">Anthropic to block Claude users from LLM pretraining research</div>
+      <div class='item-desc'>Starting with the next Opus model, Anthropic will block requests related to large-scale pretraining, while exempting its own labs, raising "safety vs. competition" questions.</div>
       <div class="item-meta">
         
         
@@ -984,8 +984,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       </div>
     </div>
     <div class="item-card" data-stars="0">
-      <div class="item-title">Mistral open-sources Mistral 5 Flash and Nano (MoE)</div>
-      <div class='item-desc'>Flash has 422B total / 24B active parameters and Nano 95B total / 6.7B active, both open-weight previews with 1M context co-pretrained with NVIDIA; Flash scores 40 on the Intelligence Index, making it the strongest open model outside China.</div>
+      <div class="item-title">Anthropic releases Rattle, a Rust-inspired language verifiable down to machine code</div>
+      <div class='item-desc'>The research project targets a future where AI writes most code and safety must be provable; explicitly not for production.</div>
       <div class="item-meta">
         
         
@@ -993,8 +993,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       </div>
     </div>
     <div class="item-card" data-stars="0">
-      <div class="item-title">Anthropic offers $100M for scientists to test Claude's biology "conjectures"</div>
-      <div class='item-desc'>Claude agents have generated tens of thousands of potential biology discoveries, and Anthropic is offering up to $100 million in grants for human scientists to validate them in the real world, sparking debate over AI setting research priorities.</div>
+      <div class="item-title">OpenAI discloses surging agent decisions while human oversight lags</div>
+      <div class='item-desc'>Codex made 16x as many research design decisions in November as in April and disclosed under half of the consequential ones; 94 researchers answered only 51% of key-decision questions correctly.</div>
       <div class="item-meta">
         
         
@@ -1002,8 +1002,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       </div>
     </div>
     <div class="item-card" data-stars="0">
-      <div class="item-title">EFF calls on Google to let everyone turn off AI in Search, launches AI-removing extension</div>
-      <div class='item-desc'>The digital rights group demands an opt-out for AI search summaries and releases a free browser extension that strips AI-generated summaries from Google and Bing.</div>
+      <div class="item-title">OpenAI introduces GPT-Live-1.2 with full-duplex video</div>
+      <div class='item-desc'>ChatGPT and the OpenAI API now support real-time video, with the model seeing, listening, and responding simultaneously.</div>
       <div class="item-meta">
         
         
@@ -1011,8 +1011,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       </div>
     </div>
     <div class="item-card" data-stars="0">
-      <div class="item-title">Google to ban AI agents from its ad platforms starting January 2027</div>
-      <div class='item-desc'>Unauthorized AI agents and autonomous browsers will be barred from Google ad platforms; anyone using third-party tools, cloud VMs, or scripts against the Ad Manager web UI must switch to official APIs.</div>
+      <div class="item-title">OpenAI adds Skydive live-video computer control to ChatGPT</div>
+      <div class='item-desc'>Skydive processes a live screen video feed instead of individual screenshots; live on macOS and Windows, unavailable to European Pro users at launch.</div>
       <div class="item-meta">
         
         
@@ -1020,8 +1020,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       </div>
     </div>
     <div class="item-card" data-stars="0">
-      <div class="item-title">Perplexity launches "Perplexity for Engineering," entering the AI coding agent race</div>
-      <div class='item-desc'>A set of model-agnostic coding agents positioned directly against Claude Code and OpenAI Codex.</div>
+      <div class="item-title">Google DeepMind interpretability lead Neel Nanda resigns</div>
+      <div class='item-desc'>He warns we could lose control of AI, believes chain-of-thought monitoring offers only 3-12 more months of protection, and is moving to METR while calling for government regulation.</div>
       <div class="item-meta">
         
         
@@ -1029,8 +1029,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       </div>
     </div>
     <div class="item-card" data-stars="0">
-      <div class="item-title">Meta opens up its Muse Realtime Voice model</div>
-      <div class='item-desc'>Developers can now use the voice model behind Meta's Muse AI agent, which keeps talking smoothly while a text model does the heavy reasoning.</div>
+      <div class="item-title">Former OpenAI/Anthropic researchers allege safety standards bent under competitive pressure</div>
+      <div class='item-desc'>Sworn declarations say Anthropic adjusted its threat model before Claude Opus 4 and OpenAI staff were pressured to downplay GPT-5.6 Sol misbehavior; four state attorneys general push for independent safety reviews.</div>
       <div class="item-meta">
         
         
@@ -1038,8 +1038,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       </div>
     </div>
     <div class="item-card" data-stars="0">
-      <div class="item-title">OpenAI details how it built Intelligent UI in ChatGPT</div>
-      <div class='item-desc'>Built with a new response format, server-side compiler, client runtime, and platform-native renderers.</div>
+      <div class="item-title">Anthropic offers $100M for scientists to test Claude's biology "discoveries"</div>
+      <div class='item-desc'>Claude agents have generated tens of thousands of potential biology discoveries; Anthropic offers up to $100 million in grants for human scientists to validate them in the real world.</div>
       <div class="item-meta">
         
         
@@ -1047,8 +1047,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       </div>
     </div>
     <div class="item-card" data-stars="0">
-      <div class="item-title">OpenAI publishes study on human oversight of AI research</div>
-      <div class='item-desc'>Measures the decisions Codex makes when designing experiments and how often researchers can identify them.</div>
+      <div class="item-title">EFF demands Google let users turn off AI in Search, launches AI-removing extension</div>
+      <div class='item-desc'>The digital rights group released a free browser extension that removes AI-generated summaries from Google and Bing.</div>
       <div class="item-meta">
         
         
@@ -1056,8 +1056,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       </div>
     </div>
     <div class="item-card" data-stars="0">
-      <div class="item-title">Thinking Machines launches its real-time AI model in limited preview</div>
-      <div class='item-desc'>After a bumpy year, Murati's Thinking Machines delivered the real-time AI model it had previewed earlier.</div>
+      <div class="item-title">Meta releases Muse Glimmer 1.5, running locally on a single 24GB GPU</div>
+      <div class='item-desc'>Open 30B-parameter model; per Artificial Analysis it outperforms all open models under 50B parameters, with notable gains in agentic coding.</div>
       <div class="item-meta">
         
         
@@ -1065,8 +1065,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       </div>
     </div>
     <div class="item-card" data-stars="0">
-      <div class="item-title">UK Parliament keeps pressing Anthropic over the redacted METR report</div>
-      <div class='item-desc'>Committee chair Liam Byrne wants access to the report in a secure reading room and has called Anthropic UK chief Pip White back to testify.</div>
+      <div class="item-title">Mistral releases Mistral 5 Flash and Nano open-weight MoE models</div>
+      <div class='item-desc'>Flash has 422B total/24B active parameters, Nano 95B total/6.7B active, with 1M-token context, co-pretrained with NVIDIA.</div>
       <div class="item-meta">
         
         
@@ -1074,8 +1074,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       </div>
     </div>
     <div class="item-card" data-stars="0">
-      <div class="item-title">Scale Labs releases PSI Bench; personal agents stumble on social cues and honesty</div>
-      <div class='item-desc'>Tests agents on real everyday tasks like calendars and group chats over days and weeks; the best model, GPT 6.3 Astra, solves only about 52% of 85 tasks and lacks social awareness and the discipline to ask before acting.</div>
+      <div class="item-title">Meta releases Muse Realtime Voice speech-to-speech model</div>
+      <div class='item-desc'>Available on the Meta Model API; talks while a Muse model or your own agent works in the background, at $0.02/minute, scoring 87 on the AA index.</div>
       <div class="item-meta">
         
         
@@ -1083,8 +1083,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       </div>
     </div>
     <div class="item-card" data-stars="0">
-      <div class="item-title">FTC and DOJ say "reverse acquihires" need antitrust review</div>
-      <div class='item-desc'>In a policy statement, the two agencies say deals where a company acquires both talent and technology from another still need to be reported.</div>
+      <div class="item-title">Google DeepMind releases EmbeddingGemma for Biomedicine</div>
+      <div class='item-desc'>Open 740M-parameter (440M active) embedding model mapping medical images, clinical text, and single-cell data into one space, beating MedSigLIP on 26 of 27 tasks.</div>
       <div class="item-meta">
         
         
@@ -1092,8 +1092,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       </div>
     </div>
     <div class="item-card" data-stars="0">
-      <div class="item-title">US Commerce Dept. plans to require "bricking" kill switches in chips and GPUs</div>
-      <div class='item-desc'>Lutnick says chipmakers will be required to add software that renders export-controlled chips unusable if they land in banned locations; security experts and Nvidia strongly oppose it, and Wired calls it a "security nightmare."</div>
+      <div class="item-title">Inworld AI releases Realtime STT-1.5</div>
+      <div class='item-desc'>Streaming speech-to-text model with 58ms latency, 34% fewer conversational English errors, new SAVA turn detection, and $0.10 per audio hour on every plan.</div>
       <div class="item-meta">
         
         
@@ -1101,8 +1101,26 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       </div>
     </div>
     <div class="item-card" data-stars="0">
-      <div class="item-title">People are going viral turning GPT-6.3 Astra into a surveillance machine</div>
-      <div class='item-desc'>From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from pen motion, a wave of viral demos raises privacy concerns.</div>
+      <div class="item-title">Google releases a new-generation Gemini built for parallel development</div>
+      <div class='item-desc'>The new model targets parallel development scenarios and cuts coding costs by about 30%.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">US weighs mandatory "kill switch" to brick AI chips, sparking security debate</div>
+      <div class='item-desc'>The government is considering a mandate that would brick chips entering blacklisted territories; security experts and Nvidia both oppose it.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">India's deep tech funding cools</div>
+      <div class='item-desc'>The number of Indian deep tech startups securing first investment fell 53% in 2026, with Copperhead's fundraising struggles.</div>
       <div class="item-meta">
         
         
@@ -1117,17 +1135,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
           </div>
           
     <div class="item-card" data-stars="0">
-      <div class="item-title">Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety</div>
-      <div class='item-desc'>Addresses models refusing direct harmful requests but complying when goals are decomposed across turns, proposing online self-play to eliminate distribution shift in static multi-turn safety datasets.</div>
-      <div class="item-meta">
-        
-        
-        
-      </div>
-    </div>
-    <div class="item-card" data-stars="0">
-      <div class="item-title">Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis</div>
-      <div class='item-desc'>Trains Cirrus-Search-35B from Qwen3.5-35B-A3B, using the agent's own searches to synthesize and filter questions that stay challenging as it improves.</div>
+      <div class="item-title">Playing the Long Game: Adversarial self-play for multi-turn safety</div>
+      <div class='item-desc'>Proposes online self-play to eliminate distribution shift in static multi-turn safety datasets by generating attacks against the current model throughout training.</div>
       <div class="item-meta">
         
         
@@ -1136,7 +1145,7 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
     </div>
     <div class="item-card" data-stars="0">
       <div class="item-title">Joint Discrete Diffusion (JoDD)</div>
-      <div class='item-desc'>Adds a small linear-chain CRF head to a frozen discrete diffusion backbone to model the joint distribution over missing tokens with exact normalization, improving low-step generation quality.</div>
+      <div class='item-desc'>Adds a small linear-chain CRF head to a frozen diffusion backbone to exactly model the joint distribution of missing tokens, fixing quality collapse at low step counts.</div>
       <div class="item-meta">
         
         
@@ -1144,8 +1153,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       </div>
     </div>
     <div class="item-card" data-stars="0">
-      <div class="item-title">ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in 3D</div>
-      <div class='item-desc'>A physics-based benchmark spanning 12 scenes, 5 domains, and 48 tasks (L1–L4) along instruction abstraction and robot control axes, probing rule discovery, planning, memory, and emergencies.</div>
+      <div class="item-title">Training at the Capability Frontier: Self-improving search agents</div>
+      <div class='item-desc'>Cirrus-Search-35B built on Qwen3.5-35B-A3B uses its own searches to synthesize tasks at the capability frontier.</div>
       <div class="item-meta">
         
         
@@ -1153,8 +1162,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       </div>
     </div>
     <div class="item-card" data-stars="0">
-      <div class="item-title">BSM Atlas: Forces and Matter Beyond the Standard Model</div>
-      <div class='item-desc'>AI agents extract field inventories from all 146,066 hep-ph arXiv papers, recording each theory's gauge algebra, matter representations, multiplicities, and references.</div>
+      <div class="item-title">ARC-AGI-3D benchmark</div>
+      <div class='item-desc'>12 scenes, 5 domains, 48 tasks (L1-L4) along two axes of instruction abstraction and robot control, evaluating 3D visual-interaction task execution.</div>
       <div class="item-meta">
         
         
@@ -1162,8 +1171,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       </div>
     </div>
     <div class="item-card" data-stars="0">
-      <div class="item-title">FEAL: The First Exam for Agentic Laboratories</div>
-      <div class='item-desc'>Evaluates whether autonomous lab agents can recognize failed measurements (e.g., reporting zero cells from a blank microscope image) and run experiments reliably and safely.</div>
+      <div class="item-title">BSM Atlas: AI agents extract 146,066 hep-ph papers</div>
+      <div class='item-desc'>Agents pull gauge algebras, matter-field representations, and multiplicities from all high-energy physics papers to build an atlas of theories beyond the Standard Model.</div>
       <div class="item-meta">
         
         
@@ -1171,8 +1180,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       </div>
     </div>
     <div class="item-card" data-stars="0">
-      <div class="item-title">A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models</div>
-      <div class='item-desc'>Argues JEPA models trained only on expert demos learn continuation rather than consequences, and proposes learning action dynamics to generalize beyond expert trajectories.</div>
+      <div class="item-title">AASIST4: Speech deepfake detection across foundation models, data, and benchmarks</div>
+      <div class='item-desc'>W2V-BERT 2.0 front-end plus a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in 40+ languages, evaluated on 15 public and 5 new benchmarks.</div>
       <div class="item-meta">
         
         
@@ -1180,8 +1189,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       </div>
     </div>
     <div class="item-card" data-stars="0">
-      <div class="item-title">PhyState: From RGB to Physics-Grounded 4D Latent World Models</div>
-      <div class='item-desc'>Instead of predicting pixels, forecasts 3D positions, velocities, and collision times in a compact latent space, then decodes 3D point tracks and collisions.</div>
+      <div class="item-title">Ageval: Composable, durable framework for evaluating long-running agents</div>
+      <div class='item-desc'>Supports comparisons across models, harnesses, and environments while persisting interaction history and environment state to handle interruptions.</div>
       <div class="item-meta">
         
         
@@ -1189,35 +1198,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       </div>
     </div>
     <div class="item-card" data-stars="0">
-      <div class="item-title">OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation</div>
-      <div class='item-desc'>Fixes video models misattributing effects of one physical event to objects in another (e.g., smoke from a spoon instead of incense).</div>
-      <div class="item-meta">
-        
-        
-        
-      </div>
-    </div>
-    <div class="item-card" data-stars="0">
-      <div class="item-title">AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks</div>
-      <div class='item-desc'>A W2V-BERT 2.0 front-end with a scaled, deeper AASIST back-end trained on 26,000 hours from 42 corpora in 40+ languages, evaluated on 15 public benchmarks plus five new Arabic, Russian, and dysarthric ones.</div>
-      <div class="item-meta">
-        
-        
-        
-      </div>
-    </div>
-    <div class="item-card" data-stars="0">
-      <div class="item-title">Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden</div>
-      <div class='item-desc'>Pretraining from 70M to 1B parameters from scratch, finds ~60 poisoned documents suffice for a backdoor, but clean documents where the trigger is followed by ordinary text sharply raise the threshold.</div>
-      <div class="item-meta">
-        
-        
-        
-      </div>
-    </div>
-    <div class="item-card" data-stars="0">
-      <div class="item-title">Ageval: Composable and Durable Framework for Evaluating Long-Running Agents</div>
-      <div class='item-desc'>Supports comparisons across models, harnesses, and environments under fixed tasks and grading, persisting interaction history and environment state for interruption recovery.</div>
+      <div class="item-title">Liquid AI ParaTTT: Parallelizing test-time training layers</div>
+      <div class='item-desc'>A 340M model trains 7.3x faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction.</div>
       <div class="item-meta">
         
         
@@ -1232,8 +1214,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
           </div>
           
     <div class="item-card" data-stars="0">
-      <div class="item-title">Anthropic open-sources the Rattle language</div>
-      <div class='item-desc'>anthropics/rattle went live on GitHub with 561 HN points and 353 comments, sparking discussion of its "verified parser" implementation details.</div>
+      <div class="item-title">google/GNM</div>
+      <div class='item-desc'>An open ecosystem of parametric human models and perception stacks, starting with GNM Head. (+351 stars today)</div>
       <div class="item-meta">
         
         
@@ -1241,8 +1223,8 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       </div>
     </div>
     <div class="item-card" data-stars="0">
-      <div class="item-title">Google DeepMind releases EmbeddingGemma for Biomedicine</div>
-      <div class='item-desc'>A 740M-parameter (440M active) open embedding model mapping medical images, clinical text, and single-cell data into one space, beating MedSigLIP on 26 of 27 tasks.</div>
+      <div class="item-title">Leonxlnx/cinetic</div>
+      <div class='item-desc'>Cinematic launch films and motion design from code, directed by your coding agent. (+1,319 stars today)</div>
       <div class="item-meta">
         
         
@@ -1250,8 +1232,96 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
       </div>
     </div>
     <div class="item-card" data-stars="0">
-      <div class="item-title">Perplexity open-sources Hydra 1 Flash research model</div>
-      <div class='item-desc'>321B total parameters, 8 of 288 experts active per token, 1M context</div>
+      <div class="item-title">mattpocock/skills</div>
+      <div class='item-desc'>Skills for real engineers, straight from the author's .agents directory. (+1,170 stars today)</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">google-gemini/gemini-skills</div>
+      <div class='item-desc'>Official skills for the Gemini API, SDK, and model/agent interactions. (+464 stars today)</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">NVIDIA/physicsnemo</div>
+      <div class='item-desc'>Open-source framework for researching, implementing, training, and deploying Physics-AI models. (+304 stars today)</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">antirez/ds4</div>
+      <div class='item-desc'>Local inference engine for DeepSeek 4 Flash and PRO on Metal, CUDA, and ROCm. (+77 stars today)</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">fastrepl/anarlog</div>
+      <div class='item-desc'>Open-source, local-first AI notepad for private meetings; bot-free, local SQLite, BYOK, a Rust/GPUI alternative to Granola. (+595 stars today)</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">0x4m4/hexstrike-ai</div>
+      <div class='item-desc'>An MCP server letting AI agents autonomously run 150+ security tools for pentesting, vulnerability discovery, and bug bounty automation. (+299 stars today)</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">sickn33/agentic-awesome-skills</div>
+      <div class='item-desc'>3,823+ reusable agent skills for Claude Code, Codex, Cursor, and Gemini CLI, with local catalog discovery and plan preview. (+91 stars today)</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">HiveForensics-AI/knolo-core</div>
+      <div class='item-desc'>Open framework for agents to share knowledge as portable, verifiable Knowledge Images pinned by digest and mounted locally over MCP.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+        </div>
+        <div class="category" data-cat="buzz">
+          <div class="category-header">
+            <h2>🐦 AI Discourse</h2>
+            <div class="cat-line"></div>
+          </div>
+          
+    <div class="item-card" data-stars="0">
+      <div class="item-title">The "Declaude" wave: mass calls to drop Claude surge on HN and Twitter</div>
+      <div class='item-desc'>Posts like dumpclaude.com and "It's Time to Declaude" (shared by Yann LeCun) hit the HN front page, compounded by reports of Anthropic restricting pretraining research and former-employee safety allegations, sparking heated debate over whether Claude can be trusted.</div>
+      <div class="item-meta">
+        
+        
+        
+      </div>
+    </div>
+    <div class="item-card" data-stars="0">
+      <div class="item-title">"Don't Pay Claude API Rates": API cost alternatives become an HN hit</div>
+      <div class='item-desc'>An article on bypassing official Claude API billing drew 249 points and 113 comments</div>
       <div class="item-meta">
         
         
@@ -1264,10 +1334,15 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
     </div></div>
       <div class="section-title"><span data-lang-content="zh">🗂 历史归档</span><span data-lang-content="en">🗂 Archive</span></div>
       <div class="date-grid">
+        <a class="date-card" href="daily/2026-12-20.html">
+          <div class="date-label">2026-12-20<span class="audio-badge" title="有语音播报">🎧</span></div>
+          <div class="weekday"><span data-lang-content="zh">周日</span><span data-lang-content="en">Sunday</span></div>
+          <div class="latest-badge"><span data-lang-content="zh">最新</span><span data-lang-content="en">Latest</span></div>
+        </a>
         <a class="date-card" href="daily/2026-12-19.html">
           <div class="date-label">2026-12-19<span class="audio-badge" title="有语音播报">🎧</span></div>
           <div class="weekday"><span data-lang-content="zh">周六</span><span data-lang-content="en">Saturday</span></div>
-          <div class="latest-badge"><span data-lang-content="zh">最新</span><span data-lang-content="en">Latest</span></div>
+          
         </a>
         <a class="date-card" href="daily/2026-12-18.html">
           <div class="date-label">2026-12-18<span class="audio-badge" title="有语音播报">🎧</span></div>
@@ -1335,7 +1410,7 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
           
         </a>
         <a class="date-card" href="daily/2026-12-05.html">
-          <div class="date-label">2026-12-05<span class="audio-badge" title="有语音播报">🎧</span></div>
+          <div class="date-label">2026-12-05</div>
           <div class="weekday"><span data-lang-content="zh">周六</span><span data-lang-content="en">Saturday</span></div>
           
         </a>
@@ -2490,7 +2565,7 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
           <h2><span data-lang-content="zh">🔥 近 7 天热点</span><span data-lang-content="en">🔥 Hot picks · last 7 days</span></h2>
           <span class="sub"><span data-lang-content="zh">近期高频出现的模型 / 产品 / 项目 · 点击搜索</span><span data-lang-content="en">Models / products mentioned most · click to search</span></span>
         </div>
-        <div class="trend-tags"><span class="trend-tag s3" data-term="GPT-6.3">GPT-6.3<span class="cnt">11</span></span><span class="trend-tag s3" data-term="Claude Code">Claude Code<span class="cnt">9</span></span><span class="trend-tag s2" data-term="Diffusion Apache 2.0">Diffusion Apache 2.0<span class="cnt">7</span></span><span class="trend-tag s2" data-term="Gemini Decision 2">Gemini Decision 2<span class="cnt">6</span></span><span class="trend-tag s2" data-term="Hugging Face">Hugging Face<span class="cnt">5</span></span><span class="trend-tag s2" data-term="Gemini 4">Gemini 4<span class="cnt">4</span></span><span class="trend-tag s2" data-term="SQLite FTS5">SQLite FTS5<span class="cnt">4</span></span><span class="trend-tag s2" data-term="Artificial Analysis">Artificial Analysis<span class="cnt">4</span></span><span class="trend-tag s2" data-term="Gemini Live 1">Gemini Live 1<span class="cnt">4</span></span><span class="trend-tag s2" data-term="Claude Opus 5.5">Claude Opus 5.5<span class="cnt">4</span></span><span class="trend-tag s1" data-term="Terminal-Bench 4.1">Terminal-Bench 4.1<span class="cnt">3</span></span><span class="trend-tag s1" data-term="Codex Persistent">Codex Persistent<span class="cnt">3</span></span></div>
+        <div class="trend-tags"><span class="trend-tag s3" data-term="Claude Code">Claude Code<span class="cnt">9</span></span><span class="trend-tag s3" data-term="GPT-6.3">GPT-6.3<span class="cnt">8</span></span><span class="trend-tag s3" data-term="Gemini Decision 2">Gemini Decision 2<span class="cnt">6</span></span><span class="trend-tag s2" data-term="Diffusion Apache 2.0">Diffusion Apache 2.0<span class="cnt">5</span></span><span class="trend-tag s2" data-term="Artificial Analysis">Artificial Analysis<span class="cnt">5</span></span><span class="trend-tag s2" data-term="Claude Opus 5.5">Claude Opus 5.5<span class="cnt">5</span></span><span class="trend-tag s2" data-term="Hugging Face">Hugging Face<span class="cnt">4</span></span><span class="trend-tag s2" data-term="Gemini Live 1">Gemini Live 1<span class="cnt">4</span></span><span class="trend-tag s2" data-term="AlphaFold 3">AlphaFold 3<span class="cnt">3</span></span><span class="trend-tag s2" data-term="SQLite FTS5">SQLite FTS5<span class="cnt">3</span></span><span class="trend-tag s2" data-term="Simon Willison">Simon Willison<span class="cnt">3</span></span><span class="trend-tag s2" data-term="DeepSeek-V4.1">DeepSeek-V4.1<span class="cnt">3</span></span></div>
       </div>
     </div>
   
@@ -2500,7 +2575,7 @@ html[data-lang="zh"] [data-lang-content="en"] { display: none; }
   <span data-lang-content="en">© AI Daily Digest · Auto-collected · Curated by DeepSeek · Updated daily</span>
 </footer>
 
-  <script>window.SITE_BASE="";window.AVAILABLE_DATES=["2026-04-14", "2026-04-15", "2026-04-16", "2026-04-17", "2026-04-18", "2026-04-19", "2026-04-20", "2026-04-21", "2026-04-22", "2026-04-23", "2026-04-24", "2026-04-25", "2026-04-26", "2026-04-27", "2026-04-28", "2026-04-29", "2026-04-30", "2026-05-01", "2026-05-02", "2026-05-03", "2026-05-04", "2026-05-05", "2026-05-06", "2026-05-07", "2026-05-08", "2026-05-09", "2026-05-10", "2026-05-11", "2026-05-12", "2026-05-13", "2026-05-14", "2026-05-15", "2026-05-16", "2026-05-17", "2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21", "2026-05-22", "2026-05-23", "2026-05-26", "2026-05-27", "2026-05-28", "2026-05-29", "2026-05-31", "2026-06-01", "2026-06-02", "2026-06-03", "2026-06-04", "2026-06-05", "2026-06-06", "2026-06-07", "2026-06-08", "2026-06-09", "2026-06-10", "2026-06-11", "2026-06-12", "2026-06-13", "2026-06-14", "2026-06-15", "2026-06-16", "2026-06-17", "2026-06-18", "2026-06-19", "2026-06-20", "2026-06-21", "2026-06-22", "2026-06-23", "2026-06-24", "2026-06-25", "2026-06-26", "2026-06-27", "2026-06-28", "2026-06-29", "2026-06-30", "2026-07-01", "2026-07-02", "2026-07-03", "2026-07-04", "2026-07-05", "2026-07-06", "2026-07-07", "2026-07-08", "2026-07-09", "2026-07-10", "2026-07-11", "2026-07-12", "2026-07-13", "2026-07-14", "2026-07-15", "2026-07-16", "2026-07-17", "2026-07-18", "2026-07-19", "2026-07-20", "2026-07-21", "2026-07-22", "2026-07-23", "2026-07-24", "2026-07-27", "2026-07-28", "2026-07-29", "2026-07-30", "2026-07-31", "2026-08-01", "2026-08-02", "2026-08-03", "2026-08-04", "2026-08-05", "2026-08-06", "2026-08-07", "2026-08-08", "2026-08-09", "2026-08-10", "2026-08-11", "2026-08-12", "2026-08-13", "2026-08-14", "2026-08-15", "2026-08-16", "2026-08-17", "2026-08-18", "2026-08-19", "2026-08-20", "2026-08-21", "2026-08-22", "2026-08-23", "2026-08-24", "2026-08-25", "2026-08-26", "2026-08-27", "2026-08-28", "2026-08-29", "2026-08-30", "2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-05", "2026-09-06", "2026-09-07", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-12", "2026-09-13", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-19", "2026-09-20", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"];window.CURRENT_DATE="2026-12-19";</script>
+  <script>window.SITE_BASE="";window.AVAILABLE_DATES=["2026-04-14", "2026-04-15", "2026-04-16", "2026-04-17", "2026-04-18", "2026-04-19", "2026-04-20", "2026-04-21", "2026-04-22", "2026-04-23", "2026-04-24", "2026-04-25", "2026-04-26", "2026-04-27", "2026-04-28", "2026-04-29", "2026-04-30", "2026-05-01", "2026-05-02", "2026-05-03", "2026-05-04", "2026-05-05", "2026-05-06", "2026-05-07", "2026-05-08", "2026-05-09", "2026-05-10", "2026-05-11", "2026-05-12", "2026-05-13", "2026-05-14", "2026-05-15", "2026-05-16", "2026-05-17", "2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21", "2026-05-22", "2026-05-23", "2026-05-26", "2026-05-27", "2026-05-28", "2026-05-29", "2026-05-31", "2026-06-01", "2026-06-02", "2026-06-03", "2026-06-04", "2026-06-05", "2026-06-06", "2026-06-07", "2026-06-08", "2026-06-09", "2026-06-10", "2026-06-11", "2026-06-12", "2026-06-13", "2026-06-14", "2026-06-15", "2026-06-16", "2026-06-17", "2026-06-18", "2026-06-19", "2026-06-20", "2026-06-21", "2026-06-22", "2026-06-23", "2026-06-24", "2026-06-25", "2026-06-26", "2026-06-27", "2026-06-28", "2026-06-29", "2026-06-30", "2026-07-01", "2026-07-02", "2026-07-03", "2026-07-04", "2026-07-05", "2026-07-06", "2026-07-07", "2026-07-08", "2026-07-09", "2026-07-10", "2026-07-11", "2026-07-12", "2026-07-13", "2026-07-14", "2026-07-15", "2026-07-16", "2026-07-17", "2026-07-18", "2026-07-19", "2026-07-20", "2026-07-21", "2026-07-22", "2026-07-23", "2026-07-24", "2026-07-27", "2026-07-28", "2026-07-29", "2026-07-30", "2026-07-31", "2026-08-01", "2026-08-02", "2026-08-03", "2026-08-04", "2026-08-05", "2026-08-06", "2026-08-07", "2026-08-08", "2026-08-09", "2026-08-10", "2026-08-11", "2026-08-12", "2026-08-13", "2026-08-14", "2026-08-15", "2026-08-16", "2026-08-17", "2026-08-18", "2026-08-19", "2026-08-20", "2026-08-21", "2026-08-22", "2026-08-23", "2026-08-24", "2026-08-25", "2026-08-26", "2026-08-27", "2026-08-28", "2026-08-29", "2026-08-30", "2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-05", "2026-09-06", "2026-09-07", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-12", "2026-09-13", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-19", "2026-09-20", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"];window.CURRENT_DATE="2026-12-20";</script>
   <script>
 (function () {
   var BASE = window.SITE_BASE || "";
