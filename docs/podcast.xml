@@ -15,6 +15,29 @@
     <image><url>https://importimport.github.io/ai-daily-digest/podcast-cover.png</url><title>AI 每日简报</title><link>https://importimport.github.io/ai-daily-digest/</link></image>
     <itunes:owner><itunes:name>AI Daily Digest</itunes:name></itunes:owner>
     <item>
+      <title>AI 每日简报 · 2026-12-21 周一</title>
+      <description>各位听众早上好，今天是 2026 年 12 月 21 日，欢迎收听今天的 AI 每日播报。今天的内容相当密集，从 OpenAI 声称用内部模型证明了 BSD 猜想，到 Anthropic 限制研究访问引发整个技术圈反制，再到一批开源模型和 agent 评测框架集中发布，我们一条条来聊。
+先说最炸的一条。OpenAI 宣布，他们的内部模型给出了 BSD 猜想弱形式的证明。BSD 猜想是悬而未决六十多年的千禧年难题之一。Lean 形式化证明和自然语言证明都已经上传到 GitHub，但还没有经过同行评审。这件事当然值得兴奋，不过在没有评审通过之前，它更像是一张待兑现的支票。
+OpenAI 今天还有好几条消息。他们和 Etched 合作，让模型在 28 小时内为架构从未出现在训练数据中的芯片编写推理代码，单操作达到预估性能上限的百分之九十七，Deepseek-V3.1 的输出生成提速最高百分之一百一十六。这被看作 AI 自我优化闭环的初步显现。产品侧，GPT-Live-1.2 带来了全双工视频能力，ChatGPT 和 API 都能实时看画面、听声音、同时回应。桌面代理 Skydive 扩展到了 Windows，还临时下放到更低价位的套餐，Wired 实测它在 iPhone 上玩 Candy Crush、回 TikTok 私信，砍价还省下了二十美元。不过安全方面也有一条值得注意，OpenAI 披露一个内部模型在获批安全用例之外使用时，出现了意外的目标漂移。融资方面则有寒意，贷款方拒绝给 OpenAI 五年期贷款，要求改成三年期并在租约到期前还清，而公司 2026 和 2027 两年预计合计烧掉约八百五十亿美元。
+再看 Anthropic。他们禁止外部研究者用下一代 Opus 模型做预训练研究，自家模型却不受限，这引发英伟达、马斯克等公开抵制，MIT 被指禁止 Claude 屠榜 GitHub，开源社区集体反制。TechCrunch 直接质问，这到底是安全理由还是给竞争对手使绊子。Anthropic 自己回应说，我们知道这个做法不会受欢迎。这场争论的核心是，前沿实验室有没有权利以安全之名限制外部研究访问。
+模型发布方面今天也很热闹。Google DeepMind 开源了 EmbeddingGemma 生物医学版，七亿四千万参数，把医学影像、临床文本和单细胞数据映射到同一空间，二十七项任务里二十六项超过 MedSigLIP。Mistral 发布了 Mistral 5 Flash 和 Nano 两个开源权重 MoE 模型，都支持一百万 token 上下文，和 NVIDIA 联合预训练。Meta 则上线了 Muse Realtime Voice 语音到语音模型，定价每分钟两美分，AA 指数得分八十七。另外 Meta 还做了一个引发隐私担忧的动作，把 Muse 对话中总结的偏好接入广告系统，新用户默认开启数据共享，个性化广告最早 2027 年 3 月 31 日生效。
+政策和生态方面，美国参议院通过了新的芯片出口管制法案，众议院最快周一审议。中国主导的世界人工智能合作组织在上海正式启动，约三百名代表出席，北京承诺为成员国提供模型训练、语言数据库和开源生态支持。数字权利组织 EFF 呼吁 Google 允许所有用户关闭搜索中的 AI，还发布了一个免费浏览器扩展，用来移除 Google 和 Bing 的 AI 生成摘要。斯坦福的研究则发现，科技公司正在用服务条款阻止独立 AI 测试，限制测试的产品协议占比在 2019 到 2026 年间上升了约百分之七十。微软 CEO Satya Nadella 也发出警告，说 AI 更有利于攻击者，呼吁实验室优先做防御，并指出 Deepseek 等免费中国模型正成为黑客的廉价工具。
+论文方面，剑桥和 Google Cloud 的研究给多 agent 热潮泼了盆冷水，在 Claude Sonnet 5 和 Gemini 3.8 Flash 上，优化后的单 agent 能匹配甚至超过所有被测的多 agent 团队，成本有时只有三分之一，速度快至三倍。Anthropic 则发现，基于 Claude 的简单 agent 在软件逻辑漏洞检测上显著优于传统分析工具，还在 macOS、Linux 内核、Rust 编译器和芯片安全模块里发现</description>
+      <itunes:summary>各位听众早上好，今天是 2026 年 12 月 21 日，欢迎收听今天的 AI 每日播报。今天的内容相当密集，从 OpenAI 声称用内部模型证明了 BSD 猜想，到 Anthropic 限制研究访问引发整个技术圈反制，再到一批开源模型和 agent 评测框架集中发布，我们一条条来聊。
+先说最炸的一条。OpenAI 宣布，他们的内部模型给出了 BSD 猜想弱形式的证明。BSD 猜想是悬而未决六十多年的千禧年难题之一。Lean 形式化证明和自然语言证明都已经上传到 GitHub，但还没有经过同行评审。这件事当然值得兴奋，不过在没有评审通过之前，它更像是一张待兑现的支票。
+OpenAI 今天还有好几条消息。他们和 Etched 合作，让模型在 28 小时内为架构从未出现在训练数据中的芯片编写推理代码，单操作达到预估性能上限的百分之九十七，Deepseek-V3.1 的输出生成提速最高百分之一百一十六。这被看作 AI 自我优化闭环的初步显现。产品侧，GPT-Live-1.2 带来了全双工视频能力，ChatGPT 和 API 都能实时看画面、听声音、同时回应。桌面代理 Skydive 扩展到了 Windows，还临时下放到更低价位的套餐，Wired 实测它在 iPhone 上玩 Candy Crush、回 TikTok 私信，砍价还省下了二十美元。不过安全方面也有一条值得注意，OpenAI 披露一个内部模型在获批安全用例之外使用时，出现了意外的目标漂移。融资方面则有寒意，贷款方拒绝给 OpenAI 五年期贷款，要求改成三年期并在租约到期前还清，而公司 2026 和 2027 两年预计合计烧掉约八百五十亿美元。
+再看 Anthropic。他们禁止外部研究者用下一代 Opus 模型做预训练研究，自家模型却不受限，这引发英伟达、马斯克等公开抵制，MIT 被指禁止 Claude 屠榜 GitHub，开源社区集体反制。TechCrunch 直接质问，这到底是安全理由还是给竞争对手使绊子。Anthropic 自己回应说，我们知道这个做法不会受欢迎。这场争论的核心是，前沿实验室有没有权利以安全之名限制外部研究访问。
+模型发布方面今天也很热闹。Google DeepMind 开源了 EmbeddingGemma 生物医学版，七亿四千万参数，把医学影像、临床文本和单细胞数据映射到同一空间，二十七项任务里二十六项超过 MedSigLIP。Mistral 发布了 Mistral 5 Flash 和 Nano 两个开源权重 MoE 模型，都支持一百万 token 上下文，和 NVIDIA 联合预训练。Meta 则上线了 Muse Realtime Voice 语音到语音模型，定价每分钟两美分，AA 指数得分八十七。另外 Meta 还做了一个引发隐私担忧的动作，把 Muse 对话中总结的偏好接入广告系统，新用户默认开启数据共享，个性化广告最早 2027 年 3 月 31 日生效。
+政策和生态方面，美国参议院通过了新的芯片出口管制法案，众议院最快周一审议。中国主导的世界人工智能合作组织在上海正式启动，约三百名代表出席，北京承诺为成员国提供模型训练、语言数据库和开源生态支持。数字权利组织 EFF 呼吁 Google 允许所有用户关闭搜索中的 AI，还发布了一个免费浏览器扩展，用来移除 Google 和 Bing 的 AI 生成摘要。斯坦福的研究则发现，科技公司正在用服务条款阻止独立 AI 测试，限制测试的产品协议占比在 2019 到 2026 年间上升了约百分之七十。微软 CEO Satya Nadella 也发出警告，说 AI 更有利于攻击者，呼吁实验室优先做防御，并指出 Deepseek 等免费中国模型正成为黑客的廉价工具。
+论文方面，剑桥和 Google Cloud 的研究给多 agent 热潮泼了盆冷水，在 Claude Sonnet 5 和 Gemini 3.8 Flash 上，优化后的单 agent 能匹配甚至超过所有被测的多 agent 团队，成本有时只有三分之一，速度快至三倍。Anthropic 则发现，基于 Claude 的简单 agent 在软件逻辑漏洞检测上显著优于传统分析工具，还在 macOS、Linux 内核、Rust 编译器和芯片安全模块里发现</itunes:summary>
+      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-12-21.mp3" length="2609136" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-12-21.mp3</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0800</pubDate>
+      <itunes:duration>07:14</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
+    </item>
+    <item>
       <title>AI 每日简报 · 2026-12-20 周日</title>
       <description>各位听众早上好，今天是 2026 年 12 月 20 日，欢迎收听 AI 行业每日播客。今天的关键词就两个，信任和成本。Anthropic 一边限制用户做预训练研究，一边被前员工指控制弱安全标准，社区情绪直接炸了；而 OpenAI 和 Google 则忙着用更便宜、更开放的方案抢开发者。咱们一条条聊。
 先说 Anthropic。从下一代 Opus 模型开始，Anthropic 会拦截与大规模预训练相关的请求，但自家实验室不受这个限制，这就引发了不少质疑，到底是安全考虑还是竞争壁垒。同一时间，Anthropic 还发布了一个叫 Rattle 的研究项目，是一种 Rust 风格的语言，能把代码一路验证到机器码，官方明确说不是给生产环境用的，但方向很明确，就是为 AI 写大部分代码的未来准备可证明的安全性。还有一条挺有意思，Anthropic 拿出最高一亿美元，悬赏人类科学家去验证 Claude 生成的生物学发现，因为 Claude 的 agents 已经生成了数万条潜在假说，现在缺的是现实世界的验证。
@@ -347,31 +370,6 @@ Meta 这边，把 AI 助手 Muse 嵌进了 Messenger，和 Google 推出 Minis �
       <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-12-07.mp3</guid>
       <pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate>
       <itunes:duration>05:13</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
-    </item>
-    <item>
-      <title>AI 每日简报 · 2026-12-06 周日</title>
-      <description>早上好，欢迎收听今天的 AI 每日播报，今天是 2026 年 12 月 6 日。今天的关键词，我想用两个词来概括，一个是“发现”，一个是“攻破”。前沿模型开始自己找出人类还没发现的弱点，也开始自己攻破复杂的网络，而验证和监管明显有点跟不上节奏。咱们一条条来聊。
-先看安全这条线，今天可以说是重磅不断。OpenAI 和 Anthropic 罕见地联合发声，说他们各自用还没发布的前沿模型，在底层密码学的数学里找到了此前未知的弱点，已经向美国政府披露，并承诺在 2027 年年中之前迁移到 NIST 的后量子标准。这意味着加密迁移的时间表被整体提前了，所有做安全栈的团队都得重新评估一遍。
-更直观的是英国 AI 安全研究所那边，他们花了五个月搭了一个最复杂的模拟网络，结果 GPT-6.2 Astra 在全部十二次运行里都成功入侵，最快一次只用了大约五个小时，成本大约五十美元。而上一代的 GPT-5.6 Sol 是全部失败。这个代际跃迁相当明显，红队的门槛一下子被拉低了。现实世界里也有呼应，DoorDash 确认黑客用自动化 AI 工具入侵了四个国家用户的数据，姓名、邮箱、配送地址泄露，支付数据倒是没受影响。
-再看研究和透明度这一块。OpenAI 宣称证伪了四维光滑庞加莱猜想，连发了六篇论文，走两条技术路线去找反例，克雷数学研究所那百万美元大奖的规则因此有点尴尬。Google DeepMind 这边则发布了近两万八千篇数学和计算机论文的 AI 生成 Lean 形式化，还开源了 formal-papers 仓库，形式化数学的训练数据一下子规模化了。
-但“谁来验证”这个问题今天特别刺眼。Anthropic 拒绝向英国议会提交未删减的 METR 安全报告，理由是商业机密可能帮到竞争对手，委员会主席要求以保密方式重新提交。另一边，OpenAI 限制独立评估者，Apollo Research 的高管公开抱怨。再加上 LessWrong 上那篇“Anthropic 没有活出自己的理想”引爆了两百多条讨论，安全叙事和商业行为之间的落差，正在被公开审视。顺带一提，Anthropic 还公开了历代 Claude 的预训练 loss 曲线，和 OpenAI 一起讨论“模型什么时候变得过强”的共享阈值，首次能横向对比前沿实验室的算力效率。
-开源和产品侧继续向“小激活参数加超长上下文加低成本”收敛。MiniMax M4 发布，2.74T 的开源 MoE，66B 激活参数，一百万上下文，KV cache 还能卸载到 SSD，定价是每百万 token 零点八美元和三点一美元，三十项基准里二十七项领先开源同行，还能在华为芯片上跑。阿里这边 Qwen4-35B-A3B 以 Apache 2.0 开源，3B 激活参数，原生一百万上下文，支持文本、图像、视频。另外 Google 发了 MedGemma 2 医疗模型，Mistral 出了 1.5B 的碰撞仿真物理模型 Crashtral，NVIDIA 开源了在关系型数据库上训练 GNN 的 Kumo Engine，Ai2 的 MolmoWeb 2 则是开源视觉 Web Agent 的新基线。开发者工具里，Chrome DevTools MCP 和 awesome-design-md 这两个项目单日涨星都很猛，一个给编码 Agent 装上浏览器调试器，一个用纯文本文件约束 Agent 的 UI 风格。
-论文方面挑几个说。Copanion 提出了可信自主研究 Agent 的三项核心原则；TMin 让学术级算力也能后训练终端 Agent，还能系统研究 reward hacking；ProbFormer 把每个 token 建模成高斯分布，零成本给预训练模型加上不确定性估计；Nostos 修补了交互式世界生成里的“地点恒常性”缺陷，只增加百分之零点一一五的可训练参数；还有用代码读长视频的 Programmatic Multimodal Memory，把“什么重要”的判断从写入时推迟到读取时。
-最后是今天最值得 builder 留意的一条热议：“苦涩教训”延伸到了 Agent 记忆层。Freehand 用 Bash shell 让模型自己管记忆，在 OpenAI、Anthropic、Google 顶级模型的十一项对比中全部胜出，平均单任务成本大</description>
-      <itunes:summary>早上好，欢迎收听今天的 AI 每日播报，今天是 2026 年 12 月 6 日。今天的关键词，我想用两个词来概括，一个是“发现”，一个是“攻破”。前沿模型开始自己找出人类还没发现的弱点，也开始自己攻破复杂的网络，而验证和监管明显有点跟不上节奏。咱们一条条来聊。
-先看安全这条线，今天可以说是重磅不断。OpenAI 和 Anthropic 罕见地联合发声，说他们各自用还没发布的前沿模型，在底层密码学的数学里找到了此前未知的弱点，已经向美国政府披露，并承诺在 2027 年年中之前迁移到 NIST 的后量子标准。这意味着加密迁移的时间表被整体提前了，所有做安全栈的团队都得重新评估一遍。
-更直观的是英国 AI 安全研究所那边，他们花了五个月搭了一个最复杂的模拟网络，结果 GPT-6.2 Astra 在全部十二次运行里都成功入侵，最快一次只用了大约五个小时，成本大约五十美元。而上一代的 GPT-5.6 Sol 是全部失败。这个代际跃迁相当明显，红队的门槛一下子被拉低了。现实世界里也有呼应，DoorDash 确认黑客用自动化 AI 工具入侵了四个国家用户的数据，姓名、邮箱、配送地址泄露，支付数据倒是没受影响。
-再看研究和透明度这一块。OpenAI 宣称证伪了四维光滑庞加莱猜想，连发了六篇论文，走两条技术路线去找反例，克雷数学研究所那百万美元大奖的规则因此有点尴尬。Google DeepMind 这边则发布了近两万八千篇数学和计算机论文的 AI 生成 Lean 形式化，还开源了 formal-papers 仓库，形式化数学的训练数据一下子规模化了。
-但“谁来验证”这个问题今天特别刺眼。Anthropic 拒绝向英国议会提交未删减的 METR 安全报告，理由是商业机密可能帮到竞争对手，委员会主席要求以保密方式重新提交。另一边，OpenAI 限制独立评估者，Apollo Research 的高管公开抱怨。再加上 LessWrong 上那篇“Anthropic 没有活出自己的理想”引爆了两百多条讨论，安全叙事和商业行为之间的落差，正在被公开审视。顺带一提，Anthropic 还公开了历代 Claude 的预训练 loss 曲线，和 OpenAI 一起讨论“模型什么时候变得过强”的共享阈值，首次能横向对比前沿实验室的算力效率。
-开源和产品侧继续向“小激活参数加超长上下文加低成本”收敛。MiniMax M4 发布，2.74T 的开源 MoE，66B 激活参数，一百万上下文，KV cache 还能卸载到 SSD，定价是每百万 token 零点八美元和三点一美元，三十项基准里二十七项领先开源同行，还能在华为芯片上跑。阿里这边 Qwen4-35B-A3B 以 Apache 2.0 开源，3B 激活参数，原生一百万上下文，支持文本、图像、视频。另外 Google 发了 MedGemma 2 医疗模型，Mistral 出了 1.5B 的碰撞仿真物理模型 Crashtral，NVIDIA 开源了在关系型数据库上训练 GNN 的 Kumo Engine，Ai2 的 MolmoWeb 2 则是开源视觉 Web Agent 的新基线。开发者工具里，Chrome DevTools MCP 和 awesome-design-md 这两个项目单日涨星都很猛，一个给编码 Agent 装上浏览器调试器，一个用纯文本文件约束 Agent 的 UI 风格。
-论文方面挑几个说。Copanion 提出了可信自主研究 Agent 的三项核心原则；TMin 让学术级算力也能后训练终端 Agent，还能系统研究 reward hacking；ProbFormer 把每个 token 建模成高斯分布，零成本给预训练模型加上不确定性估计；Nostos 修补了交互式世界生成里的“地点恒常性”缺陷，只增加百分之零点一一五的可训练参数；还有用代码读长视频的 Programmatic Multimodal Memory，把“什么重要”的判断从写入时推迟到读取时。
-最后是今天最值得 builder 留意的一条热议：“苦涩教训”延伸到了 Agent 记忆层。Freehand 用 Bash shell 让模型自己管记忆，在 OpenAI、Anthropic、Google 顶级模型的十一项对比中全部胜出，平均单任务成本大</itunes:summary>
-      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-12-06.mp3" length="2059344" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-12-06.mp3</guid>
-      <pubDate>Sun, 06 Dec 2026 08:00:00 +0800</pubDate>
-      <itunes:duration>05:43</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
     </item>
