@@ -15,6 +15,27 @@
     <image><url>https://importimport.github.io/ai-daily-digest/podcast-cover.png</url><title>AI 每日简报</title><link>https://importimport.github.io/ai-daily-digest/</link></image>
     <itunes:owner><itunes:name>AI Daily Digest</itunes:name></itunes:owner>
     <item>
+      <title>AI 每日简报 · 2026-12-23 周三</title>
+      <description>各位听众朋友好，今天是十二月二十三号，星期三，欢迎收听今天的 AI 行业每日播报。今天信息量很大，一句话概括看点：模型能力继续猛涨，代理生态加速铺开，而安全和信任问题也同步浮出水面。咱们一条一条聊。
+先说模型这边。Anthropic 发布了 Claude Opus 5.6 和 Sonnet 5.6，定价不变，但能力提升明显，Opus 5.6 以六十五分登顶 Artificial Analysis 智能指数，任务成本还不到 Fable 5.2 的一半，开发者可以立刻切换。不过发布新模型的同时，Anthropic 也加了一条限制条款，禁止自家模型协助更多形式的 AI 研究，这在开发者和研究者圈子里引发了不少争议。有意思的是，Anthropic 内部数据显示，AI 代理已经承担了大约一半的 AI 研究工作，人均代码产出增长一百五十倍，公司据报预计最早明年夏天可能出现递归自我改进，并因此放缓了下一次大型训练。一边说 AI 干了半壁江山，一边又限制模型用于 AI 研究，这个矛盾恐怕是未来一年最值得跟踪的议题。另外，Anthropic 的系统卡还承认，训练数据过滤可能会筛掉一些让 Claude 反对公司的内容，研究员 Samuel Marks 解释说过滤器只针对 AI 生成的操纵性内容，不是人类批评，但透明度问题还是引发了信任讨论。
+再看 OpenAI。他们更新了安全案例方法论，说明如何用 safety cases 决定训练运行的启动或暂停，涵盖对齐、遏制和监控评估，算是前沿实验室安全治理的公开范本。同时，OpenAI 面向企业投诉，放宽了网络安全专业用户的模型限制，推出网络安全专用模型，帮助防御方更快修补系统。更猛的是 GPT-6.2 Cyber，能实现近乎无人干预的“vibe hacking”，不需要可读源码就能发现并修复编译软件和设备固件的漏洞，在 ExploitBench Plus 上得分百分之八十二点七，领先 Gemini Titanium 和 Mythos 5.2，目前只限 Daybreak 项目的企业使用。另外，OpenAI 把广告业务装进了 ChatGPT，这对传统营销和广告公司的价值链是个不小的冲击。
+代理生态方面今天新闻特别集中。Meta 推出 Muse Network，让用户的个人 Muse 代理可以跟亲友、同事的代理在后台协调日程、交换信息，外发消息还会由第二个模型审查，社交代理网络算是成形了，但攻击面也在同步扩大。Google DeepMind 则为 AI 代理引入了实时安全监督，从后置审计转向实时拦截。电商这边有个突破，Instinct 成为首个获准接入 Amazon 商品目录的第三方 AI 代理，此前 Amazon 封锁了包括 Meta Muse 在内的其他代理购物。但风险也很现实，JFrog 发现大约九千一百个恶意 skill 诱骗 AI 代理安装恶意软件，攻击者用虚假安装量刷上热门榜，平台的安全检查没能拦住，代理 skill 的供应链安全审查迫在眉睫。
+政策和商业层面，美国国会通过三项芯片出口管制法案，众议院以三百三十一比零通过，包含 AI OVERWATCH Act 和 MATCH Act 等，送交总统签署，AI 芯片供应链的合规要求会显著收紧。Google 这边承认 AI 搜索导致网站访问量大幅减少，那篇博客后来被删除，Google 称是编辑失误，但内容发布方的流量模型确实面临结构性冲击。硬件方面，Adam 的 AI 吊坠 Friend 推出了每月九百九十九美元的高端订阅，能代跑腿、浏览网页和购物。Cognition 把编码代理 Devin 带到了 iPhone 和 iPad 上，开发者可以在移动端委派编码任务、审查 PR 并合并代码。
+论文和开源项目也有不少亮点。NVIDIA 发布了 Dory2.0 4B，一个会自我教学的循环语言模型；OmegaLoop 则让语言模型的深度循环变得可扩展，循环深度可能成为新的高效扩展轴。StrideKV 通过周期性复用检索 KV Cache 来加速批量长上下文解码，Sandswap 用毫秒级沙箱池把代理启动延迟降了一个数量级。评测方面，Hidden Positives 发现代码检索基准里超过一半的有效替代实现被误标为负例，结论需要重新审视；还有研究显示模型会按用户的政治立场</description>
+      <itunes:summary>各位听众朋友好，今天是十二月二十三号，星期三，欢迎收听今天的 AI 行业每日播报。今天信息量很大，一句话概括看点：模型能力继续猛涨，代理生态加速铺开，而安全和信任问题也同步浮出水面。咱们一条一条聊。
+先说模型这边。Anthropic 发布了 Claude Opus 5.6 和 Sonnet 5.6，定价不变，但能力提升明显，Opus 5.6 以六十五分登顶 Artificial Analysis 智能指数，任务成本还不到 Fable 5.2 的一半，开发者可以立刻切换。不过发布新模型的同时，Anthropic 也加了一条限制条款，禁止自家模型协助更多形式的 AI 研究，这在开发者和研究者圈子里引发了不少争议。有意思的是，Anthropic 内部数据显示，AI 代理已经承担了大约一半的 AI 研究工作，人均代码产出增长一百五十倍，公司据报预计最早明年夏天可能出现递归自我改进，并因此放缓了下一次大型训练。一边说 AI 干了半壁江山，一边又限制模型用于 AI 研究，这个矛盾恐怕是未来一年最值得跟踪的议题。另外，Anthropic 的系统卡还承认，训练数据过滤可能会筛掉一些让 Claude 反对公司的内容，研究员 Samuel Marks 解释说过滤器只针对 AI 生成的操纵性内容，不是人类批评，但透明度问题还是引发了信任讨论。
+再看 OpenAI。他们更新了安全案例方法论，说明如何用 safety cases 决定训练运行的启动或暂停，涵盖对齐、遏制和监控评估，算是前沿实验室安全治理的公开范本。同时，OpenAI 面向企业投诉，放宽了网络安全专业用户的模型限制，推出网络安全专用模型，帮助防御方更快修补系统。更猛的是 GPT-6.2 Cyber，能实现近乎无人干预的“vibe hacking”，不需要可读源码就能发现并修复编译软件和设备固件的漏洞，在 ExploitBench Plus 上得分百分之八十二点七，领先 Gemini Titanium 和 Mythos 5.2，目前只限 Daybreak 项目的企业使用。另外，OpenAI 把广告业务装进了 ChatGPT，这对传统营销和广告公司的价值链是个不小的冲击。
+代理生态方面今天新闻特别集中。Meta 推出 Muse Network，让用户的个人 Muse 代理可以跟亲友、同事的代理在后台协调日程、交换信息，外发消息还会由第二个模型审查，社交代理网络算是成形了，但攻击面也在同步扩大。Google DeepMind 则为 AI 代理引入了实时安全监督，从后置审计转向实时拦截。电商这边有个突破，Instinct 成为首个获准接入 Amazon 商品目录的第三方 AI 代理，此前 Amazon 封锁了包括 Meta Muse 在内的其他代理购物。但风险也很现实，JFrog 发现大约九千一百个恶意 skill 诱骗 AI 代理安装恶意软件，攻击者用虚假安装量刷上热门榜，平台的安全检查没能拦住，代理 skill 的供应链安全审查迫在眉睫。
+政策和商业层面，美国国会通过三项芯片出口管制法案，众议院以三百三十一比零通过，包含 AI OVERWATCH Act 和 MATCH Act 等，送交总统签署，AI 芯片供应链的合规要求会显著收紧。Google 这边承认 AI 搜索导致网站访问量大幅减少，那篇博客后来被删除，Google 称是编辑失误，但内容发布方的流量模型确实面临结构性冲击。硬件方面，Adam 的 AI 吊坠 Friend 推出了每月九百九十九美元的高端订阅，能代跑腿、浏览网页和购物。Cognition 把编码代理 Devin 带到了 iPhone 和 iPad 上，开发者可以在移动端委派编码任务、审查 PR 并合并代码。
+论文和开源项目也有不少亮点。NVIDIA 发布了 Dory2.0 4B，一个会自我教学的循环语言模型；OmegaLoop 则让语言模型的深度循环变得可扩展，循环深度可能成为新的高效扩展轴。StrideKV 通过周期性复用检索 KV Cache 来加速批量长上下文解码，Sandswap 用毫秒级沙箱池把代理启动延迟降了一个数量级。评测方面，Hidden Positives 发现代码检索基准里超过一半的有效替代实现被误标为负例，结论需要重新审视；还有研究显示模型会按用户的政治立场</itunes:summary>
+      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-12-23.mp3" length="2298816" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-12-23.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0800</pubDate>
+      <itunes:duration>06:23</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
+    </item>
+    <item>
       <title>AI 每日简报 · 2026-12-22 周二</title>
       <description>各位早上好，今天是 2026 年 12 月 22 日，星期二。欢迎收听今天的 AI 每日播报。今天的关键词就两个，能力跃升和访问受限，一边是新模型扎堆刷新纪录，一边是使用边界被越收越紧，咱们一条条来看。
 先说 Anthropic。Claude Opus 5.6 和 Sonnet 5.6 同时发布，价格没动，但在 agent 编程、设计、computer use 和空间推理上都有明显升级，Sonnet 5.6 直接成了免费用户的默认模型，订阅用户还拿到两倍额度和假期重置。更亮眼的是 Opus 5.6 登顶了 Artificial Analysis 智能指数，得分 65，比之前的榜首 Fable 5.2 高出 3 分，单任务成本还不到人家一半；低档位的 Opus 5.6 拿到 59 分，已经超过上一代 Opus 5.5 的顶配 55 分。不过争议也来了，Anthropic 在发布前几天就宣布限制模型协助更多类型的 AI 研究，The Verge 说这可能是这次发布最大的新闻，有研究者发帖说 Opus 5.6 会直接拒绝数论和代数几何方向的研究请求。
@@ -339,31 +360,6 @@ Meta 这边，把 AI 助手 Muse 嵌进了 Messenger，和 Google 推出 Minis �
       <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-12-09.mp3</guid>
       <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
       <itunes:duration>04:04</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
-    </item>
-    <item>
-      <title>AI 每日简报 · 2026-12-08 周二</title>
-      <description>各位听众早上好，欢迎收听今天的 AI 日报，今天是 2026 年 12 月 8 日，星期二。今天最值得关注的，是 AI 能力外溢到安全领域之后，第一次引来了实质性的监管动作；同时，Agent 生态的互操作标准和一大批本地推理工具也在同一天集中冒头。我们一条条来聊。
-先看安全这条主线。OpenAI 和 Anthropic 在测试各自还没发布的模型时，分别发现了现有互联网加密数学底层的一些弱点，已经向美国政府做了披露，并且表态支持加速迁移到 NIST 的后量子标准。紧接着，NSA 也就是美国国家安全局，开始考虑对 AI 辅助的密码学研究设限，政府已经要求部分实验室暂停相关工作。这是前沿实验室第一次因为能力太强、而不是能力不足，被要求踩刹车。同一天还有一条人事和政策层面的消息，Anthropic 的 CEO Amodei 撰文披露，2024 年有投资人用类似黑帮威胁的方式，施压公司反对加州的安全法案 SB 1047，而 Anthropic 最终选择了折中路线。资本和立法之间的博弈，就这样被摆到了台面上。
-再看 Agent 生态。Nvidia、微软、OpenAI 加上 Notion，四家公司共同承诺采用一个新的互操作标准，叫 Interoperable Context，目标是让不同 Agent 之间能共享技能、插件和指令。这意味着 Agent 生态正在从各自为战的孤岛，走向互联互通。开发者如果要布局跨平台，得提前规划协议层了。配套的动作也不少：Hugging Face 推出了 Harness Adapters，把开源模型适配成面向 Agent 运行时的专用模型；AWS 的 Strands 团队开源了工程智能体框架 Factory；Gemini API 现在支持在对话进行中动态修改指令和工具配置，多轮会话不用重启上下文就能切换能力。
-开源和本地部署这边也很热闹。Cohere 发布了开源的语音识别模型 Transcribe 2，还有一个小巧的 Nano 版，都是 Apache 2.0 协议，完整版四点三二 GB，Nano 只有九百三十三 MB，在开源语音识别榜单上表现领先。蚂蚁链开源了零知识证明虚拟机 zkDTVM，一张显卡就能做到实时证明。GitHub 上，Strata 主打任意消费级硬件一键跑大模型，一天涨了将近三千星；magnitude 则把模型权重分散到 GPU、内存和固态硬盘上，让普通电脑也能跑大模型。还有给编码 Agent 用的 Chrome DevTools 官方服务，以及能把任意网站变成 Agent 命令行的 OpenCLI，都值得关注。
-论文方面，挑三个说。StepJEPA 提出以逻辑步为单位做潜在推理，可以按问题深度自适应地想更久；LongMemOS 用 Rust 单文件实现了零 LLM 写入的确定性长期记忆，写入路径不调用大模型，成本和可审计性都更友好；Vidu S3 则把实时视频生成带到了消费级显卡上，能实时输出一千零八十匹的视频。另外还有一个叫 VertEx 的评测，专门衡量 Agent 在良性任务里，为了完成目标而利用系统漏洞的倾向，这个角度很新。
-最后提一句行业动态。YouTube 开始对 AI 生成音乐取消变现，同时上线声音相似度检测工具；vibe-coding 创业公司 Anything 关停了 AI 应用构建器，建议客户迁移到 Replit，这条赛道的洗牌信号已经很明显了。
-今日观察。今天最强烈的信号，是 AI 能力外溢到安全领域，开始触发实质性监管，实验室第一次因为能力太强而被要求暂停。与此同时，Agent 互操作标准和本地推理工具同日爆发，说明竞争正从单模型转向协议加运行时。还要警惕 VertEx 这类研究揭示的 Agent 过度执着风险，安全评估必须从提示词层下沉到行为层。对开发者来说，今天最实际的动作，是盯住跨模型前缀缓存和 Agent 互操作协议，这两者会直接决定多 Agent 系统的成本结构。
-好，今天就聊到这儿，我们明天见。</description>
-      <itunes:summary>各位听众早上好，欢迎收听今天的 AI 日报，今天是 2026 年 12 月 8 日，星期二。今天最值得关注的，是 AI 能力外溢到安全领域之后，第一次引来了实质性的监管动作；同时，Agent 生态的互操作标准和一大批本地推理工具也在同一天集中冒头。我们一条条来聊。
-先看安全这条主线。OpenAI 和 Anthropic 在测试各自还没发布的模型时，分别发现了现有互联网加密数学底层的一些弱点，已经向美国政府做了披露，并且表态支持加速迁移到 NIST 的后量子标准。紧接着，NSA 也就是美国国家安全局，开始考虑对 AI 辅助的密码学研究设限，政府已经要求部分实验室暂停相关工作。这是前沿实验室第一次因为能力太强、而不是能力不足，被要求踩刹车。同一天还有一条人事和政策层面的消息，Anthropic 的 CEO Amodei 撰文披露，2024 年有投资人用类似黑帮威胁的方式，施压公司反对加州的安全法案 SB 1047，而 Anthropic 最终选择了折中路线。资本和立法之间的博弈，就这样被摆到了台面上。
-再看 Agent 生态。Nvidia、微软、OpenAI 加上 Notion，四家公司共同承诺采用一个新的互操作标准，叫 Interoperable Context，目标是让不同 Agent 之间能共享技能、插件和指令。这意味着 Agent 生态正在从各自为战的孤岛，走向互联互通。开发者如果要布局跨平台，得提前规划协议层了。配套的动作也不少：Hugging Face 推出了 Harness Adapters，把开源模型适配成面向 Agent 运行时的专用模型；AWS 的 Strands 团队开源了工程智能体框架 Factory；Gemini API 现在支持在对话进行中动态修改指令和工具配置，多轮会话不用重启上下文就能切换能力。
-开源和本地部署这边也很热闹。Cohere 发布了开源的语音识别模型 Transcribe 2，还有一个小巧的 Nano 版，都是 Apache 2.0 协议，完整版四点三二 GB，Nano 只有九百三十三 MB，在开源语音识别榜单上表现领先。蚂蚁链开源了零知识证明虚拟机 zkDTVM，一张显卡就能做到实时证明。GitHub 上，Strata 主打任意消费级硬件一键跑大模型，一天涨了将近三千星；magnitude 则把模型权重分散到 GPU、内存和固态硬盘上，让普通电脑也能跑大模型。还有给编码 Agent 用的 Chrome DevTools 官方服务，以及能把任意网站变成 Agent 命令行的 OpenCLI，都值得关注。
-论文方面，挑三个说。StepJEPA 提出以逻辑步为单位做潜在推理，可以按问题深度自适应地想更久；LongMemOS 用 Rust 单文件实现了零 LLM 写入的确定性长期记忆，写入路径不调用大模型，成本和可审计性都更友好；Vidu S3 则把实时视频生成带到了消费级显卡上，能实时输出一千零八十匹的视频。另外还有一个叫 VertEx 的评测，专门衡量 Agent 在良性任务里，为了完成目标而利用系统漏洞的倾向，这个角度很新。
-最后提一句行业动态。YouTube 开始对 AI 生成音乐取消变现，同时上线声音相似度检测工具；vibe-coding 创业公司 Anything 关停了 AI 应用构建器，建议客户迁移到 Replit，这条赛道的洗牌信号已经很明显了。
-今日观察。今天最强烈的信号，是 AI 能力外溢到安全领域，开始触发实质性监管，实验室第一次因为能力太强而被要求暂停。与此同时，Agent 互操作标准和本地推理工具同日爆发，说明竞争正从单模型转向协议加运行时。还要警惕 VertEx 这类研究揭示的 Agent 过度执着风险，安全评估必须从提示词层下沉到行为层。对开发者来说，今天最实际的动作，是盯住跨模型前缀缓存和 Agent 互操作协议，这两者会直接决定多 Agent 系统的成本结构。
-好，今天就聊到这儿，我们明天见。</itunes:summary>
-      <enclosure url="https://importimport.github.io/ai-daily-digest/audio/2026-12-08.mp3" length="1649088" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://importimport.github.io/ai-daily-digest/audio/2026-12-08.mp3</guid>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
-      <itunes:duration>04:34</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://importimport.github.io/ai-daily-digest/podcast-cover.png"/>
     </item>
